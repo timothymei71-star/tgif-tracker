@@ -1,0 +1,91 @@
+{
+  "mode": "recap",
+  "reportDate": "2026-11-30",
+  "generatedAt": "2026-11-30 16:37 ET",
+  "tickers": {
+    "BABA": {
+      "close": 88.03,
+      "prevClose": 89.68,
+      "changePct": -1.84
+    },
+    "CRCL": {
+      "close": 48.35,
+      "prevClose": 49.29,
+      "changePct": -1.91
+    },
+    "ETHA": {
+      "close": 36.81,
+      "prevClose": 37.76,
+      "changePct": -2.52
+    },
+    "FUTU": {
+      "close": 91.32,
+      "prevClose": 92.01,
+      "changePct": -0.75
+    },
+    "NVDA": {
+      "close": 152.55,
+      "prevClose": 150.49,
+      "changePct": 1.37
+    },
+    "TIGR": {
+      "close": 4.41,
+      "prevClose": 4.36,
+      "changePct": 1.15
+    },
+    "TSLA": {
+      "close": 413.73,
+      "prevClose": 400.0,
+      "changePct": 3.43
+    },
+    "GOOG": {
+      "close": 291.78,
+      "prevClose": 272.44,
+      "changePct": 7.1
+    },
+    "AVGO": {
+      "close": 324.3,
+      "prevClose": 312.34,
+      "changePct": 3.83
+    }
+  },
+  "indices": [
+    {
+      "name": "S&P 500",
+      "value": "7,344.73",
+      "changePct": 0.65
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "24,479.21",
+      "changePct": 1.45
+    },
+    {
+      "name": "SOX (semis)",
+      "value": "9,438.71",
+      "changePct": 2.74
+    }
+  ],
+  "tenYear": {
+    "value": "4.93%",
+    "changeBp": -1,
+    "asOfDate": "2026-11-30",
+    "source": "US Treasury daily par yield curve"
+  },
+  "crypto": [
+    {
+      "name": "Bitcoin (BTC)",
+      "price": "$58,223.44",
+      "changePct": -3.22
+    },
+    {
+      "name": "Ethereum (ETH)",
+      "price": "$1,628.44",
+      "changePct": -2.11
+    }
+  ],
+  "cryptoTime": "4:00 PM ET prices (Coinbase)",
+  "errors": [
+    "Golden Dragon (China): Nasdaq has no value for 2026-11-30 yet (last: 2026-11-27)"
+  ]
+}
