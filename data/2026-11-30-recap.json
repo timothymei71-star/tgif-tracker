@@ -1,0 +1,118 @@
+{
+  "label": "Daily Recap",
+  "populated": true,
+  "reportDate": "November 30, 2026",
+  "periodStart": "Fri, Nov 27, 2026, market close (holiday-shortened session)",
+  "periodEnd": "Mon, Nov 30, 2026, 4:00 PM ET",
+  "lastUpdated": "Mon, Nov 30, 2026, 6:19 PM ET",
+  "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. This morning's brief had no company stories to carry over; no new SEC filings or analyst actions were found for the holdings in this window.",
+  "revisions": [],
+  "market": {
+    "driver": {
+      "text": "Per WSJ, U.S. stocks rose as the artificial-intelligence rebound continued following one of the biggest bouts of tech-stock volatility of the year (Nov 30, 4:53 PM ET), with indexes extending last week's gains, the Nasdaq leading and memory and chip makers among the biggest gainers. Bloomberg reported Treasuries fell as gains for U.S. stocks kept pressure on the Federal Reserve to raise rates by at least a quarter-point next week, with traders anticipating jobs data (11:01 AM ET). The Financial Times reported Washington warned American companies of 'heightened' business risks in China (5:21 PM ET). Written from headlines and publisher summaries only.",
+      "sourceName": "WSJ / Bloomberg / Financial Times",
+      "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-rebound-continues-c3fef45d?mod=rss_markets_main",
+      "pubTime": "Nov 30, 2026, 4:53 PM ET",
+      "sourceDepth": "headline"
+    },
+    "cryptoDriver": {
+      "text": "Per CoinDesk, bitcoin was on course to close its worst month since June 2022. The Block reported cryptographer Nadim Kobeissi said Anthropic's upcoming cryptanalytic result does not appear to affect Bitcoin or Ethereum as deployed today. Written from headlines and publisher summaries only.",
+      "sourceName": "CoinDesk / The Block",
+      "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-11-30-cryptographer-says-forthcoming-anthropic-result-does-not-appear-to-affect-bitcoin-or-ethereum-448079"
+    },
+    "calendar": []
+  },
+  "tickers": [
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "CRCL",
+      "name": "Circle Internet Group, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "ETHA",
+      "name": "iShares Ethereum Trust ETF",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "FUTU",
+      "name": "Futu Holdings Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Nvidia overhauls export-control and national-security compliance ahead of Huang's appearance before Congress",
+          "summary": "Bloomberg reported Nvidia is overhauling its export-control and national-security compliance procedures on the eve of CEO Jensen Huang's appearance before Congress; the Financial Times said the company created three senior roles to improve its image in Washington and fend off scrutiny of its export practices. Nvidia closed up 1.37%. Written from the headline and the publisher's summary only.",
+          "sourceName": "Financial Times / Bloomberg",
+          "sourceUrl": "https://www.ft.com/content/694649bf-6a63-4159-8aa4-51f06c3c5054?syn-25a6b1a6=1",
+          "pubTime": "Nov 30, 2026, 12:14 PM ET",
+          "sourceDepth": "headline"
+        }
+      ]
+    },
+    {
+      "ticker": "TIGR",
+      "name": "UP Fintech Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "WSJ: SpaceX and Tesla close in on a merger; Tesla shares rise",
+          "summary": "WSJ reported SpaceX and Tesla are closing in on a merger to consolidate Elon Musk's companies, a deal that would be the biggest ever and could come before the end of the year (Nov 29). WSJ separately reported most Tesla directors have financial or personal bonds with Musk, complicating a potential tie-up. Bloomberg said Tesla shares gained Monday after the WSJ report. Tesla closed up 3.43%. Written from the headline and the publisher's summary only.",
+          "sourceName": "WSJ / Bloomberg",
+          "sourceUrl": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?mod=rss_markets_main",
+          "pubTime": "Nov 29, 2026, 4:38 PM ET",
+          "sourceDepth": "headline"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Bloomberg: Google-tied prepaid energy bond deal cut by $1 billion after delay",
+          "summary": "Bloomberg reported a prepaid energy municipal bond deal for Alphabet was cut by $1 billion, less than two weeks after lackluster investor demand and market volatility forced a delay. Alphabet closed up 7.1%. Written from the headline and the publisher's summary only.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2026-11-30/google-tied-prepaid-energy-deal-cut-by-1-billion-after-delay",
+          "pubTime": "Nov 30, 2026, 5:10 PM ET",
+          "sourceDepth": "headline"
+        }
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    }
+  ],
+  "droppedLinks": []
+}
