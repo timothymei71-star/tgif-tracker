@@ -47,22 +47,34 @@ def cik_map():
 
 
 def exhibit_urls(cik, acc_nodash, acc):
-    """All press-release exhibits (EX-99.x) of a filing. Returns (urls, note)."""
+    """All press-release exhibits (EX-99.x) of a filing. Returns (urls, note).
+
+    Companies name these files anything (NVIDIA uses q3fy27pr.htm), so the filename alone is not
+    enough: the filing's index page lists a Type column (EX-99.1), which is checked first."""
     base = f"https://www.sec.gov/Archives/edgar/data/{cik}/{acc_nodash}/"
-    names, note = [], ""
+    urls, note = [], ""
     try:
-        names = [it["name"] for it in get(base + "index.json").json()["directory"]["item"]]
+        page = get(f"{base}{acc}-index.htm").text
+        for row in re.findall(r"(?is)<tr[^>]*>(.*?)</tr>", page):
+            cells = [to_text(c) for c in re.findall(r"(?is)<t[dh][^>]*>(.*?)</t[dh]>", row)]
+            link = re.search(r'href="([^"]+\.(?:htm|html|txt))"', row, re.I)
+            if link and any(re.match(r"EX-99", c, re.I) for c in cells):
+                href = link.group(1)
+                href = re.sub(r"^/ix\?doc=", "", href)  # inline-XBRL viewer links
+                urls.append(href if href.startswith("http") else "https://www.sec.gov" + href
+                            if href.startswith("/") else base + href)
     except Exception as e:
-        note = f"index.json: {str(e)[:80]}"
-        try:  # fall back to the human-readable index page
-            page = get(f"{base}{acc}-index.htm").text
-            names = [m.rsplit("/", 1)[-1] for m in re.findall(r'href="([^"]+)"', page)]
+        note = f"index page: {str(e)[:80]}"
+    if not urls:  # fall back to guessing from the file names
+        try:
+            names = [it["name"] for it in get(base + "index.json").json()["directory"]["item"]]
             note = ""
-        except Exception as e2:
-            note += f"; index page: {str(e2)[:80]}"
-    urls = [base + n for n in names
-            if re.search(r"(ex[-_]?99|exhibit[-_]?99)", n.lower()) and n.lower().endswith((".htm", ".html", ".txt"))]
-    return urls, note
+        except Exception as e:
+            names = []
+            note += f"; index.json: {str(e)[:80]}"
+        urls = [base + n for n in names
+                if re.search(r"(ex[-_]?99|exhibit[-_]?99)", n.lower()) and n.lower().endswith((".htm", ".html", ".txt"))]
+    return list(dict.fromkeys(urls)), note
 
 
 _names = {}
