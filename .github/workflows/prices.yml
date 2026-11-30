@@ -8,6 +8,8 @@ on:
     # The script only works inside its ET window and skips once today's file exists without errors.
     - cron: "5 12,13,14,15 * * 1-5"   # morning: first try 8:05 AM ET, retries later in the morning
     - cron: "20 20,21,22,23 * * 1-5"  # recap:   first try 4:20 PM ET, retries through the evening
+  push:
+    paths: ["run-requests/**"]   # the Claude tasks push a request file to start a run right away
   workflow_dispatch:
     inputs:
       mode:
@@ -38,6 +40,10 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             echo "args=${{ inputs.mode }} --force" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "push" ]; then
+            mode=$(cut -d' ' -f1 run-requests/request.txt)
+            case "$mode" in morning|recap) ;; *) echo "bad mode in run-requests/request.txt"; exit 1;; esac
+            echo "args=$mode --force" >> "$GITHUB_OUTPUT"
           elif [ "${{ github.event.schedule }}" = "5 12,13,14,15 * * 1-5" ]; then
             echo "args=morning --only-if-et-hour 8" >> "$GITHUB_OUTPUT"
           else
