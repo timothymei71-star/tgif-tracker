@@ -1,11 +1,11 @@
 {
  "mode": "recap",
  "reportDate": "2026-11-30",
- "generatedAt": "2026-11-30T16:42:27-05:00",
+ "generatedAt": "2026-11-30T18:09:01-05:00",
  "lookbackHours": 78,
  "note": "News items are feed headlines plus the publisher's own short summary only; article bodies were not read. Analyst data is from Yahoo Finance.",
  "complete": true,
- "final": false,
+ "final": true,
  "windowStart": "2026-11-27T16:00-05:00",
  "news": [
   {
@@ -55,26 +55,21 @@
      "marketWide": true
     },
     {
-     "title": "Treasury Yield Curve Narrows in November",
-     "summary": "Treasury yields were mixed in November, flattening the curve, as markets brace for a slew of labor data ahead of the Fed meeting.",
-     "url": "https://www.wsj.com/finance/investing/jgb-yields-rise-as-japan-chip-stocks-gain-sharply-6bd5ee4a?mod=rss_markets_main",
-     "published": "2026-11-30 3:48 PM ET",
-     "tickers": [],
-     "marketWide": true
-    },
-    {
-     "title": "Treasury, Eurozone Bond Yields Rise",
-     "summary": "Treasury yields rose as risk appetite returned to Wall Street and equity indexes edged higher.",
-     "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-as-risk-sentiment-improves-oil-gains-c8506af2?mod=rss_markets_main",
-     "published": "2026-11-30 2:20 PM ET",
-     "tickers": [],
-     "marketWide": true
+     "title": "Tech, Media & Telecom Roundup: Market Talk",
+     "summary": "Find insight on Nvidia, Anthropic, Broadcom and more in the latest Market Talks covering Technology, Media and Telecom.",
+     "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-19f6bd7e?mod=rss_markets_main",
+     "published": "2026-11-30 5:04 PM ET",
+     "tickers": [
+      "NVDA",
+      "AVGO"
+     ],
+     "marketWide": false
     },
     {
      "title": "Financial Services Roundup: Market Talk",
-     "summary": "Find insight on Bitcoin ETFs, Metro Bank Holdings and more in the latest Market Talks covering Financial Services.",
+     "summary": "Find insight on bitcoin ETFs, Metro Bank Holdings and more in the latest Market Talks covering Financial Services.",
      "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-801854e9?mod=rss_markets_main",
-     "published": "2026-11-30 12:32 PM ET",
+     "published": "2026-11-30 5:03 PM ET",
      "tickers": [],
      "marketWide": true
     },
@@ -82,7 +77,7 @@
      "title": "U.S. Stocks Rise as AI Rebound Continues",
      "summary": "U.S. stocks rose as the artificial-intelligence rebound continued following one of the biggest bouts of tech-stock volatility of the year.",
      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-as-ai-rebound-continues-c3fef45d?mod=rss_markets_main",
-     "published": "2026-11-30 4:38 PM ET",
+     "published": "2026-11-30 4:53 PM ET",
      "tickers": [],
      "marketWide": true
     },
@@ -179,14 +174,6 @@
      "marketWide": true
     },
     {
-     "title": "Dollar Rises as Tech Stocks Recover, Markets Bet on December Fed Rate Rise",
-     "summary": "The dollar rose as tech stocks recovered and the markets bet on a December Fed rate rise.",
-     "url": "https://www.wsj.com/finance/currencies/u-s-dollar-seen-supported-unless-jobs-data-cools-df5e421d?mod=rss_markets_main",
-     "published": "2026-11-30 7:11 AM ET",
-     "tickers": [],
-     "marketWide": true
-    },
-    {
      "title": "World Liberty Crypto Token Crashes 50% in Fresh Blow to Trump Venture",
      "summary": "World Liberty\u2019s USD1 stablecoin also briefly traded as low as 94 cents, below its peg to the dollar, before recovering.",
      "url": "https://www.wsj.com/finance/currencies/world-liberty-crypto-token-crashes-50-in-fresh-blow-to-trump-venture-c467a1c0?mod=rss_markets_main",
@@ -271,6 +258,17 @@
      "published": "2026-11-30 5:30 AM ET",
      "tickers": [
       "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Tech, Media & Telecom Roundup: Market Talk",
+     "summary": "Find insight on Nvidia, Anthropic, Broadcom and more in the latest Market Talks covering Technology, Media and Telecom.",
+     "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-19f6bd7e?mod=rss_Technology",
+     "published": "2026-11-30 5:04 PM ET",
+     "tickers": [
+      "NVDA",
+      "AVGO"
      ],
      "marketWide": false
     },
@@ -391,14 +389,12 @@
      "marketWide": true
     },
     {
-     "title": "Opinion | Jensen Huang\u2019s Bad Lesson for Students",
-     "summary": "His reinstatement is bewildering.",
-     "url": "https://www.wsj.com/opinion/jensen-huangs-bad-lesson-for-students-0f168587?mod=pls_whats_news_us_business_f",
-     "published": "2026-11-27 11:36 AM ET",
-     "tickers": [
-      "NVDA"
-     ],
-     "marketWide": false
+     "title": "Energy & Utilities Roundup: Market Talk",
+     "summary": "Find insight on oil futures, Brookfield Renewable Partners, China Gas Holdings and more in the latest Market Talks covering Energy and Utilities.",
+     "url": "https://www.wsj.com/articles/energy-utilities-roundup-market-talk-3ae4c5c3?mod=pls_whats_news_us_business_f",
+     "published": "2026-11-30 5:13 PM ET",
+     "tickers": [],
+     "marketWide": true
     },
     {
      "title": "Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook",
@@ -421,14 +417,6 @@
      "summary": "Asian equities started the week higher, tracking U.S. gains as the tech-stock rebound continued to gather steam.",
      "url": "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-chips-fuel-tech-rally-61a52a99?mod=pls_whats_news_us_business_f",
      "published": "2026-11-29 9:42 PM ET",
-     "tickers": [],
-     "marketWide": true
-    },
-    {
-     "title": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty",
-     "summary": "The conflict is testing the group\u2019s cohesion over sustainable production as members face diverging economic priorities and uneven production capacity.",
-     "url": "https://www.wsj.com/business/energy-oil/opec-allies-say-war-weakens-ability-to-stabilize-markets-411ce7ed?mod=pls_whats_news_us_business_f",
-     "published": "2026-11-29 12:58 PM ET",
      "tickers": [],
      "marketWide": true
     },
@@ -467,6 +455,14 @@
       "NVDA"
      ],
      "marketWide": false
+    },
+    {
+     "title": "OPEC, Allies Extend Oil Output Review to 2027 Amid Disputes, War Uncertainty",
+     "summary": "The conflict is testing the group\u2019s cohesion over sustainable production as members face diverging economic priorities and uneven production capacity.",
+     "url": "https://www.wsj.com/business/energy-oil/opec-allies-say-war-weakens-ability-to-stabilize-markets-411ce7ed?mod=pls_whats_news_us_business_f",
+     "published": "2026-11-29 12:58 PM ET",
+     "tickers": [],
+     "marketWide": true
     }
    ]
   },
@@ -475,28 +471,10 @@
    "tier": 2,
    "items": [
     {
-     "title": "Micron\u2019s stock took a beating in November. Here\u2019s how December could change its fortunes.",
-     "summary": "Micron is gearing up for earnings and the launch of a sizable buyback program.",
-     "url": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
-     "published": "2026-11-30 4:36 PM ET",
-     "tickers": [],
-     "marketWide": true
-    },
-    {
-     "title": "A SpaceX-Tesla merger would finally give Elon Musk the control he seeks",
-     "summary": "Elon Musk doesn\u2019t have majority voting control of Tesla, but he likely would gain control over a combined entity, analysts say.",
-     "url": "https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories",
-     "published": "2026-11-30 4:19 PM ET",
-     "tickers": [
-      "TSLA"
-     ],
-     "marketWide": false
-    },
-    {
-     "title": "Bloom Energy\u2019s stock could more than double from here, this analyst says",
-     "summary": "More regulation is not necessarily a negative for Bloom, according to UBS.",
-     "url": "https://www.marketwatch.com/story/bloom-energys-stock-could-more-than-double-from-here-this-analyst-says-ee63879f?mod=mw_rss_topstories",
-     "published": "2026-11-30 4:17 PM ET",
+     "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+     "summary": "December is typically a good month for stocks, but the S&P 500 has declined that last two Decembers \u2014 it has never fallen for the month in three straight years.",
+     "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories",
+     "published": "2026-11-30 5:29 PM ET",
      "tickers": [],
      "marketWide": true
     },
@@ -504,15 +482,39 @@
      "title": "This biotech\u2019s stock rocketed 92% after lung-cancer drug outperforms Merck\u2019s Keytruda",
      "summary": "Summit Therapeutics said its experimental drug did better than Keytruda at helping patients live longer without their cancer advancing.",
      "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
-     "published": "2026-11-30 4:10 PM ET",
+     "published": "2026-11-30 5:08 PM ET",
      "tickers": [],
      "marketWide": true
     },
     {
-     "title": "Bond traders are betting on more Fed rate hikes beyond December",
-     "summary": "Friday\u2019s jobs report for November and a more stable backdrop for stocks could open the door to more Fed rate hikes",
-     "url": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e?mod=mw_rss_topstories",
-     "published": "2026-11-30 3:03 PM ET",
+     "title": "These were the worst-performing stocks during a November marked by market mood swings",
+     "summary": "The month also had its share of winners among the S&P 500, led by AppLovin\u2019s 79% gain.",
+     "url": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
+     "published": "2026-11-30 4:56 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn\u2019t so clear.",
+     "summary": "Rumors of a massive AI encryption breakthrough may be premature, analysts say, but there are other big drivers of Monday\u2019s cybersecurity rally.",
+     "url": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories",
+     "published": "2026-11-30 4:50 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "The S&P 500\u2019s 200-day moving average used to predict bear markets. Not anymore \u2014 here\u2019s what broke it.",
+     "summary": "There are many good reasons to worry that the bull market has come to an end. But the S&P 500 trading below its 200-day moving average is not one of them.",
+     "url": "https://www.marketwatch.com/story/the-s-p-500s-200-day-moving-average-used-to-predict-bear-markets-not-anymore-heres-what-broke-it-6a89be34?mod=mw_rss_topstories",
+     "published": "2026-11-30 4:48 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Micron\u2019s stock took a beating in November. Here\u2019s how December could change its fortunes.",
+     "summary": "Micron is gearing up for earnings and the launch of a sizable buyback program.",
+     "url": "https://www.marketwatch.com/story/microns-stock-took-a-beating-in-november-heres-how-december-could-change-its-fortunes-5404da8e?mod=mw_rss_topstories",
+     "published": "2026-11-30 4:36 PM ET",
      "tickers": [],
      "marketWide": true
     }
@@ -527,6 +529,48 @@
    "source": "Bloomberg Markets",
    "tier": 2,
    "items": [
+    {
+     "title": "Latest Oil Market News and Analysis for Dec. 1",
+     "summary": "Oil steadied after posting its first monthly drop since June, as a continued recovery in Middle East exports raised the possibility of a global supply glut.",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/latest-oil-market-news-and-analysis-for-dec-1",
+     "published": "2026-11-30 6:01 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Fed\u2019s Bowman to Finalize Basel Plan Soon in Win for Wall Street",
+     "summary": "The Federal Reserve\u2019s top bank cop expects to soon finalize major capital plans for Wall Street lending giants, in a move that could potentially unleash billions of dollars for lending, share buybacks and dividends.",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/fed-s-bowman-to-finalize-basel-plan-soon-in-win-for-wall-street",
+     "published": "2026-11-30 5:18 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Google-Tied Prepaid Energy Deal Cut by $1 Billion After Delay",
+     "summary": "A prepaid energy municipal bond deal for Google parent Alphabet Inc. was cut by $1 billion, less than two weeks after lackluster investor demand and market volatility forced a delay in deals totaling $3 billion.",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/google-tied-prepaid-energy-deal-cut-by-1-billion-after-delay",
+     "published": "2026-11-30 5:10 PM ET",
+     "tickers": [
+      "GOOG"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Stocks Poised to Gain in Asia as Tech Rally Builds: Markets Wrap",
+     "summary": "Asian stocks were set for broad gains Tuesday as a rally in technology shares gathered momentum on Wall Street, extending a rebound in the artificial intelligence trade into a second session.",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
+     "published": "2026-11-30 5:06 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Emerging Stocks Climb, Currencies Slip at End of Bruising Month",
+     "summary": "Emerging-market stocks advanced for a third day, trimming their monthly decline, as a rebound in the artificial-intelligence trade lifted Asian shares. Most currencies edged lower against the US dollar.",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/emerging-stocks-extend-gains-on-tech-rebound-rupee-outperforms",
+     "published": "2026-11-30 6:22 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
     {
      "title": "Anthropic Surges 16% as AI Stocks Rebound From November Selloff | Closing Bell",
      "summary": "Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Romaine Bostick, Carol Massar and Tim Stenovec. (Source: Bloomberg)",
@@ -574,22 +618,6 @@
      "summary": "Johnny Wu, CEO of xETFs, joins Scarlet Fu and Eric Balchunas on \u201cBloomberg ETF IQ.\u201d They discuss the xETFs Samsung Group ETF (ticker: SMNG) and how he aims to provide easier access to Korean stocks for US investors. (Source: Bloomberg)",
      "url": "https://www.bloomberg.com/news/videos/2026-11-30/a-play-for-samsung-s-ecosystem-xetfs-wu-video",
      "published": "2026-11-30 3:14 PM ET",
-     "tickers": [],
-     "marketWide": true
-    },
-    {
-     "title": "Machado Proposes Venezuela Oil Law to Spur Investment Boom",
-     "summary": "Venezuelan opposition leader Mar\u00eda Corina Machado is proposing to overhaul energy legislation if she becomes president to help increase foreign investment in the oil-rich country, according to a top adviser.",
-     "url": "https://www.bloomberg.com/news/articles/2026-11-30/venezuela-s-machado-plans-new-oil-law-to-unleash-investment-boom",
-     "published": "2026-11-30 10:40 AM ET",
-     "tickers": [],
-     "marketWide": true
-    },
-    {
-     "title": "US Natural Gas Falls for Third Straight Session on Warm Outlooks",
-     "summary": "US natural gas futures declined for the third consecutive session as forecasts showed warmer weather through mid-December. Milder temperatures during the winter heating season decrease demand for the furnace and power-plant fuel as consumers dial back their heating needs.",
-     "url": "https://www.bloomberg.com/news/articles/2026-11-30/us-natural-gas-drop-on-warmer-forecasts-in-midwest-northeast",
-     "published": "2026-11-30 9:41 AM ET",
      "tickers": [],
      "marketWide": true
     }
@@ -662,32 +690,6 @@
       "NVDA"
      ],
      "marketWide": false
-    },
-    {
-     "title": "Nuvacore CEO on Taking On the Biggest Chipmakers",
-     "summary": "Nuvacore has raised more than $200 million as the chip startup looks to challenge established players including Intel and AMD with a new CPU designed for AI workloads. CEO Gerard Williams discusses the company\u2019s strategy, its focus on performance and power efficiency, and how AI is accelerating its chip development. He joins Ed Ludlow on \"Bloomberg Tech.\" (Source: Bloomberg)",
-     "url": "https://www.bloomberg.com/news/videos/2026-11-30/nuvacore-ceo-on-taking-on-the-biggest-chipmakers-video",
-     "published": "2026-11-30 2:06 PM ET",
-     "tickers": [],
-     "marketWide": true
-    },
-    {
-     "title": "Anthropic CEO Amodei Calls for Federal AI Regulation",
-     "summary": "Anthropic CEO Dario Amodei is urging Washington to impose new guardrails on frontier AI and says his company delayed training its next models by at least six weeks to improve safety and security. Bloomberg\u2019s Michael Shepard discusses Amodei\u2019s push for regulation and tighter restrictions on advanced AI chips to China with Ed Ludlow on \"Bloomberg Tech.\" (Source: Bloomberg)",
-     "url": "https://www.bloomberg.com/news/videos/2026-11-30/anthropic-ceo-amodei-calls-for-federal-ai-regulation-video",
-     "published": "2026-11-30 2:03 PM ET",
-     "tickers": [],
-     "marketWide": true
-    },
-    {
-     "title": "Nvidia Enhances National Security, Export Control Compliance",
-     "summary": "Nvidia Corp. is overhauling its export control and national-security-related compliance procedures on the eve of Chief Executive Officer Jensen Huang\u2019s appearance before Congress, a step toward addressing concerns that its advanced AI chips have ended up in China.",
-     "url": "https://www.bloomberg.com/news/articles/2026-11-30/nvidia-to-expand-national-security-export-control-compliance",
-     "published": "2026-11-30 9:22 AM ET",
-     "tickers": [
-      "NVDA"
-     ],
-     "marketWide": false
     }
    ]
   },
@@ -695,6 +697,14 @@
    "source": "Financial Times",
    "tier": 2,
    "items": [
+    {
+     "title": "US tech stocks rise at end of bruising month",
+     "summary": "November has been marked by volatile trading as investors\u2019 conviction in AI trade comes under strain",
+     "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+     "published": "2026-11-30 4:51 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
     {
      "title": "Nvidia launches new measures to better comply with US export controls",
      "summary": "The tech giant has created three senior roles to improve its image in Washington and fend off scrutiny of its export practices",
@@ -706,18 +716,18 @@
      "marketWide": false
     },
     {
-     "title": "US tech stocks rise at end of bruising month",
-     "summary": "November has been marked by volatile trading as investors\u2019 conviction in AI trade comes under strain",
-     "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
-     "published": "2026-11-30 12:38 PM ET",
-     "tickers": [],
-     "marketWide": true
-    },
-    {
      "title": "Trump family\u2019s WLFI token sinks to record low amid scrutiny of financing",
      "summary": "Cryptocurrency issued by World Liberty Financial has plunged 69% over past week as venture sold other tokens to pay down debt",
      "url": "https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1",
      "published": "2026-11-30 9:53 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "US warns American companies of \u2018heightened\u2019 business risks in China",
+     "summary": "Washington says Beijing\u2019s rules around supply chains and compliance with foreign laws \u2018fundamentally altered the landscape\u2019",
+     "url": "https://www.ft.com/content/152cfafc-4f9e-4641-936b-a39d26db8a64?syn-25a6b1a6=1",
+     "published": "2026-11-30 5:21 PM ET",
      "tickers": [],
      "marketWide": true
     }
@@ -727,6 +737,14 @@
    "source": "Nikkei Asia",
    "tier": 2,
    "items": [
+    {
+     "title": "China's Gotion reaches deal with Michigan over failed EV battery plant",
+     "summary": "",
+     "url": "https://asia.nikkei.com/politics/international-relations/us-china-tensions/china-s-gotion-reaches-deal-with-michigan-over-failed-ev-battery-plant",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
     {
      "title": "China bottled-water giant to sell New Hampshire site, shift to California",
      "summary": "",
@@ -834,14 +852,6 @@
      "published": null,
      "tickers": [],
      "marketWide": true
-    },
-    {
-     "title": "Century-old Hong Kong teahouse reinvents 'yum cha' after dark",
-     "summary": "",
-     "url": "https://asia.nikkei.com/business/food-beverage/century-old-hong-kong-teahouse-reinvents-yum-cha-after-dark",
-     "published": null,
-     "tickers": [],
-     "marketWide": true
     }
    ]
   },
@@ -849,6 +859,14 @@
    "source": "South China Morning Post (Business)",
    "tier": 2,
    "items": [
+    {
+     "title": "Is Hong Kong the answer to China-US biotech \u2018regulatory rivalry\u2019?",
+     "summary": "A major Chinese biopharmaceutical industry group has suggested that firms use Hong Kong to mitigate geopolitical risks when expanding globally, as both China and the US move to tighten controls over cross-border biotech deals. But industry experts bore divided views over the city\u2019s role in the evolving regulatory landscape. The China Pharmaceutical Innovation and Research Development Association (",
+     "url": "https://www.scmp.com/business/china-business/article/3376272/hong-kong-answer-china-us-biotech-regulatory-rivalry",
+     "published": "2026-11-30 6:00 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
     {
      "title": "HKEX adds 7-day repo rate to Swap Connect to hedge against yuan risks",
      "summary": "Hong Kong Exchanges and Clearing (HKEX), which operates Asia\u2019s third-largest stock market, has introduced a seven-day repo rate into its Swap Connect programme to help investors hedge against Chinese yuan interest rate risks. The new product offering under Swap Connect \u2013 which allows global investors to participate in mainland China\u2019s derivatives market \u2013 will support the internationalisation of t",
@@ -1023,6 +1041,14 @@
    "source": "South China Morning Post (China economy)",
    "tier": 2,
    "items": [
+    {
+     "title": "Chinese ambassador to Brazil denies \u2018China shock\u2019 as Brasilia steps up trade defences",
+     "summary": "China\u2019s ambassador to Brazil dismissed on Monday the idea that Chinese exports were hollowing out the industries of trading partners. Brazilian manufacturers have voiced that complaint with growing insistence this year. Zhu Qingqiao spoke at the opening of the annual conference of the Brazil-China Business Council in Sao Paulo. The council brings together companies from both countries. \u201cThe facts ",
+     "url": "https://www.scmp.com/news/china/article/3376354/chinese-ambassador-brazil-denies-china-shock-brasilia-steps-trade-defences",
+     "published": "2026-11-30 4:45 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
     {
      "title": "Trump administration warns China could punish firms for complying with US laws",
      "summary": "The United States warned on Monday that American companies could face punishment in China for complying with US laws or moving supply chains elsewhere, issuing a business advisory two weeks before US President Donald Trump is due to host Chinese President Xi Jinping in Miami. A joint advisory issued by the US State Department, US Department of Homeland Security and US Trade Representative identifi",
@@ -1200,14 +1226,6 @@
      "published": "2026-11-30 2:02 AM ET",
      "tickers": [],
      "marketWide": true
-    },
-    {
-     "title": "Hong Kong to revive plans to fine privacy violators, offer cybersecurity support",
-     "summary": "Hong Kong will revive shelved legislative proposals to empower the privacy watchdog to impose fines, regulate data processors and limit how long firms can retain personal information, while offering free cybersecurity scans after a surge in cyberattacks in the city. The government unveiled the new measures on Monday as the Office of the Privacy Commissioner for Personal Data revealed that it had b",
-     "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376264/hong-kong-revisit-fines-data-breaches-offer-free-cybersecurity-scans",
-     "published": "2026-11-30 1:41 AM ET",
-     "tickers": [],
-     "marketWide": true
     }
    ]
   },
@@ -1367,6 +1385,14 @@
    "source": "The Block",
    "tier": 2,
    "items": [
+    {
+     "title": "Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide",
+     "summary": "Trump Media repurchased $883.5M in convertible notes with cash and about $450M in bitcoin-backed financing, leaving none outstanding.",
+     "url": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
+     "published": "2026-11-30 5:02 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
     {
      "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
      "summary": "Bitdeer and Bit Digital jump 14% as miners pivot to AI and HPC, while Bitcoin miner reserves hit their lowest level since 2010.",
