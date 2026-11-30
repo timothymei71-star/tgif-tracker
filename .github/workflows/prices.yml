@@ -58,5 +58,9 @@ jobs:
           git add prices
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
           git commit -m "Prices $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase origin main
-          git push origin HEAD:main
+          # The prices and news jobs can finish at the same moment; retry if the other one pushed first.
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 4))
+          done
+          exit 1
