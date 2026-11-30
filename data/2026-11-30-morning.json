@@ -1,0 +1,86 @@
+{
+  "label": "Morning Brief",
+  "populated": true,
+  "reportDate": "November 30, 2026",
+  "periodStart": "Fri, Nov 27, 2026, market close (holiday-shortened session)",
+  "periodEnd": "Mon, Nov 30, 2026, 8:30 AM ET",
+  "lastUpdated": "Mon, Nov 30, 2026, 8:40 AM ET",
+  "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. This morning's overnight news and filings snapshot was not available for this run, so coverage runs through about 9:50 PM ET on Friday, Nov 27; weekend and Monday pre-market news is not included.",
+  "revisions": [],
+  "market": {
+    "driver": {
+      "text": "Per WSJ, tech stocks jumped as investors took a break from AI jitters, with the Nasdaq composite finishing its best week since April and the Dow and S&P 500 also ending the week strong (Nov 27, 4:16 PM ET). WSJ also reported U.S. Treasury yields recovered from their pre-Thanksgiving retreat and moved higher as equities posted Black Friday gains and the U.S. dollar strengthened (4:10 PM ET). Written from the headline and the publisher's summary only.",
+      "sourceName": "WSJ",
+      "sourceUrl": "https://www.wsj.com/finance/stocks/stocks-poised-to-end-week-strong-as-investors-take-break-from-ai-jitters-ce6b2846?mod=rss_markets_main",
+      "pubTime": "Nov 27, 2026, 4:16 PM ET",
+      "sourceDepth": "headline"
+    },
+    "calendar": []
+  },
+  "tickers": [
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "CRCL",
+      "name": "Circle Internet Group, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "ETHA",
+      "name": "iShares Ethereum Trust ETF",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "FUTU",
+      "name": "Futu Holdings Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "TIGR",
+      "name": "UP Fintech Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    }
+  ],
+  "droppedLinks": []
+}
