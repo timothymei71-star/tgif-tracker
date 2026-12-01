@@ -111,7 +111,10 @@ def premarket(sym, today, cutoff):
 
 def coinbase_price(product, at_et):
     """Close of the 1-minute candle that ends at `at_et` (so 4:00 PM ET = the 3:59 candle)."""
-    start = (at_et - dt.timedelta(minutes=1)).astimezone(UTC)
+    # The morning snapshot is nominally 8:00 AM ET; when the job runs earlier (it now starts at about
+    # 7:50), use the latest finished minute instead of asking Coinbase for a candle in the future.
+    latest = dt.datetime.now(UTC).replace(second=0, microsecond=0) - dt.timedelta(minutes=2)
+    start = min((at_et - dt.timedelta(minutes=1)).astimezone(UTC), latest)
     end = start + dt.timedelta(seconds=59)
     r = requests.get(f"https://api.exchange.coinbase.com/products/{product}/candles",
                      params={"granularity": 60, "start": start.isoformat(), "end": end.isoformat()},
