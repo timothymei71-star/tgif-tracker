@@ -1,0 +1,95 @@
+{
+  "mode": "morning",
+  "reportDate": "2026-12-01",
+  "generatedAt": "2026-12-01 07:51 ET",
+  "tickers": {
+    "BABA": {
+      "prevClose": 88.03,
+      "premarket": 88.95,
+      "premarketChangePct": 1.05,
+      "premarketAsOf": "7:49 AM ET"
+    },
+    "CRCL": {
+      "prevClose": 48.35,
+      "premarket": 51.84,
+      "premarketChangePct": 7.22,
+      "premarketAsOf": "7:51 AM ET"
+    },
+    "ETHA": {
+      "prevClose": 36.81,
+      "premarket": 38.76,
+      "premarketChangePct": 5.3,
+      "premarketAsOf": "7:51 AM ET"
+    },
+    "FUTU": {
+      "prevClose": 91.32,
+      "premarket": 92.19,
+      "premarketChangePct": 0.95,
+      "premarketAsOf": "6:02 AM ET"
+    },
+    "NVDA": {
+      "prevClose": 152.55,
+      "premarket": 158.9,
+      "premarketChangePct": 4.16,
+      "premarketAsOf": "7:51 AM ET"
+    },
+    "TIGR": {
+      "prevClose": 4.41,
+      "premarket": 4.49,
+      "premarketChangePct": 1.91,
+      "premarketAsOf": "7:12 AM ET"
+    },
+    "TSLA": {
+      "prevClose": 413.73,
+      "premarket": 415.42,
+      "premarketChangePct": 0.41,
+      "premarketAsOf": "7:51 AM ET"
+    },
+    "GOOG": {
+      "prevClose": 291.78,
+      "premarket": 292.88,
+      "premarketChangePct": 0.38,
+      "premarketAsOf": "7:51 AM ET"
+    },
+    "AVGO": {
+      "prevClose": 324.3,
+      "premarket": 333.44,
+      "premarketChangePct": 2.82,
+      "premarketAsOf": "7:51 AM ET"
+    }
+  },
+  "indices": [
+    {
+      "name": "Golden Dragon (China)",
+      "value": "5,321.28",
+      "changePct": -1.49
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,344.73",
+      "changePct": 0.65
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "24,479.21",
+      "changePct": 1.45
+    },
+    {
+      "name": "SOX (semis)",
+      "value": "9,438.71",
+      "changePct": 2.74
+    }
+  ],
+  "tenYear": {
+    "value": "4.93%",
+    "changeBp": -1,
+    "asOfDate": "2026-11-30",
+    "source": "US Treasury daily par yield curve"
+  },
+  "crypto": [],
+  "cryptoTime": "8:00 AM ET prices (Coinbase)",
+  "errors": [
+    "Bitcoin (BTC): 400 Client Error: Bad Request for url: https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=60&start=2026-12-01T12%3A59%3A00%2B00%3A00&end=2026-12-01T12%3A59%3A59%2B00%3A00",
+    "Ethereum (ETH): 400 Client Error: Bad Request for url: https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=60&start=2026-12-01T12%3A59%3A00%2B00%3A00&end=2026-12-01T12%3A59%3A59%2B00%3A00"
+  ]
+}
