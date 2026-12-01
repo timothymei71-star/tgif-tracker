@@ -120,21 +120,39 @@
   "morning": {
     "label": "Morning Brief",
     "populated": true,
-    "reportDate": "November 30, 2026",
-    "periodStart": "Fri, Nov 27, 2026, market close (holiday-shortened session)",
-    "periodEnd": "Mon, Nov 30, 2026, 8:30 AM ET",
-    "lastUpdated": "Mon, Nov 30, 2026, 8:40 AM ET",
-    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. This morning's overnight news and filings snapshot was not available for this run, so coverage runs through about 9:50 PM ET on Friday, Nov 27; weekend and Monday pre-market news is not included.",
+    "reportDate": "December 1, 2026",
+    "periodStart": "Mon, Nov 30, 2026, 4:00 PM ET (market close)",
+    "periodEnd": "Tue, Dec 1, 2026, 7:51 AM ET",
+    "lastUpdated": "Tue, Dec 1, 2026, 8:05 AM ET",
+    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Web search was unavailable this run, so coverage is limited to the downloaded news and filings snapshot (final, 7:51 AM ET).",
     "revisions": [],
     "market": {
       "driver": {
-        "text": "Per WSJ, tech stocks jumped as investors took a break from AI jitters, with the Nasdaq composite finishing its best week since April and the Dow and S&P 500 also ending the week strong (Nov 27, 4:16 PM ET). WSJ also reported U.S. Treasury yields recovered from their pre-Thanksgiving retreat and moved higher as equities posted Black Friday gains and the U.S. dollar strengthened (4:10 PM ET). Written from the headline and the publisher's summary only.",
-        "sourceName": "WSJ",
-        "sourceUrl": "https://www.wsj.com/finance/stocks/stocks-poised-to-end-week-strong-as-investors-take-break-from-ai-jitters-ce6b2846?mod=rss_markets_main",
-        "pubTime": "Nov 27, 2026, 4:16 PM ET",
+        "text": "Per Bloomberg, US stock futures rose as the tech trade roared back, with Nvidia climbing ahead of reinstated CEO Jensen Huang's appearance before Congress and AI-linked stocks advancing (7:38 AM ET). WSJ said stocks were set to start December in the green after a strong Monday session (5:06 AM ET). Earlier, WSJ reported Asian stocks were mixed as the Anthropic CEO's call to limit the pace of AI model development tempered the AI trade (12:33 AM ET). The Financial Times reported eurozone inflation eased to 3.7% in November, still far above the ECB's 2% target. Written from headlines and publisher summaries only.",
+        "sourceName": "Bloomberg / WSJ / Financial Times",
+        "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/us-futures-rally-as-nvidia-s-surge-ripples-across-the-ai-complex",
+        "pubTime": "Dec 1, 2026, 7:38 AM ET",
         "sourceDepth": "headline"
       },
-      "calendar": []
+      "cryptoDriver": {
+        "text": "Per The Block, Anthropic released four cryptography papers and said the results had no practical consequences for today's security systems. CoinDesk reported bitcoin bounced after its worst month since 2022, with spot ETF outflows extending to a ninth straight day; The Block said spot bitcoin ETFs had their worst month on record for outflows in November, with analysts citing expectations of a December Fed rate hike. Written from headlines and publisher summaries only.",
+        "sourceName": "The Block / CoinDesk",
+        "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218"
+      },
+      "calendar": [
+        {
+          "time": "Today",
+          "text": "Nvidia CEO Jensen Huang appears before Congress (first Capitol Hill appearance; WSJ reports a closed-door briefing for lawmakers).",
+          "sourceName": "WSJ",
+          "sourceUrl": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main"
+        },
+        {
+          "time": "Later this week",
+          "text": "U.S. jobs data, per WSJ (headline and summary only).",
+          "sourceName": "WSJ",
+          "sourceUrl": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main"
+        }
+      ]
     },
     "tickers": [
       {
@@ -168,9 +186,54 @@
       {
         "ticker": "NVDA",
         "name": "NVIDIA Corp",
-        "status": "clean",
-        "items": [],
-        "cleanNote": "No material company news in this window."
+        "status": "updated",
+        "items": [
+          {
+            "type": "news",
+            "headline": "Bloomberg: Trump has floated a US government equity stake in Nvidia, Semafor reports",
+            "summary": "Bloomberg, citing Semafor, reported President Donald Trump has floated the possibility of the government taking an equity stake in Nvidia, a little over a year after a similar move with rival Intel. Bloomberg's Monday evening markets wrap said Nvidia rallied on the report. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake",
+            "pubTime": "Dec 1, 2026, 5:21 AM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "WSJ: Nvidia to supply over 200,000 chips to Israel as US expands Mideast chip exports",
+            "summary": "WSJ reported more than 200,000 advanced Nvidia chips will be deployed to build out AI infrastructure in Israel as the US ramps up exports of advanced American semiconductors to the region. Written from the headline and the publisher's summary only.",
+            "sourceName": "WSJ",
+            "sourceUrl": "https://www.wsj.com/tech/israel-qatar-to-get-up-to-500-000-u-s-made-chips-combined-for-ai-build-out-d9eddc78?mod=rss_Technology",
+            "pubTime": "Dec 1, 2026, 5:43 AM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "Bloomberg: Nvidia to unveil space data-center computers and US production at Washington expo",
+            "summary": "Bloomberg reported Nvidia is set to unveil a raft of AI advances, including data center computers designed for outer space, at a Washington expo, in a bid to return the focus to technology after weeks of scandal and turmoil. WSJ reported investors are eyeing CEO Jensen Huang's first appearance on Capitol Hill. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg / WSJ",
+            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-to-tout-space-computers-us-production-at-washington-expo",
+            "pubTime": "Dec 1, 2026, 5:00 AM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "Bloomberg: Malaysia asks US for list of Nvidia chip buyers to enforce export curbs",
+            "summary": "Bloomberg reported Malaysia has asked the US to list the companies importing Nvidia's AI chips, saying it lacked basic information needed to enforce Washington's tighter restrictions on advanced tech shipments. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement",
+            "pubTime": "Nov 30, 2026, 11:08 PM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "MarketWatch: Nvidia's 10-Q filing deadline of Dec. 4 is in focus",
+            "summary": "MarketWatch reported Nvidia is coming up on a key financial filing deadline; if it does not submit its 10-Q by Dec. 4, that could further fuel uncertainty, experts say. Written from the headline and the publisher's summary only.",
+            "sourceName": "MarketWatch",
+            "sourceUrl": "https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171?mod=mw_rss_topstories",
+            "pubTime": "Dec 1, 2026, 7:45 AM ET",
+            "sourceDepth": "headline"
+          }
+        ]
       },
       {
         "ticker": "TIGR",
