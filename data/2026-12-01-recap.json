@@ -1,0 +1,190 @@
+{
+  "label": "Daily Recap",
+  "populated": true,
+  "reportDate": "December 1, 2026",
+  "periodStart": "Mon, Nov 30, 2026, 4:00 PM ET (market close)",
+  "periodEnd": "Tue, Dec 1, 2026, 4:00 PM ET (market close)",
+  "lastUpdated": "Tue, Dec 1, 2026, 6:09 PM ET",
+  "revisions": [],
+  "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Web search was not used this run; coverage is limited to the downloaded news and filings snapshot (final). No analyst actions were found for the holdings in this window.",
+  "market": {
+    "driver": {
+      "text": "Per WSJ, U.S. stocks rose as traders continued a rotation back into AI bets, even as a resurgence in oil prices and Treasury yields kept a lid on gains (4:55 PM ET). Bloomberg reported chip stocks extended a three-day rally as Marvell raised its revenue outlook (4:25 PM ET), and MarketWatch said neocloud stocks such as CoreWeave and Nebius rose on reassuring comments from Nvidia CEO Jensen Huang and sector deal announcements (4:58 PM ET). WSJ said the 10-year Treasury yield firmed above 5%, its highest in about two weeks, ahead of expected weakness in jobs data (4:22 PM ET), and that oil futures had their sharpest single-day gain in almost three months on Middle East supply concerns (3:30 PM ET). The Financial Times reported BlackRock turned bullish on US stocks following the tech sell-off (5:06 PM ET). Written from headlines and publisher summaries only.",
+      "sourceName": "WSJ / Bloomberg / MarketWatch / Financial Times",
+      "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-on-continued-ai-strength-3035cd33?mod=rss_markets_main",
+      "pubTime": "Dec 1, 2026, 4:55 PM ET",
+      "sourceDepth": "headline"
+    },
+    "cryptoDriver": {
+      "text": "Per The Block, Coinbase said Anthropic's lattice cryptography research tests post-quantum assumptions but poses no practical threat to Bitcoin or Ethereum, and Bitget and others urged the industry to keep testing cryptographic defenses. Written from headlines and publisher summaries only.",
+      "sourceName": "The Block",
+      "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-01-coinbase-bitget-anthropic-quantum-research-post-quantum-448317"
+    },
+    "calendar": []
+  },
+  "tickers": [
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Ltd",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Alibaba files Hong Kong interim report on Form 6-K",
+          "summary": "Alibaba furnished its Hong Kong Interim Report for the first six months of the fiscal year ending March 31, 2027 as Exhibit 99.1 to a Form 6-K, filed Dec 1 (accepted 7:32 AM ET). Alibaba said the report is required as an issuer listed on The Stock Exchange of Hong Kong. The saved text covers the cover page only; the report's figures were not available. Alibaba closed up 0.59%.",
+          "sourceName": "SEC Form 6-K",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926133074/tm2630976d1_6k.htm",
+          "pubTime": "Dec 1, 2026, 7:32 AM ET",
+          "sourceDepth": "full"
+        }
+      ]
+    },
+    {
+      "ticker": "CRCL",
+      "name": "Circle Internet Group, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "ETHA",
+      "name": "iShares Ethereum Trust ETF",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "FUTU",
+      "name": "Futu Holdings Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "MarketWatch: Huang tells lawmakers Nvidia didn't believe its restricted chips would go to China",
+          "summary": "MarketWatch reported that in a closed-door House interview, Nvidia CEO Jensen Huang said the company did not believe it was selling chips that would go to China, and that the government did not warn him about a suspected Chinese spy. WSJ reported Huang said he does not think he gave Alice Huang sensitive Nvidia information, and Bloomberg reported he said the affair did not hurt US security. Nvidia closed up 2.7%. Written from the headline and the publisher's summary only.",
+          "sourceName": "MarketWatch / WSJ / Bloomberg",
+          "sourceUrl": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
+          "pubTime": "Dec 1, 2026, 5:03 PM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "Bloomberg: Nvidia VP said to have had affair with Huang is on leave",
+          "summary": "Bloomberg reported, citing a person familiar with the matter, that an Nvidia executive who reportedly had an affair with CEO Jensen Huang is on leave and has not been seen by employees in the office since news of the relationship broke. Written from the headline and the publisher's summary only.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-vp-who-is-said-to-have-had-affair-with-huang-is-on-leave",
+          "pubTime": "Dec 1, 2026, 4:29 PM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "Bloomberg: Nvidia unveils space data-center computers and US production at Washington event",
+          "summary": "Bloomberg reported Nvidia unveiled a raft of AI advances, including data center computers designed for outer space, at its GTC event in Washington, DC, in a bid to return the focus to technology after weeks of scandal and turmoil. Written from the headline and the publisher's summary only.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-to-tout-space-computers-us-production-at-washington-expo",
+          "pubTime": "Dec 1, 2026, 5:00 AM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "Bloomberg: Trump has floated a US government equity stake in Nvidia, Semafor reports",
+          "summary": "Bloomberg, citing Semafor, reported President Donald Trump has floated the possibility of the government taking an equity stake in Nvidia, a little over a year after a similar move with rival Intel. Written from the headline and the publisher's summary only.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake",
+          "pubTime": "Dec 1, 2026, 5:21 AM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "WSJ: Nvidia to supply over 200,000 chips to Israel as US expands Mideast chip exports",
+          "summary": "WSJ reported more than 200,000 advanced Nvidia chips will be deployed to build out AI infrastructure in Israel as the US ramps up exports of advanced American semiconductors to the region. Written from the headline and the publisher's summary only.",
+          "sourceName": "WSJ",
+          "sourceUrl": "https://www.wsj.com/tech/israel-qatar-to-get-up-to-500-000-u-s-made-chips-combined-for-ai-build-out-d9eddc78?mod=rss_Technology",
+          "pubTime": "Dec 1, 2026, 5:43 AM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "Bloomberg: Malaysia asks US for list of Nvidia chip buyers to enforce export curbs",
+          "summary": "Bloomberg reported Malaysia has asked the US to list the companies importing Nvidia's AI chips, saying it lacked basic information needed to enforce Washington's tighter restrictions on advanced tech shipments. Written from the headline and the publisher's summary only.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement",
+          "pubTime": "Nov 30, 2026, 11:08 PM ET",
+          "sourceDepth": "headline"
+        }
+      ]
+    },
+    {
+      "ticker": "TIGR",
+      "name": "UP Fintech Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "WSJ: SpaceX and Tesla get closer to a merger",
+          "summary": "WSJ's markets newsletter carried the headline 'SpaceX and Tesla Get Closer to a Merger', with the summary 'Plus, tech stocks rally and equities rise'. Tesla closed up 2.59%. Written from the headline and the publisher's summary only.",
+          "sourceName": "WSJ",
+          "sourceUrl": "https://www.wsj.com/finance/stocks/spacex-and-tesla-get-closer-to-a-merger-84f1449e?mod=rss_markets_main",
+          "pubTime": "Nov 30, 2026, 4:28 PM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "Tesla files additional proxy soliciting material (DEFA14A)",
+          "summary": "Tesla filed a DEFA14A (additional definitive proxy soliciting material) with the SEC, accepted 5:15 PM ET on Dec 1. The filing's content was not read; only its form type is stated here.",
+          "sourceName": "SEC EDGAR",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926133427/tm267596d18_defa14a.htm",
+          "pubTime": "Dec 1, 2026, 5:15 PM ET",
+          "sourceDepth": "headline"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Bloomberg: Google sued by parents trying to keep AI out of schools",
+          "summary": "Bloomberg reported a group of parents sued Google on Tuesday to curb the company's push to distribute its AI tools to students in K-12 schools. WSJ reported the class-action suit over 'AI Mode' search and other tools joins an intensifying outcry from schools, policymakers and employees. Alphabet (GOOG) closed up 1.65%. Written from the headline and the publisher's summary only.",
+          "sourceName": "Bloomberg / WSJ",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/google-sued-by-parents-trying-to-keep-ai-out-of-schools",
+          "pubTime": "Dec 1, 2026, 3:10 PM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "WSJ: Waymo picks AMD chips to power autonomous ride-hailing fleet",
+          "summary": "WSJ reported that under a multiyear agreement, AMD will embed computing technologies, including x86 processors for perception, planning and real-time vehicle control workloads, across Waymo's autonomous driving platform. Written from the headline and the publisher's summary only.",
+          "sourceName": "WSJ",
+          "sourceUrl": "https://www.wsj.com/business/autos/waymo-picks-amd-chips-to-power-autonomous-ride-hailing-fleet-b027adc8?mod=pls_whats_news_us_business_f",
+          "pubTime": "Dec 1, 2026, 12:43 PM ET",
+          "sourceDepth": "headline"
+        }
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    }
+  ],
+  "droppedLinks": []
+}
