@@ -1,0 +1,172 @@
+{
+  "label": "Daily Recap",
+  "populated": true,
+  "reportDate": "December 2, 2026",
+  "periodStart": "Tue, Dec 1, 2026, 4:00 PM ET (market close)",
+  "periodEnd": "Wed, Dec 2, 2026, 4:00 PM ET (market close)",
+  "lastUpdated": "Wed, Dec 2, 2026, 6:16 PM ET",
+  "revisions": [],
+  "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Web search was used to supplement the downloaded news and filings snapshot (final). No analyst actions were found for the holdings in this window.",
+  "market": {
+    "driver": {
+      "text": "Per WSJ, U.S. stocks finished mixed as the rebound in artificial-intelligence bets stalled. Bloomberg reported investors rotated out of chipmakers into other sectors as optimism over the US economy supported sentiment, and that Nvidia CEO Jensen Huang's testimony triggered a rotation out of tech. WSJ reported Treasury and eurozone bond yields rose, the dollar reached its highest level since March 2025 on expectations of faster Federal Reserve rate hikes, and oil posted moderate gains on attacks on shipping in the Strait of Hormuz. Salesforce fell on its revenue outlook, per Bloomberg, and Warren Buffett's death at 96 drew tributes. Written from headlines and publisher summaries only.",
+      "sourceName": "WSJ / Bloomberg",
+      "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-ai-rebound-stalls-cb21804f?mod=rss_markets_main",
+      "pubTime": "Dec 2, 2026, 4:45 PM ET",
+      "sourceDepth": "headline"
+    },
+    "cryptoDriver": {
+      "text": "Per CoinDesk, spot bitcoin ETF outflows extended to a tenth straight day as the price rebound faded; The Block reported bitcoin ETFs had a record $6.2 billion of outflows in November. Bloomberg said bitcoin missed out on this week's gains in stocks. Written from headlines and publisher summaries only.",
+      "sourceName": "CoinDesk / The Block / Bloomberg",
+      "sourceUrl": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"
+    },
+    "calendar": []
+  },
+  "tickers": [
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Ltd",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Reuters: Alibaba, Tencent and ByteDance shift some Nvidia budgets to domestic chips",
+          "summary": "Reuters reported, citing people familiar with the matter, that Alibaba, Tencent and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic alternatives after new US restrictions. Two sources said Alibaba's planned overseas spending on Nvidia chips and related hardware is larger than Tencent's, and that Alibaba plans to increase spending on T-Head, its in-house AI chip unit. Alibaba did not respond to a request for comment. Alibaba closed down 0.35%.",
+          "sourceName": "Reuters via KFGO",
+          "sourceUrl": "https://kfgo.com/2026/12/01/exclusive-tencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say/",
+          "pubTime": "Dec 2, 2026",
+          "sourceDepth": "full"
+        }
+      ]
+    },
+    {
+      "ticker": "CRCL",
+      "name": "Circle Internet Group, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "ETHA",
+      "name": "iShares Ethereum Trust ETF",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "FUTU",
+      "name": "Futu Holdings Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Huang acknowledged Nvidia chips were diverted to China; lawmakers press on",
+          "summary": "Bloomberg reported CEO Jensen Huang acknowledged in closed-door testimony before the House Foreign Affairs Committee that the company's chips had been diverted to China, reversing years of denials, but did not say whether Nvidia had broken any export control laws. Bloomberg earlier reported lawmakers said Huang showed a 'willful blindness' toward national security after about 11 hours of questions. The Financial Times reported Huang vowed to 'keep national security in mind', while a top Republican said he was 'very naive' about China espionage and Congress demanded details of his affair with an alleged spy. Nvidia closed down 3.16%. Written from the headline and the publisher's summary only.",
+          "sourceName": "Bloomberg / Financial Times",
+          "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-02/huang-says-nvidia-chips-diverted-to-china-video",
+          "pubTime": "Dec 2, 2026, 3:36 PM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "Attorney General says Nvidia is not a target of DOJ chip-sale probes",
+          "summary": "Bloomberg reported US Attorney General Todd Blanche said Nvidia isn't the target of any Justice Department probes into potential illegal chip sales. Bloomberg had reported the previous evening, citing people familiar with the matter, that authorities sent Nvidia subpoenas in recent weeks for help with criminal investigations into smuggling of advanced chips to China. Written from the headline and the publisher's summary only.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-02/doj-isn-t-investigating-nvidia-over-chip-sales-blanche-says",
+          "pubTime": "Dec 2, 2026, 1:58 PM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "General counsel Tim Teter questioned by House lawmakers",
+          "summary": "SCMP reported Nvidia General Counsel Tim Teter sat for a closed-door, transcribed interview with the House Foreign Affairs Committee and the Select Committee on China, a day after Huang's interview. The Financial Times had reported he faced questions over Huang's affairs and suspected chip smuggling by Nvidia customers. Written from the headline and the publisher's summary only.",
+          "sourceName": "South China Morning Post / Financial Times",
+          "sourceUrl": "https://www.scmp.com/news/us/diplomacy/article/3376631/nvidias-top-lawyer-questioned-us-congress-jensen-huang-returns-capitol-hill",
+          "pubTime": "Dec 2, 2026, 3:09 PM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "Huang makes surprise appearance at Nvidia's GTC conference in Washington",
+          "summary": "WSJ reported Huang got a warm reception at a surprise appearance at Nvidia's GTC conference while the company's general counsel briefed House members behind closed doors on security concerns. WSJ also reported tech stocks pared losses after the appearance. Written from the headline and the publisher's summary only.",
+          "sourceName": "WSJ",
+          "sourceUrl": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=rss_Technology",
+          "pubTime": "Dec 2, 2026, 12:21 PM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "Top Pentagon official defends Nvidia as a 'crown jewel'",
+          "summary": "Bloomberg reported a top Pentagon official defended Nvidia as crucial to US efforts to compete with China in open-source artificial intelligence. Written from the headline and the publisher's summary only.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-02/top-pentagon-official-defends-nvidia-as-america-s-crown-jewel",
+          "pubTime": "Dec 2, 2026, 2:58 PM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "Reuters: China's largest tech firms move some 2027 Nvidia spending to local chips",
+          "summary": "Reuters reported, citing four people familiar with the matter, that Tencent, Alibaba and ByteDance are redirecting part of their 2027 budgets for Nvidia chips and computing services to domestic alternatives after the US Commerce Department tightened limits last month on remote access to Nvidia computing in overseas data centres. The companies have not decided how much to reallocate. Nvidia declined to comment.",
+          "sourceName": "Reuters via KFGO",
+          "sourceUrl": "https://kfgo.com/2026/12/01/exclusive-tencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say/",
+          "pubTime": "Dec 2, 2026",
+          "sourceDepth": "full"
+        },
+        {
+          "type": "news",
+          "headline": "WSJ: Nvidia CFO says AI growth still on track, 10-Q nearly complete",
+          "summary": "WSJ's CFO Journal carried the headline 'Nvidia CFO Says AI Growth Still on Track, 10-Q Nearly Complete'. Written from the headline and the publisher's summary only.",
+          "sourceName": "WSJ",
+          "sourceUrl": "https://www.wsj.com/cfo-journal/nvidia-cfo-says-ai-growth-still-on-track-10-q-nearly-complete-6950b8e3?mod=pls_whats_news_us_business_f",
+          "pubTime": "Dec 2, 2026, 7:05 AM ET",
+          "sourceDepth": "headline"
+        }
+      ]
+    },
+    {
+      "ticker": "TIGR",
+      "name": "UP Fintech Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Bloomberg: Meta nears deal to lease AI chips from Google-Blackstone venture",
+          "summary": "Bloomberg reported, citing people familiar with the matter, that Meta is nearing a deal to rent AI chips from Crux AI, a computing company backed by Blackstone and Google parent Alphabet. Alphabet (GOOG) closed down 2.73%. Written from the headline and the publisher's summary only.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture",
+          "pubTime": "Dec 2, 2026, 2:06 PM ET",
+          "sourceDepth": "headline"
+        }
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    }
+  ],
+  "droppedLinks": []
+}
