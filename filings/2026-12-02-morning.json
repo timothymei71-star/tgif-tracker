@@ -1,0 +1,56 @@
+{
+ "mode": "morning",
+ "reportDate": "2026-12-02",
+ "generatedAt": "2026-12-02T07:51:45-05:00",
+ "lookbackHours": 30,
+ "final": true,
+ "source": "SEC EDGAR",
+ "entities": {
+  "BABA": "Alibaba Group Holding Ltd",
+  "CRCL": "Circle Internet Group, Inc.",
+  "ETHA": "iShares Ethereum Trust ETF",
+  "FUTU": "Futu Holdings Ltd",
+  "NVDA": "NVIDIA CORP",
+  "TIGR": "UP Fintech Holding Ltd",
+  "TSLA": "Tesla, Inc.",
+  "GOOG": "Alphabet Inc.",
+  "AVGO": "Broadcom Inc."
+ },
+ "filings": {
+  "BABA": [
+   {
+    "form": "6-K",
+    "filed": "2026-12-01",
+    "acceptedET": "2026-12-01 7:32 AM ET",
+    "items": "",
+    "description": "FORM 6-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926133074/tm2630976d1_6k.htm",
+    "indexUrl": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926133074/0001104659-26-133074-index.htm",
+    "textFiles": [
+     "filings/text/2026-12-02/BABA-6-K-000110465926133074-0.txt"
+    ],
+    "excerpt": "6-K 1 tm2630976d1_6k.htm FORM 6-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 6-K Report of Foreign Private Issuer Pursuant to Rule 13a-16 or 15d-16 Under the Securities Exchange Act of 1934 For the month of December, 2026 Commission File Number: 001-36614 Alibaba Group Holding Limited (Registrant\u2019s name) 26/F Tower One, Times Square 1 Matheson Street Causeway Bay Hong Kong S.A.R. People\u2019s Republic of China (Address of principal executive office) Indicate by check mark whether the registrant files or will file annual reports under cover of Form 20-F or Form 40-F: Form 20-F x Form 40-F \u00a8 EXPLANATORY NOTE As an issuer listed on The Stock Exchange of Hong Kong Limited , we are required to prepare an interim report in respect of the first six months of each fiscal year (the \u201cInterim Report\u201d) pursuant to Rule 13.48(1) of the Rules Governing the Listing of Securities on The Stock Exchange of Hong Kong Limited . We are furnishing our Interim Report in respect of the first six months of the fiscal year ending March 31, 2027 as Exhibit 99.1 of this current report on Form 6-K. 2 EXHIBITS Exhibit 99.1 \u2013 Hong Kong Interim Report for Fiscal Year 2027 3 SIGNATURES Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized. ALIBABA GROUP HOLDING LIMITED Date: December 1, 2026 By: /s/ Kevin Jinwei ZHANG Name: Kevin Jinwei ZHANG Title: Company Secretary 4",
+    "textChars": 1519
+   }
+  ],
+  "CRCL": [],
+  "ETHA": [],
+  "FUTU": [],
+  "NVDA": [],
+  "TIGR": [],
+  "TSLA": [
+   {
+    "form": "DEFA14A",
+    "filed": "2026-12-01",
+    "acceptedET": "2026-12-01 5:15 PM ET",
+    "items": "",
+    "description": "DEFA14A",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926133427/tm267596d18_defa14a.htm",
+    "indexUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000110465926133427/0001104659-26-133427-index.htm"
+   }
+  ],
+  "GOOG": [],
+  "AVGO": []
+ },
+ "errors": []
+}
