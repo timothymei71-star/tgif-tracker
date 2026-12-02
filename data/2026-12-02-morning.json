@@ -1,0 +1,134 @@
+{
+  "label": "Morning Brief",
+  "populated": true,
+  "reportDate": "December 2, 2026",
+  "periodStart": "Tue, Dec 1, 2026, 4:00 PM ET (market close)",
+  "periodEnd": "Wed, Dec 2, 2026, 7:51 AM ET",
+  "lastUpdated": "Wed, Dec 2, 2026, 7:53 AM ET",
+  "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Web search was not used this run; coverage is limited to the downloaded news and filings snapshot (final, 7:51 AM ET).",
+  "revisions": [],
+  "market": {
+    "driver": {
+      "text": "Per Bloomberg, Nasdaq 100 futures slipped as a multi-day rebound in chipmakers faded after lawmakers criticized Nvidia CEO Jensen Huang following his congressional testimony; Bloomberg's morning brief also reported US equity futures fell and that Warren Buffett has died at 96. WSJ reported Treasury and eurozone bond yields rose on equity gains and prospects of interest-rate hikes, and that Brent crude was above $95 a barrel after settling nearly 5% higher in the prior session on Middle East attacks. Written from headlines and publisher summaries only.",
+      "sourceName": "Bloomberg / WSJ",
+      "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-brief-12-02-2026-video",
+      "pubTime": "Dec 2, 2026, 7:16 AM ET",
+      "sourceDepth": "headline"
+    },
+    "cryptoDriver": {
+      "text": "Per CoinDesk, spot bitcoin ETF outflows extended to a tenth straight day as the price rebound faded; The Block reported bitcoin ETFs had a record $6.2 billion of outflows in November. Written from headlines and publisher summaries only.",
+      "sourceName": "CoinDesk / The Block",
+      "sourceUrl": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"
+    },
+    "calendar": [
+      {
+        "time": "Today",
+        "text": "Nvidia general counsel Tim Teter is set to testify next, following Jensen Huang's hearing, per Bloomberg.",
+        "sourceName": "Bloomberg",
+        "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-brief-12-02-2026-video"
+      }
+    ]
+  },
+  "tickers": [
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "CRCL",
+      "name": "Circle Internet Group, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "ETHA",
+      "name": "iShares Ethereum Trust ETF",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "FUTU",
+      "name": "Futu Holdings Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Bloomberg: Huang acknowledges Nvidia chips were diverted to China",
+          "summary": "Bloomberg reported Nvidia CEO Jensen Huang acknowledged under oath that the company's AI chips were diverted into China, reversing years of denials that such breaches had occurred. Written from the headline and the publisher's summary only.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
+          "pubTime": "Dec 1, 2026, 10:57 PM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "Bloomberg: Lawmakers accuse Huang of 'willful blindness'",
+          "summary": "Bloomberg reported US lawmakers said Huang demonstrated a 'willful blindness' toward national security, after he fielded questions for about 11 hours on his affair with an alleged Chinese spy and the diversion of AI chips to China. Written from the headline and the publisher's summary only.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-02/five-takeaways-from-huang-s-11-hour-questioning-in-washington",
+          "pubTime": "Dec 2, 2026, 2:58 AM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "Bloomberg: DOJ sent Nvidia subpoenas in chip-smuggling probes",
+          "summary": "Bloomberg reported, citing people familiar with the matter, that US authorities sent subpoenas to Nvidia in recent weeks for help with ongoing criminal investigations into smuggling of advanced chips to China. Written from the headline and the publisher's summary only.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-02/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes",
+          "pubTime": "Dec 1, 2026, 8:58 PM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "Financial Times: Nvidia general counsel Tim Teter faces questions on Capitol Hill",
+          "summary": "The Financial Times reported Nvidia's general counsel faces questions over Huang's affairs and suspected chip smuggling by Nvidia customers. Written from the headline and the publisher's summary only.",
+          "sourceName": "Financial Times",
+          "sourceUrl": "https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1",
+          "pubTime": "Dec 2, 2026, 6:17 AM ET",
+          "sourceDepth": "headline"
+        }
+      ]
+    },
+    {
+      "ticker": "TIGR",
+      "name": "UP Fintech Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    }
+  ],
+  "droppedLinks": []
+}

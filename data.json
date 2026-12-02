@@ -192,37 +192,31 @@
   "morning": {
     "label": "Morning Brief",
     "populated": true,
-    "reportDate": "December 1, 2026",
-    "periodStart": "Mon, Nov 30, 2026, 4:00 PM ET (market close)",
-    "periodEnd": "Tue, Dec 1, 2026, 7:51 AM ET",
-    "lastUpdated": "Tue, Dec 1, 2026, 8:05 AM ET",
-    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Web search was unavailable this run, so coverage is limited to the downloaded news and filings snapshot (final, 7:51 AM ET).",
+    "reportDate": "December 2, 2026",
+    "periodStart": "Tue, Dec 1, 2026, 4:00 PM ET (market close)",
+    "periodEnd": "Wed, Dec 2, 2026, 7:51 AM ET",
+    "lastUpdated": "Wed, Dec 2, 2026, 7:53 AM ET",
+    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Web search was not used this run; coverage is limited to the downloaded news and filings snapshot (final, 7:51 AM ET).",
     "revisions": [],
     "market": {
       "driver": {
-        "text": "Per Bloomberg, US stock futures rose as the tech trade roared back, with Nvidia climbing ahead of reinstated CEO Jensen Huang's appearance before Congress and AI-linked stocks advancing (7:38 AM ET). WSJ said stocks were set to start December in the green after a strong Monday session (5:06 AM ET). Earlier, WSJ reported Asian stocks were mixed as the Anthropic CEO's call to limit the pace of AI model development tempered the AI trade (12:33 AM ET). The Financial Times reported eurozone inflation eased to 3.7% in November, still far above the ECB's 2% target. Written from headlines and publisher summaries only.",
-        "sourceName": "Bloomberg / WSJ / Financial Times",
-        "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/us-futures-rally-as-nvidia-s-surge-ripples-across-the-ai-complex",
-        "pubTime": "Dec 1, 2026, 7:38 AM ET",
+        "text": "Per Bloomberg, Nasdaq 100 futures slipped as a multi-day rebound in chipmakers faded after lawmakers criticized Nvidia CEO Jensen Huang following his congressional testimony; Bloomberg's morning brief also reported US equity futures fell and that Warren Buffett has died at 96. WSJ reported Treasury and eurozone bond yields rose on equity gains and prospects of interest-rate hikes, and that Brent crude was above $95 a barrel after settling nearly 5% higher in the prior session on Middle East attacks. Written from headlines and publisher summaries only.",
+        "sourceName": "Bloomberg / WSJ",
+        "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-brief-12-02-2026-video",
+        "pubTime": "Dec 2, 2026, 7:16 AM ET",
         "sourceDepth": "headline"
       },
       "cryptoDriver": {
-        "text": "Per The Block, Anthropic released four cryptography papers and said the results had no practical consequences for today's security systems. CoinDesk reported bitcoin bounced after its worst month since 2022, with spot ETF outflows extending to a ninth straight day; The Block said spot bitcoin ETFs had their worst month on record for outflows in November, with analysts citing expectations of a December Fed rate hike. Written from headlines and publisher summaries only.",
-        "sourceName": "The Block / CoinDesk",
-        "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218"
+        "text": "Per CoinDesk, spot bitcoin ETF outflows extended to a tenth straight day as the price rebound faded; The Block reported bitcoin ETFs had a record $6.2 billion of outflows in November. Written from headlines and publisher summaries only.",
+        "sourceName": "CoinDesk / The Block",
+        "sourceUrl": "https://www.coindesk.com/markets/2026/12/02/spot-bitcoin-etf-outflow-streak-hits-10-days-as-price-rebound-fades"
       },
       "calendar": [
         {
           "time": "Today",
-          "text": "Nvidia CEO Jensen Huang appears before Congress (first Capitol Hill appearance; WSJ reports a closed-door briefing for lawmakers).",
-          "sourceName": "WSJ",
-          "sourceUrl": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?mod=rss_markets_main"
-        },
-        {
-          "time": "Later this week",
-          "text": "U.S. jobs data, per WSJ (headline and summary only).",
-          "sourceName": "WSJ",
-          "sourceUrl": "https://www.wsj.com/finance/commodities-futures/gold-slips-on-stronger-dollar-hawkish-fed-expectations-96c8267a?mod=rss_markets_main"
+          "text": "Nvidia general counsel Tim Teter is set to testify next, following Jensen Huang's hearing, per Bloomberg.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-brief-12-02-2026-video"
         }
       ]
     },
@@ -262,47 +256,38 @@
         "items": [
           {
             "type": "news",
-            "headline": "Bloomberg: Trump has floated a US government equity stake in Nvidia, Semafor reports",
-            "summary": "Bloomberg, citing Semafor, reported President Donald Trump has floated the possibility of the government taking an equity stake in Nvidia, a little over a year after a similar move with rival Intel. Bloomberg's Monday evening markets wrap said Nvidia rallied on the report. Written from the headline and the publisher's summary only.",
+            "headline": "Bloomberg: Huang acknowledges Nvidia chips were diverted to China",
+            "summary": "Bloomberg reported Nvidia CEO Jensen Huang acknowledged under oath that the company's AI chips were diverted into China, reversing years of denials that such breaches had occurred. Written from the headline and the publisher's summary only.",
             "sourceName": "Bloomberg",
-            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake",
-            "pubTime": "Dec 1, 2026, 5:21 AM ET",
+            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
+            "pubTime": "Dec 1, 2026, 10:57 PM ET",
             "sourceDepth": "headline"
           },
           {
             "type": "news",
-            "headline": "WSJ: Nvidia to supply over 200,000 chips to Israel as US expands Mideast chip exports",
-            "summary": "WSJ reported more than 200,000 advanced Nvidia chips will be deployed to build out AI infrastructure in Israel as the US ramps up exports of advanced American semiconductors to the region. Written from the headline and the publisher's summary only.",
-            "sourceName": "WSJ",
-            "sourceUrl": "https://www.wsj.com/tech/israel-qatar-to-get-up-to-500-000-u-s-made-chips-combined-for-ai-build-out-d9eddc78?mod=rss_Technology",
-            "pubTime": "Dec 1, 2026, 5:43 AM ET",
-            "sourceDepth": "headline"
-          },
-          {
-            "type": "news",
-            "headline": "Bloomberg: Nvidia to unveil space data-center computers and US production at Washington expo",
-            "summary": "Bloomberg reported Nvidia is set to unveil a raft of AI advances, including data center computers designed for outer space, at a Washington expo, in a bid to return the focus to technology after weeks of scandal and turmoil. WSJ reported investors are eyeing CEO Jensen Huang's first appearance on Capitol Hill. Written from the headline and the publisher's summary only.",
-            "sourceName": "Bloomberg / WSJ",
-            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/nvidia-to-tout-space-computers-us-production-at-washington-expo",
-            "pubTime": "Dec 1, 2026, 5:00 AM ET",
-            "sourceDepth": "headline"
-          },
-          {
-            "type": "news",
-            "headline": "Bloomberg: Malaysia asks US for list of Nvidia chip buyers to enforce export curbs",
-            "summary": "Bloomberg reported Malaysia has asked the US to list the companies importing Nvidia's AI chips, saying it lacked basic information needed to enforce Washington's tighter restrictions on advanced tech shipments. Written from the headline and the publisher's summary only.",
+            "headline": "Bloomberg: Lawmakers accuse Huang of 'willful blindness'",
+            "summary": "Bloomberg reported US lawmakers said Huang demonstrated a 'willful blindness' toward national security, after he fielded questions for about 11 hours on his affair with an alleged Chinese spy and the diversion of AI chips to China. Written from the headline and the publisher's summary only.",
             "sourceName": "Bloomberg",
-            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-01/malaysia-asks-us-for-nvidia-chip-buyer-list-to-aid-enforcement",
-            "pubTime": "Nov 30, 2026, 11:08 PM ET",
+            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-02/five-takeaways-from-huang-s-11-hour-questioning-in-washington",
+            "pubTime": "Dec 2, 2026, 2:58 AM ET",
             "sourceDepth": "headline"
           },
           {
             "type": "news",
-            "headline": "MarketWatch: Nvidia's 10-Q filing deadline of Dec. 4 is in focus",
-            "summary": "MarketWatch reported Nvidia is coming up on a key financial filing deadline; if it does not submit its 10-Q by Dec. 4, that could further fuel uncertainty, experts say. Written from the headline and the publisher's summary only.",
-            "sourceName": "MarketWatch",
-            "sourceUrl": "https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171?mod=mw_rss_topstories",
-            "pubTime": "Dec 1, 2026, 7:45 AM ET",
+            "headline": "Bloomberg: DOJ sent Nvidia subpoenas in chip-smuggling probes",
+            "summary": "Bloomberg reported, citing people familiar with the matter, that US authorities sent subpoenas to Nvidia in recent weeks for help with ongoing criminal investigations into smuggling of advanced chips to China. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-02/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes",
+            "pubTime": "Dec 1, 2026, 8:58 PM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "Financial Times: Nvidia general counsel Tim Teter faces questions on Capitol Hill",
+            "summary": "The Financial Times reported Nvidia's general counsel faces questions over Huang's affairs and suspected chip smuggling by Nvidia customers. Written from the headline and the publisher's summary only.",
+            "sourceName": "Financial Times",
+            "sourceUrl": "https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1",
+            "pubTime": "Dec 2, 2026, 6:17 AM ET",
             "sourceDepth": "headline"
           }
         ]
