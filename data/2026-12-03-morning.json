@@ -1,0 +1,173 @@
+{
+  "label": "Morning Brief",
+  "populated": true,
+  "reportDate": "December 3, 2026",
+  "periodStart": "Wed, Dec 2, 2026, 4:00 PM ET (market close)",
+  "periodEnd": "Thu, Dec 3, 2026, 7:52 AM ET",
+  "lastUpdated": "Thu, Dec 3, 2026, 7:54 AM ET",
+  "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Web search was used to supplement the downloaded news and filings snapshot (final, 7:52 AM ET). No analyst actions were found for the holdings in this window.",
+  "revisions": [],
+  "market": {
+    "driver": {
+      "text": "A warning about threats to encryption is the main overnight story. Bloomberg reported bitcoin fell to its lowest level since 2024 on concern that AI could threaten the security of cryptocurrencies, sending US equity futures lower, and that global government bonds rallied as investors sought safer assets. Reuters reported stock index futures fell as investors also awaited Nvidia CEO Jensen Huang's Senate hearing and weighed fears of a hawkish Federal Reserve; crypto-linked stocks dropped, while cybersecurity and quantum computing stocks rose.",
+      "sourceName": "Bloomberg / Reuters via KFGO",
+      "sourceUrl": "https://kfgo.com/2026/12/03/wall-st-futures-fall-as-investors-await-huangs-senate-hearing/",
+      "pubTime": "Dec 3, 2026",
+      "sourceDepth": "headline"
+    },
+    "cryptoDriver": {
+      "text": "Reuters reported crypto prices fell after the US National Security Agency said unspecified discoveries by AI companies posed a threat to cryptographic systems, and technology companies including OpenAI, Anthropic, Microsoft and Google jointly urged organizations to adopt post-quantum cryptography. The report said no practical attack on bitcoin's cryptography had been publicly shown, citing an industry executive.",
+      "sourceName": "Reuters via Euronext Live",
+      "sourceUrl": "https://live.euronext.com/en/financial-news/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm"
+    },
+    "calendar": [
+      {
+        "time": "Today",
+        "text": "Nvidia CEO Jensen Huang testifies publicly before the Senate Banking Committee.",
+        "sourceName": "Bloomberg",
+        "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-03/bloomberg-brief-12-03-2026-video"
+      },
+      {
+        "time": "Today",
+        "text": "Weekly jobless claims and a November services-sector activity reading are due. The November jobs report follows Friday.",
+        "sourceName": "Reuters via KFGO",
+        "sourceUrl": "https://kfgo.com/2026/12/03/wall-st-futures-fall-as-investors-await-huangs-senate-hearing/"
+      },
+      {
+        "time": "Today",
+        "text": "Tesla annual shareholder meeting; the proxy asks shareholders to re-elect Elon Musk, Robyn Denholm and JB Straubel to the board.",
+        "sourceName": "Reuters via Investing.com",
+        "sourceUrl": "https://www.investing.com/news/stock-market-news/tesla-asks-shareholders-to-reelect-musk-denholm-and-straubel-at-december-annual-meeting-4957034"
+      }
+    ]
+  },
+  "tickers": [
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Ltd",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Reuters: Alibaba had input on feedback about planned Nvidia chip sale conditions",
+          "summary": "Reuters reported that, according to a congressional committee, Alibaba and ByteDance had input into feedback the US administration received this year on conditions it planned to place on sales of Nvidia AI chips to China. It is unclear whether the Commerce Department adopted any changes. Alibaba did not respond to a request for comment.",
+          "sourceName": "Reuters via KFGO",
+          "sourceUrl": "https://kfgo.com/2026/12/03/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-on-planned-chip-sale-guardrails/",
+          "pubTime": "Dec 3, 2026",
+          "sourceDepth": "full"
+        }
+      ]
+    },
+    {
+      "ticker": "CRCL",
+      "name": "Circle Internet Group, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "ETHA",
+      "name": "iShares Ethereum Trust ETF",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "FUTU",
+      "name": "Futu Holdings Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Huang due to testify publicly before the Senate Banking Committee",
+          "summary": "Bloomberg reported Nvidia CEO Jensen Huang is set to testify publicly before the Senate Banking Committee on Thursday. Written from the headline and the publisher's summary only.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-03/bloomberg-brief-12-03-2026-video",
+          "pubTime": "Dec 3, 2026, 7:23 AM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "Lawmakers say Nvidia's top lawyer contradicted Huang",
+          "summary": "WSJ reported top lawmakers said General Counsel Tim Teter contradicted parts of CEO Jensen Huang's account, ahead of Huang's public hearing Thursday. Written from the headline and the publisher's summary only.",
+          "sourceName": "WSJ",
+          "sourceUrl": "https://www.wsj.com/politics/national-security/takeaways-from-day-two-of-clashing-nvidia-testimonies-on-capitol-hill-36724e1f?mod=rss_Technology",
+          "pubTime": "Dec 2, 2026, 11:15 PM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "Committee chair criticizes Teter's testimony",
+          "summary": "The Financial Times reported US lawmaker John Moolenaar criticized Nvidia's top lawyer for 'alarming cluelessness' and described the testimony as part of 'a pattern of disregard for national security'. Written from the headline and the publisher's summary only.",
+          "sourceName": "Financial Times",
+          "sourceUrl": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1",
+          "pubTime": "Dec 2, 2026, 10:13 PM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "Reuters: Chinese tech firms had input on Nvidia's feedback about planned chip sale conditions",
+          "summary": "Reuters reported that, according to a House Foreign Affairs Committee summary of Teter's testimony, the Commerce Department shared proposed conditions for AI chip sales to China with Nvidia in early 2026, and Nvidia then sought input from Alibaba, ByteDance and possibly Tencent and Baidu before relaying their position to US agencies. It is unclear whether Commerce adopted any of the changes. Nvidia did not respond to a request for comment.",
+          "sourceName": "Reuters via KFGO",
+          "sourceUrl": "https://kfgo.com/2026/12/03/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-on-planned-chip-sale-guardrails/",
+          "pubTime": "Dec 3, 2026",
+          "sourceDepth": "full"
+        },
+        {
+          "type": "news",
+          "headline": "DayOne to end contracts with Megaspeed unit",
+          "summary": "Bloomberg reported DayOne Data Centers is terminating its contracts with a unit of Megaspeed International, the Singaporean company at the center of a chip-smuggling controversy surrounding Nvidia. Written from the headline and the publisher's summary only.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs",
+          "pubTime": "Dec 2, 2026, 8:59 PM ET",
+          "sourceDepth": "headline"
+        }
+      ]
+    },
+    {
+      "ticker": "TIGR",
+      "name": "UP Fintech Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Bloomberg: Tesla's valuation raises overpayment risk for SpaceX investors in proposed merger",
+          "summary": "Bloomberg reported Elon Musk wants to combine SpaceX and Tesla in what would be the largest merger ever, and that investors on the SpaceX side could end up with the short end of the deal given the price of Tesla's stock. Written from the headline and the publisher's summary only.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-03/tesla-s-expensive-stock-means-spacex-risks-overpaying-in-merger",
+          "pubTime": "Dec 3, 2026, 6:15 AM ET",
+          "sourceDepth": "headline"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    }
+  ],
+  "droppedLinks": []
+}
