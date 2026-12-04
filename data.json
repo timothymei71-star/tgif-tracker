@@ -2,48 +2,39 @@
   "recap": {
     "label": "Daily Recap",
     "populated": true,
-    "reportDate": "December 3, 2026",
-    "periodStart": "Wed, Dec 2, 2026, 4:00 PM ET (market close)",
-    "periodEnd": "Thu, Dec 3, 2026, 4:00 PM ET (market close)",
-    "lastUpdated": "Thu, Dec 3, 2026, 6:21 PM ET",
+    "reportDate": "December 4, 2026",
+    "periodStart": "Thu, Dec 3, 2026, 4:00 PM ET (market close)",
+    "periodEnd": "Fri, Dec 4, 2026, 4:00 PM ET (market close)",
+    "lastUpdated": "Fri, Dec 4, 2026, 6:16 PM ET",
+    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Some stories published shortly after the 4:00 PM close, including Nvidia's filing delay, are included; Nvidia's closing price came before that disclosure was reported. Nvidia's late-filing notice itself was not in the downloaded filings and was not read. Web search was used to supplement the downloaded news and filings snapshot (final). No analyst actions were found for the holdings in this window.",
     "revisions": [],
-    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Web search was used to supplement the downloaded news and filings snapshot (final). No analyst actions were found in the analyst data for the holdings in this window. Developments after the 4:00 PM close, including the outcome of Tesla's annual meeting, are outside this window.",
     "market": {
       "driver": {
-        "text": "Per WSJ, U.S. stocks finished mixed: crypto assets sold off on warnings about risks to the encryption that secures digital currencies, and traders rotated out of Nvidia into other chip makers after CEO Jensen Huang's Senate testimony. Circle closed down 9.49% and the iShares Ethereum Trust closed down 3.55%; The Block reported crypto-related stocks fell sharply. WSJ reported Treasury yields were little changed as investors awaited the November jobs report ahead of next week's Federal Reserve decision. Reuters reported weekly jobless claims fell to 181,000, the lowest since May 1969, and the ISM services index rose to 55.8 in November from 54.5.",
-        "sourceName": "WSJ / The Block / Reuters via The Spokesman-Review",
-        "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-after-nvidia-ceos-senate-testimony-e08c4470?mod=rss_markets_main",
-        "pubTime": "Dec 3, 2026, 4:54 PM ET",
-        "sourceDepth": "headline"
+        "text": "Stocks fell on renewed doubts about the AI trade, led by technology and chip shares including Nvidia and Broadcom. In a midday story, Reuters cited a Wall Street Journal report that OpenAI was falling behind internal fourth-quarter revenue targets, along with a report that Nvidia would delay its quarterly filing, and said the chip index and data-center companies dropped sharply. The November jobs report showed an unexpected loss of jobs; investors still widely expected a quarter-point Federal Reserve rate increase next week, while traders pulled back on bets for further increases next year.",
+        "sourceName": "Reuters via The Spokesman-Review",
+        "sourceUrl": "https://www.spokesman.com/stories/2026/dec/04/wall-street-sinks-as-nvidia-fuels-fresh-ai-jitters/",
+        "pubTime": "Dec 4, 2026",
+        "sourceDepth": "full"
       },
       "cryptoDriver": {
-        "text": "Reuters reported crypto assets sold off after the US National Security Agency warned of AI discoveries affecting cryptography in use, and technology companies including OpenAI, Anthropic, Microsoft and Google urged adoption of post-quantum cryptography. Coinbase's CEO declared a 'code red' to speed up post-quantum work, Binance said the fears were overblown, and the Ethereum Foundation targets 2029 for full quantum protection.",
-        "sourceName": "Reuters via Daily Maverick",
-        "sourceUrl": "https://www.dailymaverick.co.za/article/2026-12-03-crypto-market-value-plunges-below-2-trillion-after-big-tech-encryption-warning/"
+        "text": "WSJ reported bitcoin fell to its lowest level since January 2024 amid growing concerns over the security of the cryptography underpinning digital assets.",
+        "sourceName": "WSJ",
+        "sourceUrl": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main"
       },
       "calendar": [],
       "dataRelease": {
-        "name": "Initial jobless claims (week ended Nov. 28)",
-        "actual": "181,000",
-        "expected": "195,000 (Reuters poll)"
+        "name": "November jobs report (nonfarm payrolls)",
+        "actual": "-6,000 jobs; unemployment 4.0%",
+        "expected": "About +90,000 jobs (Reuters poll)"
       }
     },
     "tickers": [
       {
         "ticker": "BABA",
         "name": "Alibaba Group Holding Ltd",
-        "status": "updated",
-        "items": [
-          {
-            "type": "news",
-            "headline": "Reuters: Alibaba had input on feedback about planned Nvidia chip sale conditions",
-            "summary": "Reuters reported that, according to a congressional committee, Alibaba and ByteDance had input into feedback the US administration received this year on conditions it planned to place on sales of Nvidia AI chips to China. It is unclear whether the Commerce Department adopted any changes. Alibaba did not respond to a request for comment. Alibaba closed down 1.11%.",
-            "sourceName": "Reuters via KFGO",
-            "sourceUrl": "https://kfgo.com/2026/12/03/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-on-planned-chip-sale-guardrails/",
-            "pubTime": "Dec 3, 2026",
-            "sourceDepth": "full"
-          }
-        ]
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
       },
       {
         "ticker": "CRCL",
@@ -62,9 +53,18 @@
       {
         "ticker": "FUTU",
         "name": "Futu Holdings Ltd",
-        "status": "clean",
-        "items": [],
-        "cleanNote": "No material company news in this window."
+        "status": "updated",
+        "items": [
+          {
+            "type": "filing",
+            "headline": "Futu dissolves a China variable interest entity and its subsidiary",
+            "summary": "In a 6-K, Futu said Haikou Futu Information Services, a previously consolidated variable interest entity in mainland China, and its subsidiary Hainan Caixuetang Education Network Technology have completed deregistration and dissolution. Neither had material ongoing operations, and Futu said there was no material impact on its business, financial condition or results. Shenzhen Futu Network Technology is now its sole remaining variable interest entity. Futu closed down 3.55%.",
+            "sourceName": "SEC filing (6-K)",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1754581/000110465926134537/tm2630658d1_6k.htm",
+            "pubTime": "Dec 4, 2026, 6:13 AM ET",
+            "sourceDepth": "full"
+          }
+        ]
       },
       {
         "ticker": "NVDA",
@@ -73,47 +73,83 @@
         "items": [
           {
             "type": "news",
-            "headline": "Huang testifies to Senate Banking Committee, pledges tighter export compliance",
-            "summary": "AP reported CEO Jensen Huang pledged tighter export compliance in public testimony and said he never knowingly gave confidential information to Alice Huang and did not believe she was a spy. He said Megaspeed was not diverting chips and that Nvidia put it on its no-sell list in June 2025. The committee voted to subpoena Commerce Secretary Howard Lutnick if he does not appear at a Dec. 17 public hearing. Nvidia closed down 0.76%.",
-            "sourceName": "AP via Spectrum News",
-            "sourceUrl": "https://spectrumlocalnews.com/us/snplus/politics/2026/12/03/jensen-huang-to-testify-publicly-senate-banking-committee",
-            "pubTime": "Dec 3, 2026, 2:38 PM ET",
-            "sourceDepth": "full"
-          },
-          {
-            "type": "news",
-            "headline": "Senators say more scrutiny is coming after the hearing",
-            "summary": "MarketWatch reported several senators who questioned Huang have called for more questioning and subpoenas. Bloomberg reported the hearing covered Huang's extramarital affair with a woman suspected of ties to Chinese intelligence and how the company's advanced AI chips are reaching China, and that senators warned there is more to come. Written from the headline and the publisher's summary only.",
-            "sourceName": "MarketWatch / Bloomberg",
-            "sourceUrl": "https://www.marketwatch.com/story/congress-is-fired-up-about-nvidia-jensen-huangs-washington-problems-are-just-beginning-3df0e255?mod=mw_rss_topstories",
-            "pubTime": "Dec 3, 2026, 4:26 PM ET",
-            "sourceDepth": "headline"
-          },
-          {
-            "type": "news",
-            "headline": "Lawmakers say Nvidia's top lawyer contradicted Huang",
-            "summary": "WSJ reported top lawmakers said General Counsel Tim Teter contradicted parts of Huang's account, ahead of Thursday's public hearing. The Financial Times reported US lawmaker John Moolenaar criticized Teter for 'alarming cluelessness' and described the testimony as part of 'a pattern of disregard for national security'. Written from the headline and the publisher's summary only.",
-            "sourceName": "WSJ / Financial Times",
-            "sourceUrl": "https://www.wsj.com/politics/national-security/takeaways-from-day-two-of-clashing-nvidia-testimonies-on-capitol-hill-36724e1f?mod=rss_Technology",
-            "pubTime": "Dec 2, 2026, 11:15 PM ET",
-            "sourceDepth": "headline"
-          },
-          {
-            "type": "news",
-            "headline": "Reuters: Chinese tech firms had input on Nvidia's feedback about planned chip sale conditions",
-            "summary": "Reuters reported that, according to a House Foreign Affairs Committee summary of Teter's testimony, the Commerce Department shared proposed conditions for AI chip sales to China with Nvidia in early 2026, and Nvidia then sought input from Alibaba, ByteDance and possibly Tencent and Baidu before relaying their position to US agencies. It is unclear whether Commerce adopted any of the changes. Nvidia did not respond to a request for comment.",
-            "sourceName": "Reuters via KFGO",
-            "sourceUrl": "https://kfgo.com/2026/12/03/nvidia-lawyer-says-chinese-tech-giants-gave-us-government-feedback-on-planned-chip-sale-guardrails/",
-            "pubTime": "Dec 3, 2026",
-            "sourceDepth": "full"
-          },
-          {
-            "type": "news",
-            "headline": "DayOne to end contracts with Megaspeed unit",
-            "summary": "Bloomberg reported DayOne Data Centers is terminating its contracts with a unit of Megaspeed International, the Singaporean company at the center of a chip-smuggling controversy surrounding Nvidia. Written from the headline and the publisher's summary only.",
+            "headline": "Nvidia delays its quarterly report, citing material weaknesses in internal controls",
+            "summary": "Bloomberg reported after the close that Nvidia delayed its quarterly filing with the SEC, citing \"material weaknesses in its internal control over financial reporting.\" Written from the headline and the publisher's summary only.",
             "sourceName": "Bloomberg",
-            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-03/dayone-cuts-ties-with-megaspeed-unit-following-us-chip-curbs",
-            "pubTime": "Dec 2, 2026, 8:59 PM ET",
+            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
+            "pubTime": "Dec 4, 2026, 4:54 PM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "FT: Board's probe into Huang widens as Nvidia says it is unable to file",
+            "summary": "The Financial Times reported Nvidia said it is \"unable to file\" its quarterly report as the board's investigation into chief executive Jensen Huang widens. Written from the headline and the publisher's summary only.",
+            "sourceName": "Financial Times",
+            "sourceUrl": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+            "pubTime": "Dec 4, 2026, 5:28 PM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "Bloomberg: Board investigating Huang and former sales chief Puri",
+            "summary": "Bloomberg reported Nvidia revealed that CEO Jensen Huang and former sales chief Jay Puri are both subjects of an independent investigation that began last month after Huang confessed to having an affair with a suspected Chinese spy. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations",
+            "pubTime": "Dec 4, 2026, 5:25 PM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "Shares fell after a report that the 10-Q would be delayed",
+            "summary": "In a midday story, before the company's disclosure was reported, Reuters said Nvidia shares dropped after a Semafor reporter posted that the company was expected to delay its 10-Q quarterly filing. It also noted lawmakers of both parties had criticized Huang at Thursday's testimony. Nvidia closed down 7.81%.",
+            "sourceName": "Reuters via The Spokesman-Review",
+            "sourceUrl": "https://www.spokesman.com/stories/2026/dec/04/wall-street-sinks-as-nvidia-fuels-fresh-ai-jitters/",
+            "pubTime": "Dec 4, 2026",
+            "sourceDepth": "full"
+          },
+          {
+            "type": "news",
+            "headline": "Huang to brief the House Intelligence Committee next week",
+            "summary": "Bloomberg reported Huang has agreed to testify before the House Intelligence Committee, according to the panel's chairman, as lawmakers intensify pressure on the company. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-s-huang-to-brief-house-intelligence-committee-next-week",
+            "pubTime": "Dec 4, 2026, 5:41 PM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "Lawmaker says Huang held a security clearance until November",
+            "summary": "Bloomberg reported a senior lawmaker said Huang held a high-level security clearance that ended in November, a status that would have required disclosing his close relationship with Alice Huang to the US government. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-ceo-had-security-clearance-until-november-lawmaker-says",
+            "pubTime": "Dec 4, 2026, 3:56 PM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "Trump says he saw \"nothing criminal\" in Huang's testimony",
+            "summary": "WSJ reported President Trump defended Huang, saying he saw \"nothing criminal\" from the CEO during three hours of tough bipartisan questioning. Written from the headline and the publisher's summary only.",
+            "sourceName": "WSJ",
+            "sourceUrl": "https://www.wsj.com/politics/policy/trump-defends-nvidias-jensen-huang-after-rocky-senate-hearing-a44e4d31?mod=pls_whats_news_us_business_f",
+            "pubTime": "Dec 4, 2026, 12:10 PM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "WSJ: Senators pressed Huang over his account of compliance and security",
+            "summary": "WSJ reported senators pressed CEO Jensen Huang over conflicting realities between his famously hands-on management style and his testimony about compliance and security. Written from the headline and the publisher's summary only.",
+            "sourceName": "WSJ",
+            "sourceUrl": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5?mod=rss_Technology",
+            "pubTime": "Dec 4, 2026, 11:59 AM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "Bloomberg: Testimony raised questions about Huang's leadership",
+            "summary": "Bloomberg reported Huang's congressional testimony this week raised questions about his leadership, as he repeatedly said he was unaware the company's chips were being diverted to China. Its headline said investors are ignoring the drama with earnings booming. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-investors-ignore-huang-senate-drama-with-earnings-booming",
+            "pubTime": "Dec 3, 2026, 9:18 PM ET",
             "sourceDepth": "headline"
           }
         ]
@@ -132,21 +168,39 @@
         "items": [
           {
             "type": "news",
-            "headline": "Bloomberg: Tesla's valuation raises overpayment risk for SpaceX investors in proposed merger",
-            "summary": "Bloomberg reported Elon Musk wants to combine SpaceX and Tesla in what would be the largest merger ever, and that investors on the SpaceX side could end up with the short end of the deal given the price of Tesla's stock. Tesla closed up 0.04%. Written from the headline and the publisher's summary only.",
-            "sourceName": "Bloomberg",
-            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-03/tesla-s-expensive-stock-means-spacex-risks-overpaying-in-merger",
-            "pubTime": "Dec 3, 2026, 6:15 AM ET",
+            "headline": "Tesla rolls out assisted-driving upgrade in China",
+            "summary": "Reuters reported Tesla said it will roll out an upgrade of its assisted-driving software to select models in China, which it called a regulatory breakthrough. Driver supervision is still required, activation will come in batches over two to six weeks, and cars built before 2023 do not qualify. Tesla closed down 3.32%.",
+            "sourceName": "Reuters via Investing.com",
+            "sourceUrl": "https://www.investing.com/news/stock-market-news/tesla-to-deliver-assisted-driving-upgrade-in-china-5066884",
+            "pubTime": "Dec 4, 2026",
+            "sourceDepth": "full"
+          },
+          {
+            "type": "filing",
+            "headline": "Shareholders re-elect Musk, Denholm and Straubel; say-on-pay passes",
+            "summary": "Tesla's 8-K shows that at the Dec. 3 annual meeting Elon Musk (2,778,822,992 for, 127,947,151 against), Robyn Denholm (2,194,458,453 for, 709,659,884 against) and JB Straubel (2,719,536,306 for, 186,026,241 against) were elected as directors. The advisory vote on executive pay passed (2,514,222,593 for, 388,109,667 against), and PricewaterhouseCoopers was ratified as auditor.",
+            "sourceName": "SEC filing (8-K)",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm",
+            "pubTime": "Dec 3, 2026, 9:36 PM ET",
+            "sourceDepth": "full"
+          },
+          {
+            "type": "news",
+            "headline": "Musk does not address SpaceX merger at annual meeting",
+            "summary": "Bloomberg reported Musk spoke for more than an hour at the annual meeting, pitching Tesla as a robotics and AI company and reiterating plans to scale production of the Optimus robot and Cybercab, without addressing a potential merger with SpaceX. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg (Bloomberg Law)",
+            "sourceUrl": "https://news.bloomberglaw.com/business-and-practice/tesla-chair-steers-clear-of-spacex-deal-at-annual-meeting-1",
+            "pubTime": "Dec 3, 2026, 6:18 PM ET",
             "sourceDepth": "headline"
           },
           {
             "type": "news",
-            "headline": "WSJ: Tesla reworking its business to mass produce the Cybercab",
-            "summary": "WSJ reported Tesla is gearing up to mass produce the Cybercab, a driverless vehicle that lacks a steering wheel and pedals and is on the road in only two states. Written from the headline and the publisher's summary only.",
-            "sourceName": "WSJ",
-            "sourceUrl": "https://www.wsj.com/business/autos/tesla-is-tearing-up-its-own-business-to-make-way-for-the-cybercab-39830dd5?mod=pls_whats_news_us_business_f",
-            "pubTime": "Dec 3, 2026, 1:22 PM ET",
-            "sourceDepth": "headline"
+            "headline": "Reuters: Chair says no merger agreement with SpaceX yet",
+            "summary": "Reuters reported Tesla Chair Robyn Denholm said Tesla and SpaceX have yet to reach an agreement on a potential merger.",
+            "sourceName": "Reuters via KFGO",
+            "sourceUrl": "https://kfgo.com/2026/12/04/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns/",
+            "pubTime": "Dec 4, 2026",
+            "sourceDepth": "full"
           }
         ]
       },
@@ -157,11 +211,11 @@
         "items": [
           {
             "type": "news",
-            "headline": "YouTube's price for the Oscars is below what Disney pays",
-            "summary": "The Financial Times reported YouTube is to pay $83 million a year to show the Academy Awards, compared with the $149 million Disney will pay for its last showing. Alphabet (GOOG) closed down 0.26%. Written from the headline and the publisher's summary only.",
+            "headline": "YouTube to stop paying subscription royalties for AI-made music",
+            "summary": "The Financial Times reported YouTube will stop paying subscription royalties for AI-made music, saying \"low-effort music\" has been drawing money away from \"human artists.\" Written from the headline and the publisher's summary only.",
             "sourceName": "Financial Times",
-            "sourceUrl": "https://www.ft.com/content/df8c250a-769e-49da-8363-a0224258cfb8?syn-25a6b1a6=1",
-            "pubTime": "Dec 3, 2026, 4:38 PM ET",
+            "sourceUrl": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2?syn-25a6b1a6=1",
+            "pubTime": "Dec 4, 2026, 4:34 PM ET",
             "sourceDepth": "headline"
           }
         ]
@@ -177,15 +231,15 @@
     "droppedLinks": [
       {
         "source": "CNBC",
-        "headline": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-        "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-        "reason": "CNBC blocks Claude and no feed summary was available."
+        "headline": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+        "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+        "reason": "The page could not be opened (blocked to automated fetches)."
       },
       {
-        "source": "Meck Times",
-        "headline": "Chips lift Nasdaq in choppy trade, Nvidia CEO Huang's testimony in focus",
-        "url": "https://mecktimes.com/news/2026/12/03/chips-lift-nasdaq-in-choppy-trade-nvidia-ceo-huangs-testimony-in-focus/",
-        "reason": "The page could not be opened."
+        "source": "Star-Advertiser (Reuters)",
+        "headline": "Wall Street records sharp drop as Nvidia sparks fresh AI worries",
+        "url": "https://www.staradvertiser.com/2026/12/04/breaking-news/wall-street-records-sharp-drop-as-nvidia-sparks-fresh-ai-worries/",
+        "reason": "The site disallows automated access; another Reuters reprint was used."
       }
     ]
   },
