@@ -1,0 +1,103 @@
+{
+  "mode": "morning",
+  "reportDate": "2026-12-04",
+  "generatedAt": "2026-12-04 07:51 ET",
+  "tickers": {
+    "BABA": {
+      "prevClose": 87.26,
+      "premarket": 85.76,
+      "premarketChangePct": -1.72,
+      "premarketAsOf": "7:51 AM ET"
+    },
+    "CRCL": {
+      "prevClose": 45.61,
+      "premarket": 45.48,
+      "premarketChangePct": -0.29,
+      "premarketAsOf": "7:51 AM ET"
+    },
+    "ETHA": {
+      "prevClose": 36.45,
+      "premarket": 35.76,
+      "premarketChangePct": -1.9,
+      "premarketAsOf": "7:51 AM ET"
+    },
+    "FUTU": {
+      "prevClose": 92.45,
+      "premarket": 89.48,
+      "premarketChangePct": -3.21,
+      "premarketAsOf": "7:15 AM ET"
+    },
+    "NVDA": {
+      "prevClose": 150.57,
+      "premarket": 143.4,
+      "premarketChangePct": -4.76,
+      "premarketAsOf": "7:51 AM ET"
+    },
+    "TIGR": {
+      "prevClose": 4.44,
+      "premarket": 4.34,
+      "premarketChangePct": -2.25,
+      "premarketAsOf": "6:07 AM ET"
+    },
+    "TSLA": {
+      "prevClose": 424.76,
+      "premarket": 420.38,
+      "premarketChangePct": -1.03,
+      "premarketAsOf": "7:51 AM ET"
+    },
+    "GOOG": {
+      "prevClose": 287.74,
+      "premarket": 286.32,
+      "premarketChangePct": -0.49,
+      "premarketAsOf": "7:51 AM ET"
+    },
+    "AVGO": {
+      "prevClose": 344.08,
+      "premarket": 330.3,
+      "premarketChangePct": -4.0,
+      "premarketAsOf": "7:51 AM ET"
+    }
+  },
+  "indices": [
+    {
+      "name": "Golden Dragon (China)",
+      "value": "5,294.43",
+      "changePct": -1.2
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,405.98",
+      "changePct": 0.06
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "24,773.02",
+      "changePct": 0.34
+    },
+    {
+      "name": "SOX (semis)",
+      "value": "10,002.29",
+      "changePct": 3.9
+    }
+  ],
+  "tenYear": {
+    "value": "5.08%",
+    "changeBp": 1,
+    "asOfDate": "2026-12-03",
+    "source": "US Treasury daily par yield curve"
+  },
+  "crypto": [
+    {
+      "name": "Bitcoin (BTC)",
+      "price": "$52,074.58",
+      "changePct": 1.52
+    },
+    {
+      "name": "Ethereum (ETH)",
+      "price": "$1,582.04",
+      "changePct": 5.01
+    }
+  ],
+  "cryptoTime": "8:00 AM ET prices (Coinbase)",
+  "errors": []
+}
