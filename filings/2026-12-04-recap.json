@@ -1,0 +1,79 @@
+{
+ "mode": "recap",
+ "reportDate": "2026-12-04",
+ "generatedAt": "2026-12-04T18:08:25-05:00",
+ "lookbackHours": 30,
+ "final": true,
+ "source": "SEC EDGAR",
+ "entities": {
+  "BABA": "Alibaba Group Holding Ltd",
+  "CRCL": "Circle Internet Group, Inc.",
+  "ETHA": "iShares Ethereum Trust ETF",
+  "FUTU": "Futu Holdings Ltd",
+  "NVDA": "NVIDIA CORP",
+  "TIGR": "UP Fintech Holding Ltd",
+  "TSLA": "Tesla, Inc.",
+  "GOOG": "Alphabet Inc.",
+  "AVGO": "Broadcom Inc."
+ },
+ "filings": {
+  "BABA": [
+   {
+    "form": "6-K",
+    "filed": "2026-12-04",
+    "acceptedET": "2026-12-04 6:02 AM ET",
+    "items": "",
+    "description": "FORM 6-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926134524/tm2631280d1_6k.htm",
+    "indexUrl": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926134524/0001104659-26-134524-index.htm",
+    "exhibitUrls": [
+     "https://www.sec.gov/Archives/edgar/data/1577552/000110465926134524/tm2631280d1_ex99-1.htm"
+    ],
+    "textFiles": [
+     "filings/text/2026-12-04/BABA-6-K-000110465926134524-0.txt"
+    ],
+    "excerpt": "EX-99.1 2 tm2631280d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 FF301 Page 1 of 10 v 1.2.1 Monthly Return for Equity Issuer and Hong Kong Depositary Receipts listed under Chapter 19B of the Exchange Listing Rules on Movements in Securities For the month ended: 30 November 2026 Status: New Submission To : Hong Kong Exchanges and Clearing Limited Name of Issuer: Alibaba Group Holding Limited Date Submitted: 04 December 2026 I. Movements in Authorised / Registered Share Capital 1. Class of shares Ordinary shares Type of shares Not applicable Listed on the Exchange (Note 1) Yes Stock code (if listed) 09988 Description Multi-counter stock code 89988 RMB Description Number of authorised/registered shares Par value Authorised/registered share capital Balance at close of preceding month 32,000,000,000 USD 0.000003125 USD 100,000 Increase / decrease (-) 0 USD 0 Balance at close of the month 32,000,000,000 USD 0.000003125 USD 100,000 Total authorised/registered share capital at the end of the month: USD 100,000 FF301 Page 2 of 10 v 1.2.1 II. Movements in Issued Shares and/or Treasury Shares and Public Float Sufficiency Confirmation 1. Class of shares Ordinary shares Type of shares Not applicable Listed on the Exchange (Note 1) Yes Stock code (if listed) 09988 Description Multi-counter stock code 89988 RMB Description Number of issued shares (excluding treasury shares) Number of treasury shares Total number of issued shares Balance at close of preceding month 19,901,959,514 0 19,901,959,514 Increase / decrease (-) 14,201,600 0 Balance at close of the month 19,916,161,114 0 19,916,161,114 Public float sufficiency confirmation (Note 4) Pursuant to Main Board Rule 13.32D(1) or 19A.28D(1) / GEM Rule 17.37D(1) or 25.21D(1), we hereby confirm that, in relation to the class of shares as set out above, as at the close of the month: \u2714 the applicable public float requirement (see below) has been complied with the applicable public float requirement (see below) has not been complied with The applicable minimum public float requirement for the class of shares as set out above pursuant to Main Board Rule 13.32B or 19A.28B / GEM Rule 17.37B or 25.21B (as the case may be) is: Applicable public float threshold Initial Prescribed Threshold - 25% of the total number of issued shares in the class to which the listed shares belong (excluding treasury shares) Additional information The above public float level is confirmed based on publicly available information and the best knowledge of the Company. FF301 Page 3 of 10 v 1.2.1 1. Under the 2014 Post-IPO Equity Incentive Plan, eight ordinary shares are issuable upon exercise of one option. For consistency purpose, the above numbers of share options represent the numbers of ordinary shares issuable upon exercise of the options. 2. No further options will be granted under the 2014 Post-IPO Equity Incentive Plan on or after 28 August 2024, being the effective date of the Company\u2019s voluntary conversion to primary listing on the Main Board of the Hong Kong Stock Exchange. III. Details of Movements in Issued Shares and/or Treasury Shares (A). Share Options (under Share Option Schemes of the Issuer) 1. Class of shares Ordinary shares Type of shares Not applicable Listed on the Exchange (Note 1) Yes Stock code (if listed) 09988 Description Multi-counter stock code 89988 RMB Description Particulars of share option scheme Number of share options outstanding at close of preceding month Movement during the month Number of share options outstanding at close of the month Number of new shares issued during the month pursuant thereto (A1) Number of treasury shares transferred out of treasury during the month pursuant thereto (A2) Number of shares which may be issued or transferred out of treasury pursuant thereto as at close of the month The total number of shares which may be issued or transferred out of treasury upon exercise of all share options to be granted under the scheme at close of the month 1). Share options granted und",
+    "textChars": 12128
+   }
+  ],
+  "CRCL": [],
+  "ETHA": [],
+  "FUTU": [
+   {
+    "form": "6-K",
+    "filed": "2026-12-04",
+    "acceptedET": "2026-12-04 6:13 AM ET",
+    "items": "",
+    "description": "FORM 6-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1754581/000110465926134537/tm2630658d1_6k.htm",
+    "indexUrl": "https://www.sec.gov/Archives/edgar/data/1754581/000110465926134537/0001104659-26-134537-index.htm",
+    "textFiles": [
+     "filings/text/2026-12-04/FUTU-6-K-000110465926134537-0.txt"
+    ],
+    "excerpt": "6-K 1 tm2630658d1_6k.htm FORM 6-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 6-K REPORT OF FOREIGN PRIVATE ISSUER PURSUANT TO RULE 13a-16 OR 15d-16 UNDER THE SECURITIES EXCHANGE ACT OF 1934 For the month of December 2026 Commission File Number: 001-38820 Futu Holdings Limited 34/F, United Centre 95 Queensway, Admiralty Hong Kong S.A.R., People\u2019s Republic of China +852 2523-3588 (Address of principal executive offices) Indicate by check mark whether the registrant files or will file annual reports under cover of Form 20-F or Form 40-F. Form 20-F \u2327 Form 40-F o Dissolution of Certain Consolidated Affiliated Entities Futu Holdings Limited (the \u201cCompany\u201d) hereby announces that Haikou Futu Information Services Co., Ltd. (\u201cHaikou Futu\u201d), one of the Company\u2019s previously consolidated variable interest entities (\u201cVIEs\u201d) in the People\u2019s Republic of China (the \u201cPRC\u201d), and Hainan Caixuetang Education Network Technology Co., Ltd. (\u201cHainan Caixuetang\u201d), a wholly-owned subsidiary of Haikou Futu, have completed their deregistration and dissolution under applicable PRC laws. Neither Haikou Futu nor Hainan Caixuetang had any material ongoing business operations prior to their dissolution. Accordingly, the dissolution of these entities did not have a material impact on the Company\u2019s business, operations, financial condition or results of operations. In connection with the dissolution of Haikou Futu, the contractual arrangements previously entered into among Shensi Network Technology (Beijing) Co., Ltd. (\u201cShensi Beijing\u201d), the Company\u2019s wholly-owned PRC subsidiary, Haikou Futu and its shareholders were terminated. Following the dissolution, Shenzhen Futu Network Technology Co., Ltd. (\u201cShenzhen Futu\u201d) is the Company\u2019s sole remaining VIE. The existing contractual arrangements between Shensi Beijing, Shenzhen Futu and its shareholders remain in effect. SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized. FUTU HOLDINGS LIMITED By : /s/ Leaf Hua Li Name : Leaf Hua Li Title : Chairman of the Board of Directors and Chief Executive Officer Date: December 4, 2026",
+    "textChars": 2246
+   }
+  ],
+  "NVDA": [],
+  "TIGR": [],
+  "TSLA": [
+   {
+    "form": "8-K",
+    "filed": "2026-12-04",
+    "acceptedET": "2026-12-03 9:36 PM ET",
+    "items": "5.07",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm",
+    "indexUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/0001628280-26-077324-index.htm",
+    "textFiles": [
+     "filings/text/2026-12-04/TSLA-8-K-000162828026077324-0.txt"
+    ],
+    "excerpt": "tsla-20261203 FALSE 0001318605 0001318605 2026-12-03 2026-12-03 UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, DC 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of report (Date of earliest event reported): December 3, 2026 Tesla, Inc. (Exact Name of Registrant as Specified in Charter) Texas 001-34756 91-2197729 (State or Other Jurisdiction of Incorporation) (Commission File Number) (I.R.S. Employer Identification No.) 1 Tesla Road Austin , Texas 78725 (Address of Principal Executive Offices, and Zip Code) ( 512 ) 516-8177 Registrant\u2019s Telephone Number, Including Area Code Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions ( see General Instruction A.2. below): o Written communication pursuant to Rule 425 under the Securities Act (17 CFR 230.425) o Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) o Pre-commencement communication pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) o Pre-commencement communication pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common stock TSLA The Nasdaq Global Select Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (17 CFR \u00a7230.405) or Rule 12b-2 of the Securities Exchange Act of 1934 (17 CFR \u00a7240.12b-2). Emerging growth company o If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. o Item 5.07 Submission of Matters to a Vote of Security Holders. At the Annual Meeting held on December 3, 2026, Tesla\u2019s shareholders voted on the following three proposals, and Tesla\u2019s inspector of election certified the vote tabulations indicated below . Proposal 1 The individuals listed below were elected as Class I directors at the Annual Meeting to serve on the Board for a term of three years or until their respective successors are duly elected and qualified. For Against Abstained Broker Non-Votes Elon Musk 2,778,822,992 127,947,151 2,065,265 378,958,430 Robyn Denholm 2,194,458,453 709,659,884 4,717,071 378,958,430 JB Straubel 2,719,536,306 186,026,241 3,272,861 378,958,430 Proposal 2 Proposal 2 was a management proposal to approve executive compensation on a non-binding advisory basis. This proposal was approved. For Against Abstained Broker Non-Votes 2,514,222,593 388,109,667 6,503,148 378,958,430 Proposal 3 Proposal 3 was a management proposal for the ratification of the appointment of PricewaterhouseCoopers LLP as Tesla\u2019s independent registered public accounting firm for the fiscal year ending December 31, 2026. This proposal was approved. For Against Abstained Broker Non-Votes 3,189,523,035 93,502,856 4,767,947 - SIGNATURES Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned hereunto duly authorized. TESLA, INC. By: /s/ Brandon Ehrhart Brandon Ehrhart General Counsel and Corporate Secretary Date: December 3, 2026",
+    "textChars": 3487
+   }
+  ],
+  "GOOG": [],
+  "AVGO": []
+ },
+ "errors": []
+}

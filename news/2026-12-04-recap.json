@@ -1,0 +1,1686 @@
+{
+ "mode": "recap",
+ "reportDate": "2026-12-04",
+ "generatedAt": "2026-12-04T18:08:31-05:00",
+ "lookbackHours": 30,
+ "note": "News items are feed headlines plus the publisher's own short summary only; article bodies were not read. Analyst data is from Yahoo Finance.",
+ "complete": true,
+ "final": true,
+ "windowStart": "2026-12-03T16:00-05:00",
+ "news": [
+  {
+   "source": "WSJ Markets",
+   "tier": 2,
+   "items": [
+    {
+     "title": "Stock Market Today: Nvidia Shares Lead Renewed Slide in Tech Stocks",
+     "summary": "AI chip giant delays SEC filing; Bitcoin dives below $50,000",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-jobs-report-12-04-2026?mod=rss_markets_main",
+     "published": "2026-12-04 5:21 AM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+     "summary": "The AI chip maker had promised investors on Nov. 17 that the filing to the SEC would be sent in the coming weeks.",
+     "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
+     "published": "2026-12-04 5:52 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Wall Street\u2019s AI Revival Is Running on Fumes",
+     "summary": "Shares of Nvidia and other artificial-intelligence stocks slumped after withering questions from lawmakers and a slowdown scare from OpenAI.",
+     "url": "https://www.wsj.com/finance/stocks/wall-streets-jensen-huang-comeback-party-is-running-on-fumes-e608a361?mod=rss_markets_main",
+     "published": "2026-12-04 5:18 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "OpenAI Misses Targets",
+     "summary": "Plus, Nvidia\u2019s shares plunge, crypto slide continues and equities fall",
+     "url": "https://www.wsj.com/finance/stocks/openai-misses-targets-4a605458?mod=rss_markets_main",
+     "published": "2026-12-04 4:24 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Ponzi Schemer Paul Regan Sentenced to 15 Years in Federal Prison",
+     "summary": "Wall Street Journal articles had cast doubt on the fraudster\u2019s background and promise of \u201cguaranteed\u201d returns.",
+     "url": "https://www.wsj.com/finance/investing/ponzi-schemer-paul-regan-sentenced-to-15-years-in-federal-prison-59179181?mod=rss_markets_main",
+     "published": "2026-12-04 2:24 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Blockbuster IPOs Threaten to Flood the Market With Stock",
+     "summary": "Surges in share supply have historically dragged on the market.",
+     "url": "https://www.wsj.com/finance/stocks/blockbuster-ipos-threaten-to-flood-the-market-with-stock-62d78330?mod=rss_markets_main",
+     "published": "2026-12-04 5:30 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Financial Services Roundup: Market Talk",
+     "summary": "Find insight on MA Financial, Coinbase, Saudi and Qatari stocks and more in the latest Market Talks covering Financial Services.",
+     "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-a2cce236?mod=rss_markets_main",
+     "published": "2026-12-03 4:53 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Nvidia Misses Key SEC Filing Deadline, Cites \u201cMaterial Weakness\u201d in Internal Controls",
+     "summary": "Plus, a pilot\u2019s highflying \u201cbeef\u201d with Cuba and John Bolton\u2019s prison sentence.",
+     "url": "https://www.wsj.com/us-news/nvidia-delays-quarterly-report-whats-news-12-04-2026-f683ee58?mod=rss_markets_main",
+     "published": "2026-12-04 5:27 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Financial Services Roundup: Market Talk",
+     "summary": "Find insight on National Bank, Deutsche Bank, U.K. bank stocks and more in the latest Market Talks covering financial services.",
+     "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-62e0fa44?mod=rss_markets_main",
+     "published": "2026-12-04 5:09 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
+     "summary": "U.S. stocks fell sharply after a revenue-growth warning from OpenAI and unconvincing Senate testimony from Nvidia Chief Executive Jensen Huang extended a crisis of confidence in the artificial-intelligence boom.",
+     "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6?mod=rss_markets_main",
+     "published": "2026-12-04 4:52 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
+     "summary": "U.S. Treasury and European government bond yields extended their falls on Friday after a sharp miss in November\u2019s U.S. employment report.",
+     "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1?mod=rss_markets_main",
+     "published": "2026-12-04 2:45 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Nvidia Shares Lead Renewed Slide in Tech Shares",
+     "summary": "Tech shares led U.S. stocks lower following Nvidia Chief Executive Jensen Huang\u2019s struggles on Capitol Hill and a Wall Street Journal report that OpenAI is lagging internal revenue targets.",
+     "url": "https://www.wsj.com/finance/stocks/stock-futures-lower-as-tech-jitters-return-on-openai-revenue-concerns-fe673505?mod=rss_markets_main",
+     "published": "2026-12-04 2:41 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "NYSE and Nasdaq Are About to Open Overnight. It\u2019s Only the Beginning.",
+     "summary": "On the night of Dec. 6, exchanges including the Nasdaq and the New York Stock Exchange\u2019s all-electronic sister exchange will open up a new overnight trading session for U.S. stocks and ETFs.",
+     "url": "https://www.wsj.com/finance/investing/nyse-and-nasdaq-are-about-to-open-overnight-its-only-the-beginning-f739d8e1?mod=rss_markets_main",
+     "published": "2026-12-04 12:02 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Potato Chips Are Trouncing Microchips. Don\u2019t Overpay.",
+     "summary": "Plus, OpenAI has hit a rut",
+     "url": "https://www.wsj.com/finance/investing/potato-chips-are-trouncing-microchips-dont-overpay-8a413546?mod=rss_markets_main",
+     "published": "2026-12-04 6:30 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears",
+     "summary": "Investors weighed Nvidia Chief Executive Jensen Huang\u2019s Senate testimony, while major cryptocurrencies continued to slide on security concerns.",
+     "url": "https://www.wsj.com/finance/stocks/asian-stocks-fall-as-investors-weigh-nvidia-testimony-f96e9dd9?mod=rss_markets_main",
+     "published": "2026-12-04 1:30 AM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Opinion | A Lesson in Digital Fool\u2019s Gold",
+     "summary": "The risk to encryption shows the folly of a Bitcoin stockpile.",
+     "url": "https://www.wsj.com/opinion/bitcoin-crypto-stockpile-donald-trump-nsa-4ae93b20?mod=rss_markets_main",
+     "published": "2026-12-04 5:38 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Energy & Utilities Roundup: Market Talk",
+     "summary": "Find insight on oil futures, BP, Harbour Energy and more in the latest Market Talks covering energy and utilities.",
+     "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-4b6caff3?mod=rss_markets_main",
+     "published": "2026-12-04 4:57 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Oil Futures Extend Losses on Supply Outlook",
+     "summary": "Oil futures fell for a second straight session on an abundant supply outlook, ending the week close to where they started.",
+     "url": "https://www.wsj.com/finance/commodities-futures/oil-muted-as-positive-supply-signs-vie-with-war-risks-b239bb97?mod=rss_markets_main",
+     "published": "2026-12-04 3:51 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "U.S. Natural Gas Futures Give Back Some Gains",
+     "summary": "U.S. natural gas futures pulled back after three straight sessions of gains amid a mild start to the winter.",
+     "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-give-back-some-gains-65e64b7a?mod=rss_markets_main",
+     "published": "2026-12-04 3:24 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Gold Futures Pick Up on Weaker-Than-Expected U.S. Payrolls",
+     "summary": "Gold futures shook off early weakness and settled higher after the November employment report showed an unexpected drop in payrolls.",
+     "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?mod=rss_markets_main",
+     "published": "2026-12-04 2:12 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Bitcoin Falls Under $50,000 on Mounting Encryption-Security Concerns",
+     "summary": "The flagship cryptocurrency fell to its lowest level since January 2024, amid growing concerns over the security of the cryptography underpinning digital assets.",
+     "url": "https://www.wsj.com/finance/currencies/bitcoin-falls-on-mounting-encryption-security-concerns-cdb50de3?mod=rss_markets_main",
+     "published": "2026-12-04 1:52 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Dollar Falls as Dismal Payrolls Weigh on Fed Outlook",
+     "summary": "The dollar weakened alongside Treasury yields, as disappointing payrolls data reduced the prospect of prolonged monetary tightening.",
+     "url": "https://www.wsj.com/finance/currencies/yens-danger-zone-seen-at-162-163-per-dollar-cfa0a60b?mod=rss_markets_main",
+     "published": "2026-12-04 9:14 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Yen Again Facing Intervention Risk Ahead of Fed, BOJ Meetings",
+     "summary": "The yen\u2019s renewed slide against the dollar has revived intervention warnings, but there are doubts about how effective another round of market smoothing could be as Bank of Japan and Federal Reserve rate decisions loom.",
+     "url": "https://www.wsj.com/finance/currencies/yen-again-facing-intervention-risk-ahead-of-fed-boj-meetings-586336a4?mod=rss_markets_main",
+     "published": "2026-12-04 12:05 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "AI Is Threatening to Swallow the Crypto Trade",
+     "summary": "A new warning about cryptography threats marks the latest blow for bitcoin, which had already lost luster among traders.",
+     "url": "https://www.wsj.com/finance/currencies/ai-is-threatening-to-swallow-the-crypto-trade-b7b83c8e?mod=rss_markets_main",
+     "published": "2026-12-03 4:55 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Buffett Kept Activists at Bay. Now Berkshire\u2019s Board Is Bracing for New Threats.",
+     "summary": "CEO Greg Abel faces investors far less tolerant of what makes Berkshire different\u2014and far more willing to share those views when the stock underperforms.",
+     "url": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f?mod=rss_markets_main",
+     "published": "2026-12-03 9:04 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Jensen Huang Faces Tough Questions",
+     "summary": "Plus, crypto gets slammed while cybersecurity plays rally.",
+     "url": "https://www.wsj.com/finance/stocks/jensen-huang-faces-tough-questions-dbbcefdd?mod=rss_markets_main",
+     "published": "2026-12-03 4:28 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Wealthfront Aims to Make a Popular Tax-Saving Trade More Mainstream",
+     "summary": "The tax-aware long-short strategy has grown into a nearly $200 billion industry as investors try to harvest stock-market gains without all the taxes",
+     "url": "https://www.wsj.com/finance/investing/wealthfront-aims-to-make-a-popular-tax-saving-trade-more-mainstream-58b0b4e9?mod=rss_markets_main",
+     "published": "2026-12-03 4:00 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "How Well Did You Follow the Stock Market This Year? Take Our Quiz",
+     "summary": "Trillion-dollar companies and tech-stock tumult helped define markets so far in 2026. Let\u2019s see how well you\u2019ve kept up.",
+     "url": "https://www.wsj.com/finance/stocks/stock-market-2026-quiz-f3ac090e?mod=rss_markets_main",
+     "published": "2026-12-03 2:00 PM ET",
+     "tickers": [],
+     "marketWide": true
+    }
+   ]
+  },
+  {
+   "source": "WSJ Technology",
+   "tier": 2,
+   "items": [
+    {
+     "title": "Jensen Huang\u2019s Senate Reality Check Signals the Tech Reckoning Ahead",
+     "summary": "The Nvidia CEO has long been able to sell a vision for the future but his version of the present didn\u2019t hold up during a Senate hearing.",
+     "url": "https://www.wsj.com/business/jensen-huang-hearing-tech-reckoning-59ae4571?mod=rss_Technology",
+     "published": "2026-12-04 1:43 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "The Day Jensen Huang\u2019s Master of the Universe Image Crumbled on Capitol Hill",
+     "summary": "Senators pressed the Nvidia CEO over conflicting realities between his famously hands-on management style and his testimony about compliance and security.",
+     "url": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5?mod=rss_Technology",
+     "published": "2026-12-04 11:59 AM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Wave-Powered Buoys Aim to Move Data Centers Out to Sea",
+     "summary": "Plus, testing an AI-designed pain pill, how Tesla is trying to mass produce the driverless Cybercab and the U.S. Army\u2019s modernization push.",
+     "url": "https://www.wsj.com/tech/wave-powered-buoys-aim-to-move-data-centers-out-to-sea-568fc7e2?mod=rss_Technology",
+     "published": "2026-12-04 11:55 AM ET",
+     "tickers": [
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "The Morning Risk Report: \u2018I Needed to Be More Careful,\u2019 Huang Tells Senators",
+     "summary": "Plus: U.S. poised to keep Chinese cars out through 2042 and AI breakthroughs spark fear of Bitcoin doomsday.",
+     "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-i-needed-to-be-more-careful-huang-tells-senators-83018867?mod=rss_Technology",
+     "published": "2026-12-04 7:48 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Opinion | Jensen Huang Deserves the Hook",
+     "summary": "For a guy who\u2019s supposed to be a genius, he didn\u2019t seem to know a lot when he came before Congress.",
+     "url": "https://www.wsj.com/opinion/jensen-huang-deserves-the-hook-fe0de58e?mod=rss_Technology",
+     "published": "2026-12-03 6:23 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Far Behind in the Space Race, Europe Just Boosted Its Rocket Production",
+     "summary": "The recent opening of a German rocket factory shows Europe\u2019s ambition, but also how much it trails the U.S. and China.",
+     "url": "https://www.wsj.com/tech/far-behind-in-the-space-race-europe-just-boosted-its-rocket-production-2d853c5e?mod=rss_Technology",
+     "published": "2026-12-03 5:01 PM ET",
+     "tickers": [],
+     "marketWide": true
+    }
+   ]
+  },
+  {
+   "source": "WSJ Business",
+   "tier": 2,
+   "items": [
+    {
+     "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+     "summary": "The AI chip maker had promised investors on Nov. 17 that the filing to the SEC would be sent in the coming weeks.",
+     "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-04 5:52 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Jensen Huang\u2019s Senate Reality Check Signals the Tech Reckoning Ahead",
+     "summary": "The Nvidia CEO has long been able to sell a vision for the future but his version of the present didn\u2019t hold up during a Senate hearing.",
+     "url": "https://www.wsj.com/business/jensen-huang-hearing-tech-reckoning-59ae4571?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-04 1:43 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Trump Defends Nvidia\u2019s Jensen Huang After Rocky Senate Hearing",
+     "summary": "The president said he saw \u201cnothing criminal\u201d from the CEO during three hours of tough bipartisan questioning.",
+     "url": "https://www.wsj.com/politics/policy/trump-defends-nvidias-jensen-huang-after-rocky-senate-hearing-a44e4d31?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-04 12:10 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Tesla Is Tearing Up Its Own Business to Make Way for the Cybercab",
+     "summary": "The EV maker is gearing up to mass produce the driverless vehicle, which lacks a steering wheel and pedals, and is only on the road in two states.",
+     "url": "https://www.wsj.com/business/autos/tesla-is-tearing-up-its-own-business-to-make-way-for-the-cybercab-39830dd5?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-03 1:22 PM ET",
+     "tickers": [
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Opinion | Jensen Huang Deserves the Hook",
+     "summary": "For a guy who\u2019s supposed to be a genius, he didn\u2019t seem to know a lot when he came before Congress.",
+     "url": "https://www.wsj.com/opinion/jensen-huang-deserves-the-hook-fe0de58e?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-03 6:23 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Opinion | Jensen Huang\u2019s Capitol Hill Crucible",
+     "summary": "He naively seems to view China as a competitor, not an adversary.",
+     "url": "https://www.wsj.com/opinion/jensen-huang-testimony-congress-nvidia-china-aa9ceba8?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-03 5:51 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Energy & Utilities Roundup: Market Talk",
+     "summary": "Find insight on oil futures, BP, Harbour Energy and more in the latest Market Talks covering energy and utilities.",
+     "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-4b6caff3?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-04 4:57 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Oil Posts Back-to-Back Losses on Abundant Supply Outlook",
+     "summary": "Crude futures fell for a second consecutive session, ending the week little changed as increasing global supply keeps geopolitically driven rallies in check.",
+     "url": "https://www.wsj.com/business/energy-oil/oil-prices-extend-losses-as-global-supply-concerns-ease-0ede290f?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-04 3:35 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Energy & Utilities Roundup: Market Talk",
+     "summary": "Find insight on Eni, European utilities stocks, Orsted and more in the latest Market Talks covering Energy and Utilities.",
+     "url": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-c6a02732?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-03 4:55 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Seven Favorite Leadership Quotes From Warren Buffett",
+     "summary": "Plus, key takeaways from Jensen Huang\u2019s Capitol Hill grilling.",
+     "url": "https://www.wsj.com/cfo-journal/seven-favorite-leadership-quotes-from-warren-buffett-ce64842a?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-04 7:00 AM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Why the Oscars Are Taking a $60 Million Pay Cut to Go to YouTube",
+     "summary": "The film academy will sell more sponsorships itself as it tries to reach a bigger and younger audience.",
+     "url": "https://www.wsj.com/articles/why-the-oscars-are-taking-a-60-million-pay-cut-to-go-to-youtube-57a956ec?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-03 1:23 PM ET",
+     "tickers": [
+      "GOOG"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Far Behind in the Space Race, Europe Just Boosted Its Rocket Production",
+     "summary": "The recent opening of a German rocket factory shows Europe\u2019s ambition, but also how much it trails the U.S. and China.",
+     "url": "https://www.wsj.com/tech/far-behind-in-the-space-race-europe-just-boosted-its-rocket-production-2d853c5e?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-03 5:01 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Wave-Powered Buoys Aim to Move Data Centers Out to Sea",
+     "summary": "Plus, testing an AI-designed pain pill, how Tesla is trying to mass produce the driverless Cybercab and the U.S. Army\u2019s modernization push.",
+     "url": "https://www.wsj.com/tech/wave-powered-buoys-aim-to-move-data-centers-out-to-sea-568fc7e2?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-04 11:55 AM ET",
+     "tickers": [
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "The Day Jensen Huang\u2019s Master of the Universe Image Crumbled on Capitol Hill",
+     "summary": "Senators pressed the Nvidia CEO over conflicting realities between his famously hands-on management style and his testimony about compliance and security.",
+     "url": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-04 11:59 AM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "The Hidden Costs of America\u2019s Transactional Capitalism",
+     "summary": "Don\u2019t compare Trump\u2019s Nvidia to intervention to Russia or China. This is something else.",
+     "url": "https://www.wsj.com/politics/policy/the-hidden-costs-of-americas-transactional-capitalism-db4e364f?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-04 11:13 AM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "The Morning Risk Report: \u2018I Needed to Be More Careful,\u2019 Huang Tells Senators",
+     "summary": "Plus: U.S. poised to keep Chinese cars out through 2042 and AI breakthroughs spark fear of Bitcoin doomsday.",
+     "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-i-needed-to-be-more-careful-huang-tells-senators-83018867?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-04 7:48 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Nvidia\u2019s Board Has Put Itself in the Worst of All Worlds",
+     "summary": "",
+     "url": "https://www.wsj.com/business/nvidias-board-has-put-itself-in-the-worst-of-all-worlds-983e23ac?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-04 5:58 AM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Buffett Kept Activists at Bay. Now Berkshire\u2019s Board Is Bracing for New Threats.",
+     "summary": "CEO Greg Abel faces investors far less tolerant of what makes Berkshire different\u2014and far more willing to share those views when the stock underperforms.",
+     "url": "https://www.wsj.com/articles/warren-buffett-greg-abel-board-activist-investors-d57d937f?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-03 9:04 PM ET",
+     "tickers": [],
+     "marketWide": true
+    }
+   ]
+  },
+  {
+   "source": "MarketWatch",
+   "tier": 2,
+   "items": [
+    {
+     "title": "Nvidia\u2019s stock falls further as 10-Q filing is delayed due to \u2018material weaknesses\u2019 in its protocols",
+     "summary": "The company says senior leaders \u201cfailed to set an appropriate tone.\u201d",
+     "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+     "published": "2026-12-04 6:08 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Here\u2019s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
+     "summary": "Also in Weekend Reads: What\u2019s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
+     "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+     "published": "2026-12-04 6:07 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
+     "summary": "Healthcare and small-cap stocks have been outperforming as the broader market has weakened, and these three stocks that are part of both groups stand out, a fund manager says.",
+     "url": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
+     "published": "2026-12-04 4:45 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company\u2019s Nasdaq-listed stock is plunging.",
+     "summary": "Freedom Holding Corp.\u2019s stock falls 25% as SEC alleges fraud against the company and its CEO.",
+     "url": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
+     "published": "2026-12-04 4:41 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI\u2019s finances",
+     "summary": "A report from the Wall Street Journal says that the ChatGPT creator has fallen behind internal projections on a closely watched financial metric.",
+     "url": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+     "published": "2026-12-04 4:30 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    }
+   ]
+  },
+  {
+   "source": "MarketWatch Real-time",
+   "tier": 2,
+   "items": []
+  },
+  {
+   "source": "Bloomberg Markets",
+   "tier": 2,
+   "items": [
+    {
+     "title": "Nvidia Delays SEC Report, Cites Weaknesses in Internal Controls",
+     "summary": "Nvidia Corp. delayed its quarterly filing with the US Securities and Exchange Commission, citing \u201cmaterial weaknesses in its internal control over financial reporting.\u201d",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
+     "published": "2026-12-04 4:54 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "From Stonks to 24/7 Trading: Masters in Business with Vlad Tenev",
+     "summary": "Barry speaks with Vlad Tenev, chairman and CEO of Robinhood. They discuss the initial launch of Robinhood, and the company's role in the GameStop short squeeze era, and what they learned. They also discuss Robinhood's push into 24/7 stock trading, Vlad's creation of a non-traditional earnings call, and the company's push into banking and financial services. (Source: Bloomberg)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-04/masters-in-business-with-vlad-tenev-video",
+     "published": "2026-12-04 5:18 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "US Stocks Tumble as AI-Trade Jitters Intensify, Nvidia Slides",
+     "summary": "US stocks fell on Friday as tech megacaps slid on uncertainty over the future of the artificial-intelligence buildout and Nvidia Corp. weighed on major indexes.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
+     "published": "2026-12-04 7:26 AM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap",
+     "summary": "US stocks tumbled as weaker-than-expected employment data and heightened jitters over the artificial-intelligence trade dented hopes that equities would rally into year-end after weeks of turbulence.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+     "published": "2026-12-03 5:25 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Wall Street inicia operaciones nocturnas: qu\u00e9 cambia y qu\u00e9 riesgos hay",
+     "summary": "El auge de los peque\u00f1os inversionistas en Asia y EE.UU., junto con los mercados de criptomonedas que operan las 24 horas, impulsa a las bolsas estadounidenses a ampliar sus horarios de negociaci\u00f3n a 23 horas diarias. Sin embargo, los cr\u00edticos advierten que la falta de liquidez podr\u00eda aumentar la volatilidad.",
+     "url": "https://www.bloomberg.com/news/features/2026-12-04/wall-street-inicia-operaciones-nocturnas-que-cambia-y-que-riesgos-hay",
+     "published": "2026-12-04 4:56 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Bitcoin Plunge Puts Trump Media\u2019s $200 Million Loan in Focus",
+     "summary": "Bitcoin\u2019s plunge this week may have pushed a $200 million loan taken out by President Donald Trump\u2019s social media company past a threshold that would allow its lender to liquidate the cryptocurrency pledged as collateral, according to Bloomberg calculations.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus",
+     "published": "2026-12-04 4:53 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow",
+     "summary": "A US federal judge has dismissed the Department of Justice\u2019s effort to sell an oil supertanker seized last year during a blockade of Venezuela, drawing into question the Trump administration\u2019s strategy of capturing and selling vessels as part of its sanctions enforcement.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
+     "published": "2026-12-04 4:42 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hedge Funds Add Bullish Oil Bets at Fastest Pace in Four Months",
+     "summary": "Hedge funds piled into bullish bets on Brent oil at the fastest pace since August as violence escalated in the Middle East, forcing the spotlight away from oversupply concerns.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/hedge-funds-add-bullish-oil-bets-at-fastest-pace-in-four-months",
+     "published": "2026-12-04 4:36 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "You Want to Be a Buyer in This Market, Tengler Says",
+     "summary": "Nancy Tengler, CEO and CIO of Laffer Tengler Investments, says you want to be a stock buyer for now if you're looking out three to six months. She says the firm is getting ready to put cash to work after they \"clear out the rubble.\" She speaks on \"Bloomberg The Close.\" (Source: Bloomberg)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-04/you-want-to-be-a-stock-buyer-now-tengler-says-video",
+     "published": "2026-12-04 4:29 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Gold Gains as Traders Mull Fed Rate Path After Weak Jobs Data",
+     "summary": "Gold advanced as Treasuries rallied and the dollar weakened after data showing an unexpected contraction in US job openings.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
+     "published": "2026-12-03 6:49 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Nvidia Slides 8% on Filing Concerns as Anthropic Surges Ahead of Nasdaq 100 Debut | Closing Bell",
+     "summary": "Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Scarlet Fu, Jess Menton, Carol Massar and Tim Stenovec. (Source: Bloomberg)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-04/nvidia-slides-as-anthropic-surges-closing-bell-video",
+     "published": "2026-12-04 4:21 PM ET",
+     "tickers": [
+      "NVDA",
+      "GOOG"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Nvidia Slides After OpenAI Fears, Slow 10-Q Add to Anxiety",
+     "summary": "Nvidia Corp. shares slid the most in two weeks after concerns about the chipmaker\u2019s slow-to-arrive quarterly financial filing and disappointing growth at OpenAI added to the anxiety surrounding the embattled chipmaker.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors",
+     "published": "2026-12-04 11:10 AM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Bitcoin Tumbles Below $48,000 on AI-Driven Encryption Fears",
+     "summary": "Bitcoin plunged below $48,000 for the first time in more than two years, deepening a selloff that has wiped out most of the gains made since Wall Street opened the cryptocurrency market to a new generation of investors.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+     "published": "2026-12-04 1:03 PM ET",
+     "tickers": [],
+     "marketWide": true
+    }
+   ]
+  },
+  {
+   "source": "Bloomberg Technology",
+   "tier": 2,
+   "items": [
+    {
+     "title": "Nvidia\u2019s Huang to Brief House Intelligence Committee Next Week",
+     "summary": "Nvidia Corp. Chief Executive Officer Jensen Huang has agreed to testify before the House Intelligence Committee, the panel\u2019s chairman said, as US lawmakers intensify their pressure on the chipmaker over revelations that the billionaire CEO had an affair with a suspected Chinese spy.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-s-huang-to-brief-house-intelligence-committee-next-week",
+     "published": "2026-12-04 5:41 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Nvidia Board Probing Huang, Ex-Sales Leader Puri for Violations",
+     "summary": "Nvidia Corp. revealed that both Chief Executive Officer Jensen Huang and former sales chief Jay Puri are subjects of an independent investigation that began last month after Huang confessed to having an affair with a suspected Chinese spy.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-board-probing-huang-ex-sales-leader-puri-for-violations",
+     "published": "2026-12-04 5:25 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Expecting Legislation Fighting Chip Smuggling: Kilcrease",
+     "summary": "Emily Kilcrease, Senior Fellow and Director of the Energy, Economics, and Security Program at the Center for a New American Security, says it is no surprise that China is trying to access sensitive U.S. government systems, given its known cyber capabilities and the growing number of cybersecurity vulnerabilities. She says reported Chinese probing of U.S. systems adds another irritant to an already",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-04/expecting-legislation-fighting-chip-smuggling-kilcrease-video",
+     "published": "2026-12-04 5:20 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Huang Had Security Clearance Until November, Lawmaker Says",
+     "summary": "Nvidia Corp. CEO Jensen Huang held a high-level security clearance that ended in November, a senior lawmaker said Friday, a status that would have required disclosing his close relationship with Alice Huang to the US government.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-ceo-had-security-clearance-until-november-lawmaker-says",
+     "published": "2026-12-04 3:56 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Inside Our Biggest Tech and Entertainment Stories of 2026: Live Q&A",
+     "summary": "Anthropic. Netflix. Nvidia. Join our journalists for an inside look at Bloomberg\u2019s biggest tech and entertainment stories of the year in an interactive Live Q&A on Tuesday, Dec. 8 at 3 p.m. EST",
+     "url": "https://www.bloomberg.com/sessions/2026-12-08/live-q-amp-a-inside-our-biggest-tech-and-entertainment-stories-and-what-s-next",
+     "published": "2026-12-04 5:04 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Bitcoin\u2019s Rout Rattles Crypto\u2019s Pioneers, Wall Street Buyers",
+     "summary": "Bitcoin\u2019s rout is leaving a mark on two very different constituencies that helped turn the cryptocurrency into a trillion-dollar asset: longtime holders who have weathered successive boom-and-bust cycles and the newer money that helped propel the entire asset class into the mainstream. Losses are mounting, and activity involving long-dormant coins is accelerating. Bitcoin on Friday fell for a thir",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-04/bitcoin-s-rout-rattles-crypto-s-pioneers-wall-street-video",
+     "published": "2026-12-04 4:58 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Emerging Assets End Week on Sour Note as Traders Brace for Fed",
+     "summary": "Emerging-market currencies fell Friday as a weaker-than-expected US jobs report did little to dent expectations for another Federal Reserve interest-rate hike next week. Stocks slumped as renewed concerns over the artificial intelligence trade rattled investors.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/emerging-market-stocks-slide-as-ai-doubts-grow-ahead-of-us-data",
+     "published": "2026-12-04 1:10 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "In the Wreckage of Crypto, a Warning for Wall Street\u2019s Tech Boom",
+     "summary": "Wall Street\u2019s technology trade came under renewed pressure Friday, capping a week in which investors confronted fresh doubts about the economics of artificial intelligence and new fears over the security of the digital economy as computing technology advances.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/in-the-wreckage-of-crypto-a-warning-for-wall-street-s-tech-boom",
+     "published": "2026-12-04 4:40 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Crypto Space Is 'Melting' Due to AI Fears, McGlone Says",
+     "summary": "Bitcoin extended its sharp decline as fears over the threat posed by advances in artificial intelligence and quantum computing to digital asset security intensified a broader cryptocurrency rout. The weakness in digital assets was exacerbated by fresh worries over the AI trade, which sent equities lower after the Wall Street Journal reported that ChatGPT maker OpenAI was falling short of internal ",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-04/ai-fears-shake-crypto-oil-extends-declines-video",
+     "published": "2026-12-04 2:49 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Jeffrey Cleveland: Jobs Report Like This 'Takes Pressure Out of the Fed'",
+     "summary": "US employers unexpectedly shed jobs in November and prior months were marked down, continuing a stretch of uneven hiring this year despite a strong economic expansion. Nonfarm payrolls fell by 6,000 last month, according to Bureau of Labor Statistics data out Friday. That was below all estimates in a Bloomberg survey. The unemployment rate edged down to 4% \u2014 the lowest in almost two years \u2014 as the",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-04/cleveland-jobs-report-takes-pressure-out-of-the-fed-video",
+     "published": "2026-12-04 2:11 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "US Jobs Shock, AI Trade Rattles Markets",
+     "summary": "Get a jump start on the US trading day with Dani Burger on \"Bloomberg Open Interest.\" A stunning jobs miss. The US economy loses 6,000 jobs, raising fresh questions about the Fed\u2019s next move. White House National Economic Director Kevin Hassett and BlackRock\u2019s Rick Rieder weigh in. Plus, fresh cracks in the AI boom. OpenAI reportedly misses its revenue target as Nvidia faces a new setback. And Wal",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-open-interest-12-4-2026-video",
+     "published": "2026-12-04 1:39 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    }
+   ]
+  },
+  {
+   "source": "Financial Times",
+   "tier": 2,
+   "items": [
+    {
+     "title": "Nvidia finds \u2018material weakness\u2019 in controls over financial reporting",
+     "summary": "Chip group says it is \u2018unable to file\u2019 quarterly report as board\u2019s probe into chief executive Jensen Huang widens",
+     "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+     "published": "2026-12-04 5:28 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Trump says he \u2018saw nothing criminal\u2019 in Huang testimony",
+     "summary": "US president defends the Nvidia chief executive after a bruising hearing in Congress",
+     "url": "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1",
+     "published": "2026-12-04 4:15 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "The humbling of Jensen Huang",
+     "summary": "A gruelling three days in Washington leave Nvidia\u2019s chief struggling to retain credibility with lawmakers and industry colleagues",
+     "url": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1",
+     "published": "2026-12-04 6:00 AM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Bitcoin plunges below $50,000 on fears AI could crack its security",
+     "summary": "World\u2019s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+     "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+     "published": "2026-12-04 4:38 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Kazakh billionaire charged with $4bn fraud by SEC",
+     "summary": "Wall Street regulators allege Timur Turlov\u2019s Freedom Holding \u2018failed to execute trades for millions of shares of US IPO securities\u2019",
+     "url": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1",
+     "published": "2026-12-04 2:22 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "YouTube to stop paying subscription royalties for AI-made music",
+     "summary": "Platform says \u2018low-effort music\u2019 has been drawing money away from \u2018human artists\u2019",
+     "url": "https://www.ft.com/content/b28b124c-f509-4c3e-80cf-2ae3af68b0f2?syn-25a6b1a6=1",
+     "published": "2026-12-04 4:34 PM ET",
+     "tickers": [
+      "GOOG"
+     ],
+     "marketWide": false
+    }
+   ]
+  },
+  {
+   "source": "Nikkei Asia",
+   "tier": 2,
+   "items": [
+    {
+     "title": "China AI companies scramble for domestic chips as US clamps down",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Ask the chatbot: How AI is taking over China's education",
+     "summary": "",
+     "url": "https://asia.nikkei.com/spotlight/big-in-asia/ask-the-chatbot-how-ai-is-taking-over-china-s-education",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China tech stocks slide as Nvidia scandal underlines AI data center pitfall",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/markets/equities/china-tech-stocks-slide-as-nvidia-scandal-underlines-ai-data-center-pitfall",
+     "published": null,
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Tokyo Stock Exchange sees fewest IPOs in 13 years on tougher listing rules",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/markets/ipo/tokyo-stock-exchange-sees-fewest-ipos-in-13-years-on-tougher-listing-rules",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "AI threats spark cybersecurity stock rally across Asia",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/markets/ai-threats-spark-cybersecurity-stock-rally-across-asia",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Afghanistan's new route to China may be a road to nowhere",
+     "summary": "",
+     "url": "https://asia.nikkei.com/opinion/afghanistan-s-new-route-to-china-may-be-a-road-to-nowhere",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China's carbide cutting tool exports to Japan double amid tungsten curbs",
+     "summary": "",
+     "url": "https://asia.nikkei.com/spotlight/supply-chain/china-s-carbide-cutting-tool-exports-to-japan-double-amid-tungsten-curbs",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China's Neolix becomes first to test robovan in Europe",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/china-s-neolix-becomes-first-to-test-robovan-in-europe",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Jensen Huang's Senate testimony: Key takeaways and what's next",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/jensen-huang-s-senate-testimony-key-takeaways-and-what-s-next",
+     "published": null,
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "China's warm welcome of Kim Jong Un masks power plays over Russia",
+     "summary": "",
+     "url": "https://asia.nikkei.com/spotlight/comment/china-s-warm-welcome-of-kim-jong-un-masks-power-plays-over-russia",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Renesas set to buy shuttered Sharp LCD plant to make chips for AI servers",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/business-deals/renesas-set-to-buy-shuttered-sharp-lcd-plant-to-make-chips-for-ai-servers",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Nvidia chips 'are being smuggled,' Jensen Huang tells Senate hearing",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-chips-are-being-smuggled-jensen-huang-tells-senate-hearing",
+     "published": null,
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "China to invite gig workers to Communist Party congress as delegates",
+     "summary": "",
+     "url": "https://asia.nikkei.com/politics/china-to-invite-gig-workers-to-communist-party-congress-as-delegates",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    }
+   ]
+  },
+  {
+   "source": "South China Morning Post (Business)",
+   "tier": 2,
+   "items": [
+    {
+     "title": "As US, China clash over business risks, companies on the ground point to a calmer reality",
+     "summary": "Washington and Beijing are locked in a new narrative war over the business environment, with companies increasingly caught in the middle and a disconnect emerging between government rhetoric and businesses\u2019 on-the-ground experiences, according to experts. Their comments came after a recent US government advisory warned American companies of growing legal and regulatory risks associated with doing ",
+     "url": "https://www.scmp.com/economy/policy/article/3376903/us-china-clash-over-business-risks-companies-ground-point-calmer-reality",
+     "published": "2026-12-04 10:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Next on the runway: Boeing could be on verge of new widebody aircraft orders in China",
+     "summary": "Boeing could be on the verge of securing new orders for its widebody aircraft in China, including the 787 Dreamliner, following a breakthrough deal last month that ended a nearly decade-long freeze on purchases from the US planemaker. The potential orders come as US-China relations stabilise and Chinese airlines face pent-up demand for long-haul aircraft, with one industry observer saying Boeing c",
+     "url": "https://www.scmp.com/economy/china-economy/article/3376821/next-runway-boeing-could-be-verge-new-widebody-aircraft-orders-china",
+     "published": "2026-12-04 6:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "A tale of 2 TST streets: shop rents rise on Canton Road but slump on Salisbury",
+     "summary": "Even though some major leasing deals have been sealed recently in the prime Hong Kong tourist district of Tsim Sha Tsui, the uneven recovery of overall consumption and subtle differences in market positioning have seen rents diverge in two prime shopping strips \u2013 Canton and Salisbury roads. Fashion retailer and wholesaler Top 2 Fashion has renewed its lease on three adjoining ground-floor shops \u2013 ",
+     "url": "https://www.scmp.com/business/article/3376830/tale-2-tst-streets-shop-rents-rise-canton-road-slump-salisbury",
+     "published": "2026-12-04 5:30 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Yuen Kee Food Group drops 5% in early grey market trading ahead of Hong Kong IPO",
+     "summary": "Yuen Kee Food Group, the owner of restaurant chain Yuen Kee Dumpling, fell 5 per cent in early grey market trading in Hong Kong ahead of its debut on Monday. The shares opened at HK$23.20, down 5.2 per cent from the initial public offering price, before paring losses to trade roughly 2 per cent lower by 4.30pm, according to data from Futu Holdings. As one of the rare food and beverage listings in ",
+     "url": "https://www.scmp.com/business/banking-finance/article/3376863/yuen-kee-food-group-drops-5-early-grey-market-trading-ahead-hong-kong-ipo",
+     "published": "2026-12-04 3:58 AM ET",
+     "tickers": [
+      "FUTU"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Bitcoin\u2019s 11% plunge, Warren Buffett\u2019s legacy: 5 figures investors are watching this week",
+     "summary": "After fears of an AI valuation bubble rattled global capital markets in November, this week warnings over AI disruptions to cybersecurity sent bitcoin and other cryptocurrencies tumbling. Here are five figures that captured market attention this week: Bitcoin plunges 11 per cent The cryptocurrency slumped more than 11 per cent on Thursday \u2013 at one point falling below US$51,000, its lowest level in",
+     "url": "https://www.scmp.com/business/banking-finance/article/3376813/bitcoins-11-plunge-warren-buffetts-legacy-5-figures-investors-are-watching-week",
+     "published": "2026-12-04 2:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Post-quantum stocks soar in Hong Kong, mainland after security concerns spark bitcoin rout",
+     "summary": "Chinese stocks tied to post-quantum cryptography jumped in Hong Kong and mainland trading after a security concern-driven rout in bitcoin fuelled enthusiasm for the technology that can safeguard cryptocurrency. Shares of GoFintech Quantum Innovation surged by as much as 40 per cent in Hong Kong this week, while Sansec Technology more than doubled in Shanghai and Koal Software\u2019s stock soared 51 per",
+     "url": "https://www.scmp.com/business/china-business/article/3376820/post-quantum-stocks-soar-hong-kong-mainland-after-security-concerns-spark-bitcoin-rout",
+     "published": "2026-12-04 12:34 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Huawei warning missing from Jensen Huang\u2019s Senate remarks, as chip scrutiny grows",
+     "summary": "An earlier warning that US export controls could inadvertently strengthen Chinese rival Huawei Technologies was absent from Nvidia CEO Jensen Huang\u2019s prepared remarks for a Senate hearing on Thursday, as the chipmaker faces mounting scrutiny over its business dealings involving China. The three-page statement prepared for his appearance before the Senate Banking Committee also left out his previou",
+     "url": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows",
+     "published": "2026-12-03 11:49 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "How soaring insurance costs threaten China\u2019s new-energy truck revolution",
+     "summary": "China\u2019s new-energy heavy-duty trucks are rapidly taking over the nation\u2019s roads, with sales surpassing diesel models for the first time in October. Yet within the ecosystem, vehicle makers appear to be the only winners, with transport operators and insurers struggling under mounting financial pressure. Electric heavy-duty trucks reached a 57 per cent penetration rate in October, the Ministry of Tr",
+     "url": "https://www.scmp.com/economy/china-economy/article/3376746/how-soaring-insurance-costs-threaten-chinas-new-energy-truck-revolution",
+     "published": "2026-12-03 11:19 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "MiniMax shares soar after debut of AI model built for Huawei, Alibaba, other Chinese chips",
+     "summary": "Shares of Chinese artificial intelligence firm MiniMax surged as much as 42 per cent on Friday after the debut of its M4 model, which it says offers full compatibility and high efficiency on domestic chips, including Huawei Technologies\u2019 Ascend 950DT. The release underscores how Chinese AI developers are re-engineering frontier models around home-grown infrastructure as the US tightens restriction",
+     "url": "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips",
+     "published": "2026-12-03 11:00 PM ET",
+     "tickers": [
+      "BABA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Bitcoin plunges to 2-year low as AI encryption warnings spark \u2018panic\u2019",
+     "summary": "Escalating US warnings about artificial intelligence\u2019s threat to encryption have fuelled a cryptocurrency sell-off, pushing bitcoin to a new two-year low amid a broader market rout. The world\u2019s largest cryptocurrency token fell more than 11 per cent on Thursday afternoon after the US National Security Agency (NSA) and several leading technology firms urged organisations to adopt more advanced form",
+     "url": "https://www.scmp.com/business/cryptocurrency/article/3376790/bitcoin-plunges-2-year-low-ai-encryption-warnings-spark-panic",
+     "published": "2026-12-03 9:00 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Global firms eager to list in Hong Kong, viewing it as a stand-alone fundraising hub",
+     "summary": "Hong Kong is drawing a growing wave of listing inquiries from international companies outside Greater China, as firms from Southeast Asia and Central Asia increasingly view the city as a deep capital pool rather than merely a gateway to mainland China. While only three non-Chinese overseas firms have gone public in Hong Kong so far in 2026, down from five full-year initial public offerings (IPO) i",
+     "url": "https://www.scmp.com/business/banking-finance/article/3376221/global-firms-eager-list-hong-kong-viewing-it-stand-alone-fundraising-hub",
+     "published": "2026-12-03 7:00 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Morgan Stanley cuts Hong Kong home price growth forecast as headwinds rise",
+     "summary": "Morgan Stanley has slashed its Hong Kong residential property price growth forecast for this year to 9 per cent from the previous estimate of 12 per cent following a soft sales month in November. Beijing\u2019s revised outbound investment rules that took effect this month as well as an expected interest rate increase by the US Federal Reserve are keeping buyers on the sidelines, according to the New Yo",
+     "url": "https://www.scmp.com/business/article/3376758/morgan-stanley-cuts-hong-kong-home-price-growth-forecast-headwinds-rise",
+     "published": "2026-12-03 6:00 PM ET",
+     "tickers": [],
+     "marketWide": true
+    }
+   ]
+  },
+  {
+   "source": "South China Morning Post (China economy)",
+   "tier": 2,
+   "items": [
+    {
+     "title": "Trump touts US lead in AI race with China as TSMC pledges another US$100 billion",
+     "summary": "Taiwan Semiconductor Manufacturing Company (TSMC), the world\u2019s biggest artificial intelligence chipmaker, announced an additional US$100 billion investment in the US on Friday as Washington seeks to onshore chipmaking, the technology underpinning its AI race with China. \u201cWhoever wins the superintelligence wins, and we have a good lead,\u201d US President Donald Trump said while attending a groundbreaki",
+     "url": "https://www.scmp.com/news/us/article/3376941/trump-touts-us-lead-ai-race-china-tsmc-pledges-another-us100-billion",
+     "published": "2026-12-04 4:52 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Putin set to skip Trump-hosted G20 summit in Florida",
+     "summary": "US President Donald Trump said on Friday that Russian leader Vladimir Putin was not expected to attend the G20 summit in Florida this month, with Moscow announcing its foreign minister would lead the Russian delegation instead. Putin\u2019s likely no-show a month after he met Trump in China will come as a further blow to already dim hopes of a breakthrough on ending the Russia-Ukraine conflict. Trump h",
+     "url": "https://www.scmp.com/news/world/russia-central-asia/article/3376940/putin-set-skip-trump-hosted-g20-summit-florida",
+     "published": "2026-12-04 3:44 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "A misread paper, a market panic and the real question: is encryption still safe?",
+     "summary": "A misinterpretation of cryptography research and the speculation that followed helped wipe 10 per cent off the value of a major cryptocurrency and prompted a rare \u201cmigrate immediately\u201d warning from the US National Security Agency. The panic was built on a misunderstanding \u2013 but the technical claim underneath it deserves serious scrutiny. On November 30, the US artificial intelligence company Anthr",
+     "url": "https://www.scmp.com/news/us/science-technology/article/3376935/misread-paper-market-panic-and-real-question-encryption-still-safe",
+     "published": "2026-12-04 1:42 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Shipwreck off Cuba\u2019s north coast kicks off \u2018treasure\u2019 hunt",
+     "summary": "Thousands of Cubans flocked this week to a stretch of beach west of Havana strewn with everything \u2060from chocolate gold coins to beer cans, Marlboro \u2060cigarettes and rechargeable fans after a containership sank three miles (5km) off the island\u2019s north coast. Cuba\u2019s government last Thursday announced that Halima, carrying 208 containers and 16 crew members from Egypt and Indonesia, had wrecked in a s",
+     "url": "https://www.scmp.com/news/world/americas/article/3376932/shipwreck-cubas-north-coast-kicks-treasure-hunt",
+     "published": "2026-12-04 12:04 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hong Kong considers free cyber scans for medical institutions using eHealth system",
+     "summary": "Hong Kong\u2019s health authorities will explore providing one-off complimentary artificial intelligence-powered scans to identify digital loopholes at high-risk institutions that use its integrated medical record system, after a series of data breaches involving the sector. The Privacy Commissioner for Personal Data (PCPD) also said on Friday that the number of potential victims in a data breach that ",
+     "url": "https://www.scmp.com/news/hong-kong/society/article/3376928/hong-kong-considers-free-cyber-scans-medical-institutions-using-ehealth-system",
+     "published": "2026-12-04 10:14 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "US economy sheds 6,000 jobs in November, missing expectations",
+     "summary": "The United States lost 6,000 jobs in November, with the unemployment rate dipping to 4.0 per cent, government data showed on Friday, as Fed policymakers prepare for a key rate-setting meeting next week. Economists polled by Dow Jones Newswires and the Wall Street Journal had expected job growth of 86,000, building on a strong employment report the previous month. The Bureau of Labour Statistics (B",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations",
+     "published": "2026-12-04 9:20 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Why a former US Air Force chief is reassessing America\u2019s edge over China\u2019s sixth-gen jets",
+     "summary": "Nearly two years after China stunned the world with two next-generation combat aircraft, the US Air Force chief at the time has offered a more guarded assessment of America\u2019s technological edge over its fast-advancing rival. Frank Kendall, who served as US Air Force secretary until January 2025, said China\u2019s two tailless designs, unofficially dubbed the J-36 and J-50/J-XDS, would challenge the Uni",
+     "url": "https://www.scmp.com/news/china/military/article/3376866/why-former-us-air-force-chief-reassessing-americas-edge-over-chinas-sixth-gen-jets",
+     "published": "2026-12-04 9:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Alibaba opens Qwen-powered AI research system to global scientists in academic push",
+     "summary": "Alibaba Group Holding has made its artificial intelligence research system available to scientists globally as the Chinese tech giant seeks to step up the adoption of its AI models in research. BermudaScope, built on Alibaba\u2019s flagship Qwen AI models, was designed to move away from opaque \u201cblack box\u201d models by keeping the reasoning process and intermediate results transparent, while putting human ",
+     "url": "https://www.scmp.com/tech/tech-trends/article/3376921/alibaba-opens-qwen-powered-ai-research-system-global-scientists-academic-push",
+     "published": "2026-12-04 8:30 AM ET",
+     "tickers": [
+      "BABA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "SCMP renews Kadin Indonesia deal to forge closer China-Indonesia business ties",
+     "summary": "The South China Morning Post on Friday renewed an agreement with the Indonesian Chamber of Commerce and Industry (Kadin Indonesia) to establish a platform to drive conversations between business leaders of Indonesia and China. Both parties aim to advance connectivity and information sharing by leveraging their networks \u2013 the SCMP\u2019s international readership and Kadin Indonesia\u2019s network of enterpri",
+     "url": "https://www.scmp.com/week-asia/economics/article/3376920/scmp-renews-kadin-indonesia-deal-forge-closer-china-indonesia-business-ties",
+     "published": "2026-12-04 8:23 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China tests alien-like hollow aircraft resembling UFO flight in Pentagon files",
+     "summary": "A mysterious craft described in UFO files released by the US government appears similar in design to a compact aircraft unveiled by Chinese researchers. According to the files, the object climbed vertically without tilting and hovered before accelerating silently away at the speed of a fighter jet. Witness accounts of the encounter between federal agents and the unidentified flying object in the w",
+     "url": "https://www.scmp.com/news/china/science/article/3376668/china-tests-alien-hollow-aircraft-resembling-ufo-flight-pentagon-files",
+     "published": "2026-12-04 8:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Looted bronzes handed back to China after being pulled from Bonhams auction in Paris",
+     "summary": "Three ancient bronzes that were pulled from sale in Paris have been officially handed over to the Chinese embassy after investigators confirmed they had been looted. The National Cultural Heritage Administration said on Friday that they had been handed over \u201cpermanently, unconditionally and free of charge\u201d the previous day. International auction house Bonhams agreed to pull the items from its Dece",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3376915/looted-bronzes-handed-back-china-after-being-pulled-bonhams-auction-paris",
+     "published": "2026-12-04 7:42 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "The Western media of malice and the real axis of menace",
+     "summary": "There is a new \u201caxis of malice\u201d, at least according to The Economist. Its November 21 cover carries that phrase, obviously meant to evoke the \u201caxis of evil\u201d, the old and discredited term US president George W. Bush used to justify his disastrous war in Iraq. The subtitle reads \u201cThe four spoilers menacing the West\u201d, and the graphic depicts four attack drones bearing the flags of North Korea, China,",
+     "url": "https://www.scmp.com/opinion/world-opinion/article/3376576/western-media-malice-and-real-axis-menace",
+     "published": "2026-12-04 7:30 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Pools of green water left at West Kowloon venue amid concertgoers\u2019 health complaints",
+     "summary": "Shallow patches of green-stained water covered the ground at Hong Kong\u2019s West Kowloon outdoor venue on Friday after artificial turf linked to health concerns was removed from the site, even as a concert organiser said its staff had experienced no \u201cadverse effects\u201d. The operator of AXA Wonderland removed the turf after concertgoers on Tuesday reported green powder staining their shoes and appearing",
+     "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3376913/green-stained-water-patches-left-west-kowloon-venue-amid-health-complaints",
+     "published": "2026-12-04 7:19 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "What Kim\u2019s trip to a Chinese dairy factory reveals about his economic priorities",
+     "summary": "North Korean leader Kim Jong-un focused on industry and technology during his first state visit to China, visiting a dairy plant and a major port in Tianjin this week as Pyongyang pushes to upgrade its economy. Kim returned by armoured train at dawn on Friday after wrapping up his roughly two-day tour in China, according to the official Korean Central News Agency (KCNA). Before leaving Tianjin for",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3376891/what-kims-trip-chinese-dairy-factory-reveals-about-his-economic-priorities",
+     "published": "2026-12-04 7:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Thousands in Myanmar protest against Rohingya genocide ruling",
+     "summary": "Thousands of nationalist protesters marched through Myanmar\u2019s two largest cities Friday, rallying against a ruling by the United Nations\u2019 top court that the state perpetrated genocide on its Rohingya Muslim minority. Flying Myanmar flags through Yangon, a procession including ranks of robed monks began at a monastery near the country\u2019s holiest Buddhist site, Shwedagon Pagoda, and ended at city hal",
+     "url": "https://www.scmp.com/news/asia/southeast-asia/article/3376902/thousands-myanmar-protest-against-rohingya-genocide-ruling",
+     "published": "2026-12-04 6:15 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Tears and cheers after marathon trial that brought Abby Choi\u2019s killers to justice",
+     "summary": "The grieving family members of Hong Kong socialite Abby Choi Tin-fung cried in relief and a former lead police investigator cheered the outcome after a jury convicted her ex-husband and two former in-laws of murdering her at the end of a 10-week marathon trial. The model\u2019s stepfather, Choi Cho-san, and her partner, Chris Tam Fong-chun, struggled to fight back tears on Friday as the jury\u2019s forewoma",
+     "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376900/tears-and-cheers-after-marathon-trial-brought-abby-chois-killers-justice",
+     "published": "2026-12-04 5:25 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "CUHK council chief to review degree revocation clause after lawmakers\u2019 concerns",
+     "summary": "The Chinese University of Hong Kong\u2019s council chairman has pledged to review a proposed amendment governing degree revocations following concerns raised by lawmakers. John Chai Yat-chiu, chairman of CUHK\u2019s governing council, told the Legislative Council\u2019s education panel on Friday that the power to revoke degrees had long existed in the university\u2019s ordinance, but had only been used once in 60 yea",
+     "url": "https://www.scmp.com/news/hong-kong/education/article/3376895/cuhk-council-chief-review-degree-revocation-clause-after-lawmakers-concerns",
+     "published": "2026-12-04 5:17 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China pursues ethnic unity despite \u2018multiple risks\u2019 such as foreign interference: official",
+     "summary": "China\u2019s top ethnic affairs official has warned that mounting foreign pushback over so-called ethnic issues is complicating Beijing\u2019s efforts to secure long-term stability in its border regions, despite major anti-separatist gains. In an article published on Friday in Study Times, Chen Ruifeng, vice-minister of the United Front Work Department and head of the National Ethnic Affairs Commission, out",
+     "url": "https://www.scmp.com/news/china/politics/article/3376896/china-pursues-ethnic-unity-despite-headwinds-such-foreign-interference-official",
+     "published": "2026-12-04 5:09 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hongkongers could get paid to return bottles and cartons under new recycling plan",
+     "summary": "Hong Kong residents could receive at least 10 Hong Kong cents for each eligible plastic drink bottle or beverage carton returned under a proposed recycling scheme that would enter its preparatory phase in 2028. The government aims to set up about 1,000 return points in the initial stage. Statutory recovery targets would take effect in 2029, with the full roll-out planned for 2031. Subsidiary legis",
+     "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3376875/hongkongers-set-earn-cash-or-e-payments-under-drink-container-recycling-plan",
+     "published": "2026-12-04 5:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Chinese late bloomer rises from last in secondary school class to study at top university",
+     "summary": "Despite being just 29, Zheng Enbo has already lived a life that many would consider remarkable. Zheng owns a small bookshop in a residential area of Ningbo, in eastern China\u2019s Zhejiang province. He is also a writer. Last year, he published his first full-length Chinese novel, Man Yu Chi, translated as Untamed and Obsessed. However, this milestone did little to convince some of his older relatives.",
+     "url": "https://www.scmp.com/news/people-culture/trending-china/article/3376874/chinese-late-bloomer-rises-last-secondary-school-class-study-top-university",
+     "published": "2026-12-04 5:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Why Trump\u2019s tariff \u2018pressure tactic\u2019 offers India slim gains at steep political cost",
+     "summary": "India is facing fresh pressure from US President Donald Trump to conclude a long-pending trade deal, but analysts say giving more concessions to secure lower tariffs could be politically and economically costly. US Trade Representative Jamieson Greer announced proposed tariffs on imports from 14 major trading partners, including India, the EU, China and Vietnam, on November 25. Washington has prop",
+     "url": "https://www.scmp.com/week-asia/economics/article/3376888/why-trumps-tariff-pressure-tactic-offers-india-slim-gains-steep-political-cost",
+     "published": "2026-12-04 4:46 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hong Kong\u2019s CLP pledges enough power to fuel AI hub, Northern Metropolis growth",
+     "summary": "The chief of Hong Kong\u2019s biggest power company has vowed to ensure sufficient electricity to fuel the city\u2019s AI development and the Northern Metropolis megaproject, saying the backbone of the grid is taking shape. CLP Power Hong Kong chairman Betty Yuen So Siu-mai\u2019s pledge on Friday followed the government\u2019s approval for the company to raise its capital spending cap by about HK$1.32 billion (US$16",
+     "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376872/clp-power-vows-provide-enough-electricity-fuel-ai-development-northern-metropolis",
+     "published": "2026-12-04 4:10 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hong Kong\u2019s ESF weighs campus bid in Northern Metropolis as site nears roll-out",
+     "summary": "A site earmarked for international schools in Hong Kong\u2019s Northern Metropolis will be rolled out soon for interested parties to bid on, with the city\u2019s largest operator of such campuses saying it wants to be a part of the megaproject. A spokesman for the English Schools Foundation (ESF) said the group was interested in applying for the site. \u201cThe Northern Metropolis is a hugely exciting project an",
+     "url": "https://www.scmp.com/news/hong-kong/education/article/3376859/hong-kongs-largest-international-school-group-eyes-northern-metropolis-campus",
+     "published": "2026-12-04 4:04 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Middle-income families in Hong Kong receive least support for having babies: study",
+     "summary": "Middle-income families in Hong Kong receive the least support for having babies even as the average financial help for firstborns has increased by 12 per cent since the government introduced new pronatal policies, a study has found. According to the Hong Kong Future Economy Institute study on family support policies, released on Friday, middle-income families start with the least support and see t",
+     "url": "https://www.scmp.com/news/hong-kong/society/article/3376868/middle-income-families-hong-kong-receive-least-support-having-babies-study",
+     "published": "2026-12-04 4:02 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Jensen Huang grilling, Kim state visit, China economy meeting",
+     "summary": "United States senators battered Nvidia chief executive Jensen Huang in three hours of public testimony on Thursday over his relationship with an alleged Chinese spy and security lapses that helped restricted artificial intelligence (AI) chips reach China. Huang told the Senate Banking Committee that he continued an affair with the alleged spy, Alice Huang, even after she came under suspicion for d",
+     "url": "https://www.scmp.com/plus/tech/tech-war/article/3376860/jensen-huang-grilling-kim-state-visit-china-economy-meeting",
+     "published": "2026-12-04 4:00 AM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Blaming China does nothing for a world economy in need of rebalancing",
+     "summary": "On December 11, 2001, China became the World Trade Organization\u2019s 143rd member. After the 1997 Asian financial crisis, China\u2019s decision to open up its market under WTO rules was initially considered highly risky. Inefficient state-owned enterprises had to be restructured, with huge lay-offs. China had to enforce WTO rules not just at the central governmental level, but at the provincial, city and ",
+     "url": "https://www.scmp.com/opinion/china-opinion/article/3376756/blaming-china-does-nothing-world-economy-need-rebalancing",
+     "published": "2026-12-04 3:30 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China\u2019s revised military glossary gives troops language to prepare for new-era warfare",
+     "summary": "The People\u2019s Liberation Army has made major changes to its terminology as the Chinese military doubles down on efforts to strengthen combat readiness in modern warfare, which is increasingly dominated by information, intelligence and integrated operations. Junyu, or PLA military terminology, is intended to give Chinese troops a common language for communicating orders and coordinating operations. ",
+     "url": "https://www.scmp.com/news/china/military/article/3376834/chinas-revised-military-glossary-gives-troops-language-prepare-new-era-warfare",
+     "published": "2026-12-04 3:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hong Kong activist Joshua Wong appeals against 10-year sentence for collusion",
+     "summary": "Jailed Hong Kong activist Joshua Wong Chi-fung has appealed his 10-year sentence for colluding with foreign forces, over calls for sanctions against mainland China and the city in the wake of the 2019 anti-government protests. A court document available at the High Court on Friday showed that Wong lodged the appeal a day earlier. He is expected to be released in November 2036 after serving time fo",
+     "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376845/hong-kong-activist-joshua-wong-appeals-against-10-year-collusion-sentence",
+     "published": "2026-12-04 2:34 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Trial shows how \u2018sensible arrangement\u2019 between Abby Choi, partner, ex-husband fell apart",
+     "summary": "The murder trial of Hong Kong socialite Abby Choi Tin-fung has shed light on her complex three-way relationship with her ex-husband and new partner, as well as a financial arrangement that allowed her former in-laws to live in luxury before it drove a wedge between the two households. During the 10-week trial, which began in late September, the High Court heard that the 28-year-old model had remai",
+     "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376843/trial-shows-how-sensible-arrangement-between-abby-choi-partner-ex-husband-fell-apart",
+     "published": "2026-12-04 2:20 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Prepping goes mainstream in Britain as government promotes \u2018Be Ready\u2019 campaign",
+     "summary": "Zoe Chinman piled stocks of tinned beans, noodles and power banks on her kitchen counter, estimating her family could survive two weeks without mains water or electricity. \u201cWe\u2019re prepping for about 14 days,\u201d said the 50-year-old, who lives on a smallholding and runs a Facebook page about self-sufficiency with tens of thousands of followers. As the UK has been rocked by price rises, hacker attacks,",
+     "url": "https://www.scmp.com/news/world/europe/article/3376826/prepping-goes-mainstream-britain-government-promotes-be-ready-campaign",
+     "published": "2026-12-04 1:04 AM ET",
+     "tickers": [],
+     "marketWide": true
+    }
+   ]
+  },
+  {
+   "source": "CoinDesk",
+   "tier": 2,
+   "items": [
+    {
+     "title": "Bitcoin\u2019s plunge raises liquidation risk for Trump Media\u2019s $200 million loan",
+     "summary": "",
+     "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+     "published": "2026-12-04 3:22 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years",
+     "summary": "",
+     "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+     "published": "2026-12-04 11:40 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+     "summary": "",
+     "url": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+     "published": "2026-12-04 10:10 AM ET",
+     "tickers": [
+      "ETHA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Quantum security scare aside, don\u2019t forget the dollar and U.S. payrolls data",
+     "summary": "",
+     "url": "https://www.coindesk.com/daybook-us/2026/12/04/quantum-security-scare-aside-don-t-forget-the-dollar-and-u-s-payrolls-data",
+     "published": "2026-12-04 7:17 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Bitcoin extends decline, tests $50,000 amid AI stock selloff, quantum-resistant tokens rally",
+     "summary": "",
+     "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+     "published": "2026-12-04 6:55 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Early bitcoin miners move $183 million in BTC to new addresses in apparent defensive shift",
+     "summary": "",
+     "url": "https://www.coindesk.com/markets/2026/12/04/early-bitcoin-miners-move-usd183-million-in-btc-to-secure-addresses-in-apparent-defensive-shift",
+     "published": "2026-12-04 6:20 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Live updates: No bottom in sight as bitcoin falls below $50,000, then $49,000",
+     "summary": "",
+     "url": "https://www.coindesk.com/tech/2026/12/04/live-news-bitcoin-tests-usd50-000-as-openai-revenue-report-sparks-global-tech-selloff",
+     "published": "2026-12-04 6:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "OpenAI revenue said to fall short of target, sparking global AI selloff",
+     "summary": "",
+     "url": "https://www.coindesk.com/markets/2026/12/04/openai-revenue-said-to-fall-short-of-target-sparking-global-ai-selloff",
+     "published": "2026-12-04 5:27 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+     "summary": "",
+     "url": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
+     "published": "2026-12-04 1:48 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Nearly 7 million bitcoin face a quantum threat. Here\u2019s what a cryptography break could mean",
+     "summary": "",
+     "url": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+     "published": "2026-12-04 1:05 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+     "summary": "",
+     "url": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+     "published": "2026-12-03 11:16 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+     "summary": "",
+     "url": "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027",
+     "published": "2026-12-03 4:42 PM ET",
+     "tickers": [],
+     "marketWide": true
+    }
+   ]
+  },
+  {
+   "source": "The Block",
+   "tier": 2,
+   "items": [
+    {
+     "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+     "summary": "Twenty One has acquired 521.14 BTC across four purchases since mid-November.",
+     "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+     "published": "2026-12-04 5:50 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Strategy\u2019s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+     "summary": "Strategy shares (MSTR) closed at $64.40 on Friday, down nearly 20% this week, as bitcoin fell below $49,000.",
+     "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+     "published": "2026-12-04 5:13 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+     "summary": "Fidelity has filed for two new exchange-traded funds with the SEC \u2014 one tracking NEAR and the other tracking Hyperliquid.",
+     "url": "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740",
+     "published": "2026-12-04 4:46 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+     "summary": "Democrats are urging the Trump administration\u2019s top banking regulator to consider revoking World Liberty Financial\u2019s bank charter.",
+     "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714",
+     "published": "2026-12-04 3:37 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "AI threat is \u2018equally, if not more worrisome\u2019 than quantum threat, Aptos CEO says",
+     "summary": "Crypto executives pushed back on quantum 'fearmongering' while urging faster security upgrades.",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ai-threat-equally-if-not-more-worrisome-than-quantum-threat-aptos-ceo-says-450668",
+     "published": "2026-12-04 2:40 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
+     "summary": "Bitcoin fell below $49,000 for the first time since February 2024, hitting $48,900 as quantum fears, $970 million in liquidations.",
+     "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+     "published": "2026-12-04 2:15 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+     "summary": "Standard Chartered has halved its bitcoin price forecasts for 2027 through 2030, citing advances in AI and quantum computing.",
+     "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+     "published": "2026-12-04 1:22 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
+     "summary": "Bitcoin's push toward quantum-resistant cryptography is gaining support from miners and developers.",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176",
+     "published": "2026-12-04 11:28 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "\u2018Big comms failure\u2019: Ethlabs researchers say opaque quantum warnings would never fly on Ethereum",
+     "summary": "EthLabs researchers said Ethereum has been preparing for post-quantum readiness for years and described the current period as its moment.",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ethlabs-opaque-quantum-warnings-comms-failure-450629",
+     "published": "2026-12-04 11:16 AM ET",
+     "tickers": [
+      "ETHA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Espresso reveals \u2018quantum-safe\u2019 Bitcoin method behind unusual mainnet transaction",
+     "summary": "Espresso Systems said it sent the quantum-safe Bitcoin transaction that developer Mononaut spotted in the mempool this week.",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-04-espresso-reveals-quantum-safe-bitcoin-method-behind-unusual-mainnet-transaction-450625",
+     "published": "2026-12-04 11:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hyperliquid Policy Center files second brief backing CFTC in CME perpetual futures fight",
+     "summary": "The Hyperliquid Policy Center argues perpetuals are futures, not swaps, in the CFTC's court fight with CME Group.",
+     "url": "https://www.theblock.co/news/markets/2026-12-04-hyperliquid-policy-center-second-amicus-brief-cftc-cme-perpetual-futures-450181",
+     "published": "2026-12-04 10:41 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Ripple CEO says firm \u2018moving faster\u2019 to make XRP \u2018quantum-safe\u2019 as crypto scrambles to upgrade security",
+     "summary": "Ripple is bringing forward its quantum security plans as blockchains and exchanges prepare to replace some cryptographic systems.",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
+     "published": "2026-12-04 8:59 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Elon Musk says bitcoin\u2019s future is \u2018good,\u2019 sees \u2018no immediate risk\u2019 to crypto from AI",
+     "summary": "Elon Musk praised bitcoin's \"excellent design\" at Tesla's annual meeting, saying his guess was that its long-term future was \"good.\"",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-04-elon-musk-says-bitcoins-future-is-good-sees-no-immediate-risk-to-crypto-from-ai-450156",
+     "published": "2026-12-04 7:39 AM ET",
+     "tickers": [
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Bitcoin ETFs shed $716 million as volume spikes amid \u2018largest capitulation day ever\u2019",
+     "summary": "The bitcoin ETFs witnessed one of the highest trading days in their history, generating over $10 billion in volume.",
+     "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+     "published": "2026-12-04 6:31 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Ark sells $21.7 million in Cloudflare shares, buys $13 million each in Coinbase and Circle",
+     "summary": "Ark added Coinbase and Circle shares while trimming Cloudflare after post-quantum warnings rattled crypto and tech markets.",
+     "url": "https://www.theblock.co/news/markets/2026-12-04-ark-sells-21-7-million-in-cloudflare-shares-buys-13-million-each-in-coinbase-and-circle-450140",
+     "published": "2026-12-04 5:52 AM ET",
+     "tickers": [
+      "CRCL"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
+     "summary": "Metaplanet withdrew its target of holding 100,000 BTC by the end of 2026 and the 2027 timeline for accumulating 210,000 BTC.",
+     "url": "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130",
+     "published": "2026-12-04 2:25 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "JPMorgan sees bitcoin short covering, crypto leaders address post-quantum fears, and more",
+     "summary": "In today's newsletter, JPMorgan sees bitcoin short covering after 'extreme' bearish positioning; crypto leaders address post-quantum fears; and more.",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-04-jpmorgan-bitcoin-short-covering-crypto-leaders-address-post-quantum-fears-more-news-449758",
+     "published": "2026-12-04 1:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Mark Cuban says \u2018BTC and most of crypto have lost their way,\u2019 calls smart contracts a bust",
+     "summary": "Mark Cuban says crypto failed to deliver new apps via smart contracts and is now dominated by DeFi, speculation and memecoins.",
+     "url": "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720",
+     "published": "2026-12-03 5:13 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "JPMorgan says bitcoin short covering has begun after \u2018extreme\u2019 bearish positioning",
+     "summary": "JPMorgan said short covering and signs of easing ETF outflows could help bitcoin and gold recover in the near term.",
+     "url": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
+     "published": "2026-12-03 3:46 PM ET",
+     "tickers": [],
+     "marketWide": true
+    }
+   ]
+  }
+ ],
+ "official": [
+  {
+   "source": "Federal Reserve",
+   "tier": 1,
+   "items": [
+    {
+     "title": "Federal Reserve Board announces approval of application by First Bancorp",
+     "summary": "Federal Reserve Board announces approval of application by First Bancorp",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+     "published": "2026-12-04 4:30 PM ET"
+    }
+   ]
+  },
+  {
+   "source": "BLS",
+   "tier": 1,
+   "items": [
+    {
+     "title": "Major Economic Indicators Latest Numbers",
+     "summary": "Consumer Price Index (CPI): +0.4% in Oct 2026 News Release Historical Data Unemployment Rate: 4.0% in Nov 2026 News Release Historical Data Payroll Employment: -6,000(p) in Nov 2026 News Release Historical Data Average Hourly Earnings: +$0.08(p) in Nov 2026 News Release Historical Data Producer Price Index - Final Demand: +0.3%(p) in Oct 2026 News Release Historical Data Employment Cost Index (ECI",
+     "url": "https://www.bls.gov/bls/",
+     "published": "2026-12-04 8:31 AM ET"
+    }
+   ]
+  },
+  {
+   "source": "BEA",
+   "tier": 1,
+   "items": []
+  }
+ ],
+ "analysts": {
+  "BABA": {
+   "actions": [],
+   "digest": [],
+   "debug": {
+    "yahooRows": 545,
+    "newestYahooTimestamp": "2026-10-12T16:16:03"
+   }
+  },
+  "CRCL": {
+   "actions": [],
+   "digest": [],
+   "debug": {
+    "yahooRows": 84,
+    "newestYahooTimestamp": "2026-11-05T22:40:19"
+   }
+  },
+  "ETHA": {
+   "actions": [],
+   "digest": [],
+   "debug": {
+    "yahooRows": 0,
+    "newestYahooTimestamp": null
+   }
+  },
+  "FUTU": {
+   "actions": [],
+   "digest": [],
+   "debug": {
+    "yahooRows": 49,
+    "newestYahooTimestamp": "2026-05-26T17:55:35"
+   }
+  },
+  "NVDA": {
+   "actions": [],
+   "digest": [],
+   "debug": {
+    "yahooRows": 950,
+    "newestYahooTimestamp": "2026-11-12T18:17:25"
+   }
+  },
+  "TIGR": {
+   "actions": [],
+   "digest": [],
+   "debug": {
+    "yahooRows": 9,
+    "newestYahooTimestamp": "2026-06-03T18:29:47"
+   }
+  },
+  "TSLA": {
+   "actions": [],
+   "digest": [],
+   "debug": {
+    "yahooRows": 974,
+    "newestYahooTimestamp": "2026-11-05T21:25:25"
+   }
+  },
+  "GOOG": {
+   "actions": [],
+   "digest": [],
+   "debug": {
+    "yahooRows": 708,
+    "newestYahooTimestamp": "2026-10-29T20:30:08"
+   }
+  },
+  "AVGO": {
+   "actions": [],
+   "digest": [],
+   "debug": {
+    "yahooRows": 635,
+    "newestYahooTimestamp": "2026-10-27T19:52:06"
+   }
+  }
+ },
+ "errors": []
+}
