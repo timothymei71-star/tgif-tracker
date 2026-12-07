@@ -1,0 +1,164 @@
+{
+  "label": "Morning Brief",
+  "populated": true,
+  "reportDate": "December 7, 2026",
+  "periodStart": "Fri, Dec 4, 2026, 4:00 PM ET (market close)",
+  "periodEnd": "Mon, Dec 7, 2026, 7:52 AM ET",
+  "lastUpdated": "Mon, Dec 7, 2026, 7:53 AM ET",
+  "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary or visible opening lines. Based on the final news and filings snapshot (7:52 AM ET). No analyst actions were found for the holdings in this window. Weekend rolled up from Friday's close.",
+  "revisions": [],
+  "market": {
+    "driver": {
+      "text": "Concerns around Nvidia are the main pre-market driver. FT reported Nvidia shares fell in pre-market trading after the chipmaker delayed its quarterly report, putting pressure on tech stocks in the first extended pre-market session for Wall Street exchanges, which began overnight trading on Dec. 6. Bloomberg reported emerging-market equities fell for a second day as the Nvidia concerns triggered a selloff in Taiwanese technology shares. WSJ reported Treasury yields were stable to marginally higher ahead of the Federal Reserve's Wednesday decision, with an interest-rate hike anticipated.",
+      "sourceName": "Financial Times",
+      "sourceUrl": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+      "pubTime": "Dec 7, 2026, 7:39 AM ET",
+      "sourceDepth": "headline"
+    },
+    "cryptoDriver": {
+      "text": "WSJ reported bitcoin recovered after OpenAI and Anthropic sought to ease concerns over newly discovered weaknesses in cryptography that have rattled digital-asset markets.",
+      "sourceName": "WSJ",
+      "sourceUrl": "https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55?mod=rss_markets_main"
+    },
+    "calendar": [
+      {
+        "time": "Wed, Dec 9",
+        "text": "Federal Reserve policy decision; WSJ reported markets anticipate an interest-rate hike.",
+        "sourceName": "WSJ",
+        "sourceUrl": "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21?mod=rss_markets_main"
+      },
+      {
+        "time": "Wed, Dec 9",
+        "text": "Nvidia faces a deadline to file its delayed quarterly financial statement.",
+        "sourceName": "Bloomberg",
+        "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-huang-to-face-more-questions-as-crisis-deepens-video"
+      },
+      {
+        "time": "Thu, Dec 10",
+        "text": "Nvidia CEO Jensen Huang is scheduled for a classified session with the House Intelligence Committee.",
+        "sourceName": "Bloomberg",
+        "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-huang-to-face-more-questions-as-crisis-deepens-video"
+      }
+    ]
+  },
+  "tickers": [
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "CRCL",
+      "name": "Circle Internet Group, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "ETHA",
+      "name": "iShares Ethereum Trust ETF",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "The Block: Ethereum Foundation says widely used cryptography is weak",
+          "summary": "The Block reported the Ethereum Foundation said widely used cryptography is weak and urged Tornado Cash users to withdraw funds over the coming weeks, but said regular ETH holders don't need to do anything. Written from the headline and the publisher's summary only.",
+          "sourceName": "The Block",
+          "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+          "pubTime": "Dec 6, 2026, 12:14 PM ET",
+          "sourceDepth": "headline"
+        }
+      ]
+    },
+    {
+      "ticker": "FUTU",
+      "name": "Futu Holdings Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "WSJ: Nvidia delays quarterly report, cites material weaknesses in internal controls",
+          "summary": "WSJ reported Nvidia delayed its quarterly report. The company said failures in the reporting of executives' relationships mean past audit reports can't be relied upon. Written from the headline and the publisher's summary only.",
+          "sourceName": "WSJ",
+          "sourceUrl": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
+          "pubTime": "Dec 4, 2026, 8:19 PM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "Bloomberg: Huang returns to Washington; Nvidia faces Wednesday filing deadline",
+          "summary": "Bloomberg reported CEO Jensen Huang will appear in a classified session with the House Intelligence Committee on Thursday, and that Nvidia faces a Wednesday deadline to file a delayed quarterly financial statement. Written from the headline and the publisher's summary only.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-huang-to-face-more-questions-as-crisis-deepens-video",
+          "pubTime": "Dec 7, 2026, 6:49 AM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "Bloomberg: Huang admits 'leakages' of banned chips to China have occurred",
+          "summary": "Bloomberg's newsletter headline says Nvidia is feeling pressure to take chip compliance seriously, with Huang admitting leakages of banned chips to China have occurred. Written from the headline and the publisher's summary only.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/newsletters/2026-12-07/nvidia-feels-heat-to-take-chip-compliance-seriously",
+          "pubTime": "Dec 7, 2026, 7:02 AM ET",
+          "sourceDepth": "headline"
+        }
+      ]
+    },
+    {
+      "ticker": "TIGR",
+      "name": "UP Fintech Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "status": "updated",
+      "items": [
+        {
+          "type": "filing",
+          "headline": "Tesla and SpaceX end merger discussions",
+          "summary": "In an 8-K (Item 8.01), Tesla said the special committees of Tesla and SpaceX had been negotiating a potential business combination but were unable to reach agreement on terms, including valuation. The companies have terminated discussions, the Tesla Special Committee has been dissolved and its advisors' engagements have been terminated.",
+          "sourceName": "SEC filing (8-K)",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+          "pubTime": "Dec 7, 2026, 6:45 AM ET",
+          "sourceDepth": "full"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "WSJ: Alphabet's Wing expands drone-delivery partnership with DoorDash",
+          "summary": "WSJ reported Alphabet's Wing drone-delivery service is expanding its partnership with DoorDash, as the companies compete in an intensifying race to deliver food, groceries and other items in ever-shorter times. Written from the headline and the publisher's summary only.",
+          "sourceName": "WSJ",
+          "sourceUrl": "https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3?mod=rss_Technology",
+          "pubTime": "Dec 7, 2026, 6:00 AM ET",
+          "sourceDepth": "headline"
+        }
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    }
+  ],
+  "droppedLinks": []
+}

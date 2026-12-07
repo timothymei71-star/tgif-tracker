@@ -246,31 +246,43 @@
   "morning": {
     "label": "Morning Brief",
     "populated": true,
-    "reportDate": "December 4, 2026",
-    "periodStart": "Thu, Dec 3, 2026, 4:00 PM ET (market close)",
-    "periodEnd": "Fri, Dec 4, 2026, 7:51 AM ET",
-    "lastUpdated": "Fri, Dec 4, 2026, 8:00 AM ET",
-    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary or visible opening lines. Web search was used to supplement the downloaded news and filings snapshot (final, 7:51 AM ET). No analyst actions were found for the holdings in this window. The November jobs report, due at 8:30 AM ET, is not covered.",
+    "reportDate": "December 7, 2026",
+    "periodStart": "Fri, Dec 4, 2026, 4:00 PM ET (market close)",
+    "periodEnd": "Mon, Dec 7, 2026, 7:52 AM ET",
+    "lastUpdated": "Mon, Dec 7, 2026, 7:53 AM ET",
+    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary or visible opening lines. Based on the final news and filings snapshot (7:52 AM ET). No analyst actions were found for the holdings in this window. Weekend rolled up from Friday's close.",
     "revisions": [],
     "market": {
       "driver": {
-        "text": "Renewed doubts about the AI trade are the main pre-market driver. Reuters reported Nasdaq 100 futures fell after a Wall Street Journal report said OpenAI is falling behind internal fourth-quarter revenue targets, with chipmakers including AMD, Broadcom, Intel and Nvidia lower before the bell. Investors are also awaiting the November jobs report ahead of the Dec. 8-9 Federal Reserve meeting, where Reuters said traders have largely priced in a quarter-point rate increase.",
-        "sourceName": "Reuters via KFGO",
-        "sourceUrl": "https://kfgo.com/2026/12/04/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns/",
-        "pubTime": "Dec 4, 2026",
-        "sourceDepth": "full"
+        "text": "Concerns around Nvidia are the main pre-market driver. FT reported Nvidia shares fell in pre-market trading after the chipmaker delayed its quarterly report, putting pressure on tech stocks in the first extended pre-market session for Wall Street exchanges, which began overnight trading on Dec. 6. Bloomberg reported emerging-market equities fell for a second day as the Nvidia concerns triggered a selloff in Taiwanese technology shares. WSJ reported Treasury yields were stable to marginally higher ahead of the Federal Reserve's Wednesday decision, with an interest-rate hike anticipated.",
+        "sourceName": "Financial Times",
+        "sourceUrl": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
+        "pubTime": "Dec 7, 2026, 7:39 AM ET",
+        "sourceDepth": "headline"
       },
       "cryptoDriver": {
-        "text": "Bloomberg reported the crypto selloff broadened as fears intensified over the threat that advances in AI and quantum computing pose to digital asset security.",
-        "sourceName": "Bloomberg",
-        "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-04/ai-encryption-threats-spark-crypto-rout-video"
+        "text": "WSJ reported bitcoin recovered after OpenAI and Anthropic sought to ease concerns over newly discovered weaknesses in cryptography that have rattled digital-asset markets.",
+        "sourceName": "WSJ",
+        "sourceUrl": "https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55?mod=rss_markets_main"
       },
       "calendar": [
         {
-          "time": "8:30 AM ET",
-          "text": "November jobs report. A Reuters poll expects about 90,000 jobs added after 165,000 in October, with unemployment unchanged at 4.1%.",
-          "sourceName": "Reuters via KFGO",
-          "sourceUrl": "https://kfgo.com/2026/12/04/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns/"
+          "time": "Wed, Dec 9",
+          "text": "Federal Reserve policy decision; WSJ reported markets anticipate an interest-rate hike.",
+          "sourceName": "WSJ",
+          "sourceUrl": "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21?mod=rss_markets_main"
+        },
+        {
+          "time": "Wed, Dec 9",
+          "text": "Nvidia faces a deadline to file its delayed quarterly financial statement.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-huang-to-face-more-questions-as-crisis-deepens-video"
+        },
+        {
+          "time": "Thu, Dec 10",
+          "text": "Nvidia CEO Jensen Huang is scheduled for a classified session with the House Intelligence Committee.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-huang-to-face-more-questions-as-crisis-deepens-video"
         }
       ]
     },
@@ -292,25 +304,25 @@
       {
         "ticker": "ETHA",
         "name": "iShares Ethereum Trust ETF",
-        "status": "clean",
-        "items": [],
-        "cleanNote": "No material company news in this window."
+        "status": "updated",
+        "items": [
+          {
+            "type": "news",
+            "headline": "The Block: Ethereum Foundation says widely used cryptography is weak",
+            "summary": "The Block reported the Ethereum Foundation said widely used cryptography is weak and urged Tornado Cash users to withdraw funds over the coming weeks, but said regular ETH holders don't need to do anything. Written from the headline and the publisher's summary only.",
+            "sourceName": "The Block",
+            "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
+            "pubTime": "Dec 6, 2026, 12:14 PM ET",
+            "sourceDepth": "headline"
+          }
+        ]
       },
       {
         "ticker": "FUTU",
         "name": "Futu Holdings Ltd",
-        "status": "updated",
-        "items": [
-          {
-            "type": "filing",
-            "headline": "Futu dissolves a China variable interest entity and its subsidiary",
-            "summary": "In a 6-K, Futu said Haikou Futu Information Services, a previously consolidated variable interest entity in mainland China, and its subsidiary Hainan Caixuetang Education Network Technology have completed deregistration and dissolution. Neither had material ongoing operations, and Futu said there was no material impact on its business, financial condition or results. Shenzhen Futu Network Technology is now its sole remaining variable interest entity.",
-            "sourceName": "SEC filing (6-K)",
-            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1754581/000110465926134537/tm2630658d1_6k.htm",
-            "pubTime": "Dec 4, 2026, 6:13 AM ET",
-            "sourceDepth": "full"
-          }
-        ]
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
       },
       {
         "ticker": "NVDA",
@@ -319,20 +331,29 @@
         "items": [
           {
             "type": "news",
-            "headline": "WSJ: Senators pressed Huang over his account of compliance and security",
-            "summary": "WSJ reported senators pressed CEO Jensen Huang over conflicting realities between his famously hands-on management style and his testimony about compliance and security. Written from the headline and the publisher's summary only.",
+            "headline": "WSJ: Nvidia delays quarterly report, cites material weaknesses in internal controls",
+            "summary": "WSJ reported Nvidia delayed its quarterly report. The company said failures in the reporting of executives' relationships mean past audit reports can't be relied upon. Written from the headline and the publisher's summary only.",
             "sourceName": "WSJ",
-            "sourceUrl": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5?mod=rss_Technology",
-            "pubTime": "Dec 3, 2026, 9:33 PM ET",
+            "sourceUrl": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
+            "pubTime": "Dec 4, 2026, 8:19 PM ET",
             "sourceDepth": "headline"
           },
           {
             "type": "news",
-            "headline": "Bloomberg: Testimony raised questions about Huang's leadership",
-            "summary": "Bloomberg reported Huang's congressional testimony this week raised questions about his leadership, as he repeatedly said he was unaware the company's chips were being diverted to China. Its headline said investors are ignoring the drama with earnings booming. Written from the headline and the publisher's summary only.",
+            "headline": "Bloomberg: Huang returns to Washington; Nvidia faces Wednesday filing deadline",
+            "summary": "Bloomberg reported CEO Jensen Huang will appear in a classified session with the House Intelligence Committee on Thursday, and that Nvidia faces a Wednesday deadline to file a delayed quarterly financial statement. Written from the headline and the publisher's summary only.",
             "sourceName": "Bloomberg",
-            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-investors-ignore-huang-senate-drama-with-earnings-booming",
-            "pubTime": "Dec 3, 2026, 9:18 PM ET",
+            "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-huang-to-face-more-questions-as-crisis-deepens-video",
+            "pubTime": "Dec 7, 2026, 6:49 AM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "Bloomberg: Huang admits 'leakages' of banned chips to China have occurred",
+            "summary": "Bloomberg's newsletter headline says Nvidia is feeling pressure to take chip compliance seriously, with Huang admitting leakages of banned chips to China have occurred. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/newsletters/2026-12-07/nvidia-feels-heat-to-take-chip-compliance-seriously",
+            "pubTime": "Dec 7, 2026, 7:02 AM ET",
             "sourceDepth": "headline"
           }
         ]
@@ -351,29 +372,11 @@
         "items": [
           {
             "type": "filing",
-            "headline": "Shareholders re-elect Musk, Denholm and Straubel; say-on-pay passes",
-            "summary": "Tesla's 8-K shows that at the Dec. 3 annual meeting Elon Musk (2,778,822,992 for, 127,947,151 against), Robyn Denholm (2,194,458,453 for, 709,659,884 against) and JB Straubel (2,719,536,306 for, 186,026,241 against) were elected as directors. The advisory vote on executive pay passed (2,514,222,593 for, 388,109,667 against), and PricewaterhouseCoopers was ratified as auditor.",
+            "headline": "Tesla and SpaceX end merger discussions",
+            "summary": "In an 8-K (Item 8.01), Tesla said the special committees of Tesla and SpaceX had been negotiating a potential business combination but were unable to reach agreement on terms, including valuation. The companies have terminated discussions, the Tesla Special Committee has been dissolved and its advisors' engagements have been terminated.",
             "sourceName": "SEC filing (8-K)",
-            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm",
-            "pubTime": "Dec 3, 2026, 9:36 PM ET",
-            "sourceDepth": "full"
-          },
-          {
-            "type": "news",
-            "headline": "Musk does not address SpaceX merger at annual meeting",
-            "summary": "Bloomberg reported Musk spoke for more than an hour at the annual meeting, pitching Tesla as a robotics and AI company and reiterating plans to scale production of the Optimus robot and Cybercab, without addressing a potential merger with SpaceX. Written from the headline and the publisher's summary only.",
-            "sourceName": "Bloomberg (Bloomberg Law)",
-            "sourceUrl": "https://news.bloomberglaw.com/business-and-practice/tesla-chair-steers-clear-of-spacex-deal-at-annual-meeting-1",
-            "pubTime": "Dec 3, 2026, 6:18 PM ET",
-            "sourceDepth": "headline"
-          },
-          {
-            "type": "news",
-            "headline": "Reuters: Chair says no merger agreement with SpaceX yet",
-            "summary": "Reuters reported Tesla Chair Robyn Denholm said Tesla and SpaceX have yet to reach an agreement on a potential merger.",
-            "sourceName": "Reuters via KFGO",
-            "sourceUrl": "https://kfgo.com/2026/12/04/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns/",
-            "pubTime": "Dec 4, 2026",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
+            "pubTime": "Dec 7, 2026, 6:45 AM ET",
             "sourceDepth": "full"
           }
         ]
@@ -381,9 +384,18 @@
       {
         "ticker": "GOOG",
         "name": "Alphabet Inc.",
-        "status": "clean",
-        "items": [],
-        "cleanNote": "No material company news in this window."
+        "status": "updated",
+        "items": [
+          {
+            "type": "news",
+            "headline": "WSJ: Alphabet's Wing expands drone-delivery partnership with DoorDash",
+            "summary": "WSJ reported Alphabet's Wing drone-delivery service is expanding its partnership with DoorDash, as the companies compete in an intensifying race to deliver food, groceries and other items in ever-shorter times. Written from the headline and the publisher's summary only.",
+            "sourceName": "WSJ",
+            "sourceUrl": "https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3?mod=rss_Technology",
+            "pubTime": "Dec 7, 2026, 6:00 AM ET",
+            "sourceDepth": "headline"
+          }
+        ]
       },
       {
         "ticker": "AVGO",
@@ -393,31 +405,6 @@
         "cleanNote": "No material company news in this window."
       }
     ],
-    "droppedLinks": [
-      {
-        "source": "Bloomberg",
-        "headline": "Futures Slip on OpenAI Revenue Worries, Looming US Jobs Report",
-        "url": "https://bloomberg.com/news/articles/2026-12-04/futures-slip-on-openai-revenue-worries-looming-us-jobs-report",
-        "reason": "The page could not be opened (blocked to automated fetches); Reuters coverage was used instead."
-      },
-      {
-        "source": "Investing.com",
-        "headline": "Why is Broadcom stock sliding today?",
-        "url": "https://www.investing.com/news/stock-market-news/why-is-broadcom-stock-sliding-today-93CH-5066787",
-        "reason": "The page could not be opened (rate limit)."
-      },
-      {
-        "source": "Investing.com",
-        "headline": "Nvidia slips 3% amid renewed AI jitters, Huang testimony fallout",
-        "url": "https://www.investing.com/news/stock-market-news/nvidia-slips-3-amid-renewed-ai-jitters-huang-testimony-fallout-5066837",
-        "reason": "The page could not be opened (rate limit)."
-      },
-      {
-        "source": "The Edge Singapore",
-        "headline": "Musk touts Tesla's robot future while skirting SpaceX deal talk",
-        "url": "https://www.theedgesingapore.com/news/tech/musk-touts-teslas-robot-future-while-skirting-spacex-deal-talk",
-        "reason": "The page could not be opened; the Bloomberg Law version was used."
-      }
-    ]
+    "droppedLinks": []
   }
 }
