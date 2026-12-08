@@ -1,0 +1,1538 @@
+{
+ "mode": "morning",
+ "reportDate": "2026-12-08",
+ "generatedAt": "2026-12-08T07:51:13-05:00",
+ "lookbackHours": 30,
+ "note": "News items are feed headlines plus the publisher's own short summary only; article bodies were not read. Analyst data is from Yahoo Finance.",
+ "complete": true,
+ "final": true,
+ "windowStart": "2026-12-07T16:00-05:00",
+ "news": [
+  {
+   "source": "WSJ Markets",
+   "tier": 2,
+   "items": [
+    {
+     "title": "Stock Market Today: Stock Futures Point to Tech Rebound",
+     "summary": "Tesla shares on course to slip again",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-08-2026?mod=rss_markets_main",
+     "published": "2026-12-08 4:48 AM ET",
+     "tickers": [
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Gold Can Glitter Again, but Be Careful What You Wish For",
+     "summary": "Plus, Tesla\u2019s failure to launch",
+     "url": "https://www.wsj.com/finance/stocks/gold-can-glitter-again-but-be-careful-what-you-wish-for-ff01a45b?mod=rss_markets_main",
+     "published": "2026-12-08 6:27 AM ET",
+     "tickers": [
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "The Feedback Loops and Risky Bets Driving the Stock Market\u2019s Wild Swings",
+     "summary": "Automated strategies, sky-high leverage and a booming options market are magnifying market moves, leading to a stomach-churning stretch for stock investors.",
+     "url": "https://www.wsj.com/finance/stocks/twitchy-trading-strategies-are-fueling-market-volatility-97028ea6?mod=rss_markets_main",
+     "published": "2026-12-07 7:00 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "SpaceX-Tesla Merger Fails to Launch",
+     "summary": "Plus, Nvidia falls after delayed filing, and chip stocks keep declining.",
+     "url": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=rss_markets_main",
+     "published": "2026-12-07 4:28 PM ET",
+     "tickers": [
+      "NVDA",
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Without Tesla, SpaceX Is on Its Own Dime",
+     "summary": "The failed merger leaves Elon Musk\u2019s rocket company to finance a massive AI build-out alone.",
+     "url": "https://www.wsj.com/business/without-tesla-spacex-is-on-its-own-dime-51a32031?mod=rss_markets_main",
+     "published": "2026-12-07 1:13 PM ET",
+     "tickers": [
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Cybersecurity Stocks Have Their Own Vulnerabilities",
+     "summary": "Growing competition and sky-high valuations leave the industry\u2019s biggest names little room for error.",
+     "url": "https://www.wsj.com/finance/stocks/cybersecurity-stocks-have-their-own-vulnerabilities-e6e64ab8?mod=rss_markets_main",
+     "published": "2026-12-07 5:30 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Standard Chartered Makes Progress in Restoring Disrupted Banking Services",
+     "summary": "The London-based lender said that mobile banking services are running in the majority of its markets, including Singapore and Hong Kong.",
+     "url": "https://www.wsj.com/finance/banking/standard-chartered-suffers-digital-banking-outages-amid-cybersecurity-upgrade-12394416?mod=rss_markets_main",
+     "published": "2026-12-07 5:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Fed Chairman Warsh\u2019s Strategy of Saying Less",
+     "summary": "Some of the best analysis and insight on investing, the wealth-management business and more.",
+     "url": "https://www.wsj.com/finance/investing/fed-chairman-warshs-strategy-of-saying-less-7a8e73f2?mod=rss_markets_main",
+     "published": "2026-12-08 6:26 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "U.S. Treasury Yields Turn Higher; Eurozone Bond Yields Fall on German Data, Fading Supply",
+     "summary": "Treasury yields turned higher as investors were pondering the Federal Reserve\u2019s monetary policy outlook.",
+     "url": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6?mod=rss_markets_main",
+     "published": "2026-12-08 5:15 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "U.S. Stocks Fall as Flight From Tech Continues",
+     "summary": "U.S. stocks fell as the collapse of merger talks between the two main pillars of Elon Musk\u2019s financial empire perpetuated a flight from the technology sector.",
+     "url": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-flight-from-tech-continues-46639942?mod=rss_markets_main",
+     "published": "2026-12-07 6:01 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Financial Services Roundup: Market Talk",
+     "summary": "Find insight on the bitcoin, the 2026 housing market and more in the latest Market Talks covering Financial Services.",
+     "url": "https://www.wsj.com/business/financial-services-roundup-market-talk-9efd1fe4?mod=rss_markets_main",
+     "published": "2026-12-07 5:00 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Why Musk\u2019s Tesla-SpaceX Tie-Up Unraveled\u2014and Why It Could Still Happen",
+     "summary": "Plus, Pete Hegseth drafts a shutdown order to halt Ukraine aid and pull troops from Europe, and see what\u2019s driving wild market swings.",
+     "url": "https://www.wsj.com/world/why-musks-tesla-spacex-tie-up-unraveledand-why-it-could-still-happen-f5fbe594?mod=rss_markets_main",
+     "published": "2026-12-08 6:01 AM ET",
+     "tickers": [
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Nasdaq Futures Rise as AI Trade Steadies",
+     "summary": "U.S. stock futures rose as investors cautiously returned to the artificial-intelligence trade during a lull in catalysts ahead of market-moving events later this week.",
+     "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?mod=rss_markets_main",
+     "published": "2026-12-08 4:51 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "European Chip Stocks Rise After Monday Selloff as AI Sentiment Improves",
+     "summary": "Shares of European semiconductor companies edged higher Tuesday as sentiment around stocks exposed to artificial intelligence showed signs of improvement.",
+     "url": "https://www.wsj.com/finance/stocks/nikkei-falls-1-1-dragged-by-electronics-makers-trading-houses-12019405?mod=rss_markets_main",
+     "published": "2026-12-08 4:26 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Asian Stocks Broadly Gain, Shrugging off Wall Street Losses",
+     "summary": "Asian stocks were mostly higher, shaking off a tech sell-off on Wall Street triggered by the collapse of merger talks between Tesla and SpaceX and ongoing scrutiny surrounding Nvidia.",
+     "url": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-after-tesla-spacex-merger-talks-collapse-d99d421d?mod=rss_markets_main",
+     "published": "2026-12-08 1:43 AM ET",
+     "tickers": [
+      "NVDA",
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Tech, Media & Telecom Roundup: Market Talk",
+     "summary": "Find insight on Nvidia, Open Text, MDA Space and more in the latest Market Talks covering Technology, Media and Telecom.",
+     "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-31ac705e?mod=rss_markets_main",
+     "published": "2026-12-07 4:53 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Brent Still Below $90 a Barrel Despite Middle East Vessel Attacks",
+     "summary": "Oil prices edged higher in early European trading, though Brent crude traded below $90 a barrel.",
+     "url": "https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc?mod=rss_markets_main",
+     "published": "2026-12-08 4:33 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Gold Broadly Steady Ahead of Fed Meeting, Inflation Data",
+     "summary": "Gold prices held broadly steady as focus shifted to the Federal Reserve\u2019s meeting and U.S. inflation data this week.",
+     "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-await-fed-policy-signals-9c6d9877?mod=rss_markets_main",
+     "published": "2026-12-08 4:21 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Basic Materials Roundup: Market Talk",
+     "summary": "Find insight on Suncor Energy, Glencore, palm oil, iron ore and more in the latest Market Talks covering basic materials.",
+     "url": "https://www.wsj.com/business/basic-materials-roundup-market-talk-59de57d9?mod=rss_markets_main",
+     "published": "2026-12-07 5:00 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Natural Gas Tumbles 3% on Warmer Trend",
+     "summary": "Natural gas futures settled down 3%, with a warmer weather trend seen in the U.S. that would limit demand for natural gas.",
+     "url": "https://www.wsj.com/finance/commodities-futures/european-gas-prices-fall-on-higher-u-s-supplies-c3f2aeab?mod=rss_markets_main",
+     "published": "2026-12-07 3:29 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Dollar Might Be Open to Pullbacks as Fed Looms",
+     "summary": "The dollar index hovered, treading water after a mild pullback in the wake of weaker-than-expected jobs data.",
+     "url": "https://www.wsj.com/finance/currencies/aussie-dollar-down-but-not-out-as-rba-looms-f47bd335?mod=rss_markets_main",
+     "published": "2026-12-08 2:42 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Bitcoin Pares Gains as Concerns Over Cryptocurrency Outlook Persist",
+     "summary": "Bitcoin pared earlier gains Monday after recovering some of its recent losses as artificial-intelligence companies OpenAI and Anthropic sought to ease concerns.",
+     "url": "https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55?mod=rss_markets_main",
+     "published": "2026-12-07 9:05 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "The Morning Risk Report: China Hawks Leverage Nvidia Crisis to Test Trump\u2019s Truce",
+     "summary": "Plus: The JPMorgan sexual assault lawsuit is having one problem after another; a third of everything is now made in China, a huge problem for everyone else.",
+     "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-china-hawks-leverage-nvidia-crisis-to-test-trumps-truce-5264b71b?mod=rss_markets_main",
+     "published": "2026-12-07 7:41 AM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Nonstop Stock Trading Is Hazardous to Your Wealth",
+     "summary": "Plus, bitcoin\u2019s wild ride.",
+     "url": "https://www.wsj.com/finance/stocks/nonstop-stock-trading-is-hazardous-to-your-wealth-cf2dc456?mod=rss_markets_main",
+     "published": "2026-12-07 6:22 AM ET",
+     "tickers": [],
+     "marketWide": true
+    }
+   ]
+  },
+  {
+   "source": "WSJ Technology",
+   "tier": 2,
+   "items": [
+    {
+     "title": "The Morning Risk Report: Nvidia\u2019s Top Lawyer Faces Congress",
+     "summary": "Plus: California lawmakers look to embed safety auditors at AI companies and bank falls victim to $1.8 trillion apartment debt problem.",
+     "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidias-top-lawyer-faces-congress-4665d154?mod=rss_Technology",
+     "published": "2026-12-08 7:15 AM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Why Musk\u2019s Tesla-SpaceX Tie-Up Unraveled\u2014and Why It Could Still Happen",
+     "summary": "Plus, Pete Hegseth drafts a shutdown order to halt Ukraine aid and pull troops from Europe, and see what\u2019s driving wild market swings.",
+     "url": "https://www.wsj.com/world/why-musks-tesla-spacex-tie-up-unraveledand-why-it-could-still-happen-f5fbe594?mod=rss_Technology",
+     "published": "2026-12-08 6:01 AM ET",
+     "tickers": [
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "How Jensen Huang and His Top Lawyer Differed in Their Testimony",
+     "summary": "Nvidia General Counsel Tim Teter and his boss diverged at times on key questions about Megaspeed and other matters raised by Congress.",
+     "url": "https://www.wsj.com/politics/policy/how-jensen-huang-and-his-top-lawyer-differed-in-their-testimony-1bf584b8?mod=rss_Technology",
+     "published": "2026-12-07 10:24 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "The Morning Risk Report: China Hawks Leverage Nvidia Crisis to Test Trump\u2019s Truce",
+     "summary": "Plus: The JPMorgan sexual assault lawsuit is having one problem after another; a third of everything is now made in China, a huge problem for everyone else.",
+     "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-china-hawks-leverage-nvidia-crisis-to-test-trumps-truce-5264b71b?mod=rss_Technology",
+     "published": "2026-12-07 7:41 AM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Alphabet\u2019s Wing Drone-Delivery Service Expands Partnership With DoorDash",
+     "summary": "The companies are locked in an intensifying competition to deliver food, groceries and other items in ever-shorter times.",
+     "url": "https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3?mod=rss_Technology",
+     "published": "2026-12-07 6:00 AM ET",
+     "tickers": [
+      "GOOG"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History",
+     "summary": "The Elon Musk-run companies had been working for weeks on a potential combination but were unable to agree on price and other terms.",
+     "url": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995?mod=rss_Technology",
+     "published": "2026-12-07 5:53 PM ET",
+     "tickers": [
+      "TSLA"
+     ],
+     "marketWide": false
+    }
+   ]
+  },
+  {
+   "source": "WSJ Business",
+   "tier": 2,
+   "items": [
+    {
+     "title": "The Morning Risk Report: Nvidia\u2019s Top Lawyer Faces Congress",
+     "summary": "Plus: California lawmakers look to embed safety auditors at AI companies and bank falls victim to $1.8 trillion apartment debt problem.",
+     "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-nvidias-top-lawyer-faces-congress-4665d154?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-08 7:15 AM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Why Musk\u2019s Tesla-SpaceX Tie-Up Unraveled\u2014and Why It Could Still Happen",
+     "summary": "Plus, Pete Hegseth drafts a shutdown order to halt Ukraine aid and pull troops from Europe, and see what\u2019s driving wild market swings.",
+     "url": "https://www.wsj.com/world/why-musks-tesla-spacex-tie-up-unraveledand-why-it-could-still-happen-f5fbe594?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-08 6:01 AM ET",
+     "tickers": [
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "How Jensen Huang and His Top Lawyer Differed in Their Testimony",
+     "summary": "Nvidia General Counsel Tim Teter and his boss diverged at times on key questions about Megaspeed and other matters raised by Congress.",
+     "url": "https://www.wsj.com/politics/policy/how-jensen-huang-and-his-top-lawyer-differed-in-their-testimony-1bf584b8?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-07 10:24 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "How the Iran War Is Pushing \u2018Shadow Tankers\u2019 to Go Legit",
+     "summary": "Large paydays for braving fire in the Strait of Hormuz draw out older vessels that once ran sanctioned oil.",
+     "url": "https://www.wsj.com/business/logistics/how-the-iran-war-is-pushing-shadow-tankers-to-go-legit-ccefd4b3?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-07 10:00 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "A Valuation Hurdle Torpedoed the Tesla-SpaceX Merger at the 11th Hour",
+     "summary": "Many investors saw a merger as a foregone conclusion until the companies announced deal talks were off.",
+     "url": "https://www.wsj.com/business/deals/a-valuation-hurdle-torpedoed-the-tesla-spacex-merger-at-the-11th-hour-9f34f42c?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-07 9:00 PM ET",
+     "tickers": [
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Northern Star Rejects Latest $25 Billion Bid by Gold Fields, Declines to Talk",
+     "summary": "Northern Star Resources rejected a revised takeover proposal from Gold Fields valuing it at more than US$25 billion and declined to engage saying its cash-and-stock offer was too low to warrant talks.",
+     "url": "https://www.wsj.com/business/deals/northern-star-rejects-latest-25-billion-bid-by-gold-fields-declines-to-talk-a9473396?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-08 2:54 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "CoreWeave Secures Financing to Fund Backlog Through 2027",
+     "summary": "The cloud-computing company said it would sell 7 million shares of its Class A common stock and 43 million prefunded warrants for $60 apiece.",
+     "url": "https://www.wsj.com/business/coreweave-seeks-nearly-3-billion-in-stock-and-warrant-offering-1d888b41?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-07 10:09 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "AI Data Centers Are Starving Carmakers of Chips",
+     "summary": "Many auto giants still lack deep supply chains for semiconductors following the pandemic-related crisis.",
+     "url": "https://www.wsj.com/business/autos/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply-444f4dee?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-07 8:00 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "SpaceX, Tesla Call Off Talks to Execute Largest Merger in History",
+     "summary": "The Elon Musk-run companies had been working for weeks on a potential combination but were unable to agree on price and other terms.",
+     "url": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-07 5:53 PM ET",
+     "tickers": [
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Opinion | Don\u2019t Mistake an Oil Shock for an Overheated Economy",
+     "summary": "This is exactly the wrong time to raise interest rates. It would bring recession and unemployment.",
+     "url": "https://www.wsj.com/opinion/dont-mistake-an-oil-shock-for-an-overheated-economy-a144652a?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-07 4:59 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Oil Prices Slip as Supply-Surplus Concerns Outweigh Middle East Shipping Risks",
+     "summary": "Oil prices traded lower as expectations of a growing global supply surplus outweighed concerns over disruptions to energy shipments from the Middle East.",
+     "url": "https://www.wsj.com/business/energy-oil/oil-prices-slip-as-supply-surplus-concerns-outweigh-middle-east-shipping-risks-7cdc1dac?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-08 3:16 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Oil Prices Pare Gains as Traders Weigh Renewed Middle East Supply Concerns",
+     "summary": "Oil prices pared earlier gains as traders weighed renewed threats to Middle Eastern oil exports against signs of improving global supplies.",
+     "url": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-07 7:56 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "How Regulators and Rules Standard Bearers Are Navigating the AI Economy",
+     "summary": "Plus, carmakers race to avoid another semiconductor shortage.",
+     "url": "https://www.wsj.com/cfo-journal/how-regulators-and-rules-standard-bearers-are-navigating-the-ai-economy-cc3d7564?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-08 7:21 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Regulators and CEO Summits Kick Off With Eye Toward 2027",
+     "summary": "Plus: Democrats to watch; stock exchanges open all night long; Tesla and Space X call off their planned merger.",
+     "url": "https://www.wsj.com/cfo-journal/regulators-and-ceo-summits-kick-off-with-eye-toward-2027-f3288f29?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-07 7:03 AM ET",
+     "tickers": [
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "New Chip Shortage Looms Over Automakers",
+     "summary": "Plus, China\u2019s share of global manufacturing has surged despite efforts to curb its dominance.",
+     "url": "https://www.wsj.com/logistics-report/new-chip-shortage-looms-over-automakers-6197e86a?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-08 6:59 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Ford\u2019s Quality Problems Spur High Stakes Overhaul",
+     "summary": "Plus: Alphabet\u2019s Wing is expanding drone food deliveries with DoorDash, and a new sawmill aims to whittle down timber piled up in national forests.",
+     "url": "https://www.wsj.com/logistics-report/fords-quality-problems-spur-high-stakes-overhaul-7d0f8e39?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-07 7:15 AM ET",
+     "tickers": [
+      "GOOG"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Alphabet\u2019s Wing Drone-Delivery Service Expands Partnership With DoorDash",
+     "summary": "The companies are locked in an intensifying competition to deliver food, groceries and other items in ever-shorter times.",
+     "url": "https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-07 6:00 AM ET",
+     "tickers": [
+      "GOOG"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "What Nvidia\u2019s Legal Chief Told Congress About the Jensen Huang Saga",
+     "summary": "Key takeaways from Tim Teter\u2019s briefing with House lawmakers, including discussions with the Trump administration and what he knew about Alice Huang.",
+     "url": "https://www.wsj.com/politics/policy/what-nvidias-legal-chief-told-congress-about-the-jensen-huang-saga-18090c58?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-07 6:31 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "The Tesla-SpaceX Merger Is Put on Ice",
+     "summary": "Plus, Kevin Warsh\u2019s less-is-more vision hits a snag, and Democrats plan to put Musk and data centers under a congressional microscope",
+     "url": "https://www.wsj.com/business/the-tesla-spacex-merger-is-put-on-ice-4cf4e5bc?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-07 5:30 PM ET",
+     "tickers": [
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "SpaceX-Tesla Merger Fails to Launch",
+     "summary": "Plus, Nvidia falls after delayed filing, and chip stocks keep declining.",
+     "url": "https://www.wsj.com/finance/stocks/spacex-tesla-merger-fails-to-launch-d6bea000?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-07 4:28 PM ET",
+     "tickers": [
+      "NVDA",
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Without Tesla, SpaceX Is on Its Own Dime",
+     "summary": "The failed merger leaves Elon Musk\u2019s rocket company to finance a massive AI build-out alone.",
+     "url": "https://www.wsj.com/business/without-tesla-spacex-is-on-its-own-dime-51a32031?mod=pls_whats_news_us_business_f",
+     "published": "2026-12-07 1:13 PM ET",
+     "tickers": [
+      "TSLA"
+     ],
+     "marketWide": false
+    }
+   ]
+  },
+  {
+   "source": "MarketWatch",
+   "tier": 2,
+   "items": [
+    {
+     "title": "Amazon\u2019s stock could surge more than 40% as heavy AI spending pays off, analyst says",
+     "summary": "TD Cowen expects Amazon\u2019s cloud growth to accelerate sharply in 2027 as the company\u2019s AI products take off.",
+     "url": "https://www.marketwatch.com/story/amazons-stock-could-surge-more-than-40-as-heavy-ai-spending-pays-off-analyst-says-024383ff?mod=mw_rss_topstories",
+     "published": "2026-12-08 7:42 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Tesla shed $168 billion in market value as SpaceX talks ended. Value stocks are on pace to beat growth by a record margin.",
+     "summary": "Plus, why one analyst compares Apple\u2019s stock to Walmart\u2019s, and what a government shutdown could mean for your travel plans if Congress misses Friday\u2019s deadline.",
+     "url": "https://www.marketwatch.com/story/tesla-shed-168-billion-in-market-value-as-spacex-talks-ended-value-stocks-are-on-pace-to-beat-growth-by-a-record-margin-a7848f69?mod=mw_rss_topstories",
+     "published": "2026-12-08 7:25 AM ET",
+     "tickers": [
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers",
+     "summary": "The man once regarded as an AI kingpin seemed gray, ordinary and humbled.",
+     "url": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+     "published": "2026-12-08 7:15 AM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
+     "summary": "It\u2019s been a tough start to December for investors. U.S. stocks fell again on Monday.",
+     "url": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
+     "published": "2026-12-08 6:46 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "The world\u2019s hottest stock market has lost nearly half its value. Now JPMorgan is finally cutting its target",
+     "summary": "While JPMorgan remains \u2018constructive\u2019 on the global AI cycle, it acknowledges that risks are present, and the persistent threat of an AI capex slowdown is affecting how investors value markets",
+     "url": "https://www.marketwatch.com/story/the-worlds-hottest-stock-market-has-lost-nearly-half-its-value-now-jpmorgan-is-finally-cutting-its-target-9550d209?mod=mw_rss_topstories",
+     "published": "2026-12-08 5:18 AM ET",
+     "tickers": [],
+     "marketWide": true
+    }
+   ]
+  },
+  {
+   "source": "MarketWatch Real-time",
+   "tier": 2,
+   "items": []
+  },
+  {
+   "source": "Bloomberg Markets",
+   "tier": 2,
+   "items": [
+    {
+     "title": "Gold Steadies as Focus Turns to Federal Reserve\u2019s Path for Rates",
+     "summary": "Gold steadied as investors assessed the prospect of US interest-rate hikes ahead of the Federal Reserve\u2019s final policy meeting of the year.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path",
+     "published": "2026-12-07 6:30 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Stocks Rise as Nvidia Rebounds; Trump Threatens Ukraine Aid",
+     "summary": "US equity futures rise as Nvidia extends its rebound from a four-day selloff. President Trump threatens to cut off aid to Ukraine and relocate US troops from overseas if lawmakers fail to reach a spending deal and avert a government shutdown. Ella Gude of BNY Advisors joins \"Bloomberg Brief\" to discuss the market's sensitivity around the AI trade. Marie Owens Thomsen of IATA shares the Association",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-brief-12-08-2026-video",
+     "published": "2026-12-08 7:26 AM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Latest Oil Market News and Analysis for Dec. 8",
+     "summary": "Oil edged higher in a choppy session as a wave of attacks on vessels around the Persian Gulf renewed concerns over supply disruptions.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8",
+     "published": "2026-12-07 6:03 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Wall Street\u2019s Fear of 2018-Style Meltdown Misses One Key Point",
+     "summary": "For weeks, chatter has swirled on Wall Street around the striking similarities in financial markets with 2018.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/wall-street-s-fear-of-2018-style-meltdown-misses-one-key-point",
+     "published": "2026-12-08 7:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Stocks Rise as Nvidia Bounces After Four-Day Slide: Markets Wrap",
+     "summary": "Stocks rose as a rebound in Nvidia Corp. offered some relief to the artificial intelligence trade, with reduced demand for havens sending Treasuries lower.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
+     "published": "2026-12-07 5:06 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Nvidia's Lawyer Praises Huang, AI Trade Sentiment Lifts",
+     "summary": "Stocks rose as a rebound in Nvidia brought relief to the artificial intelligence trade. Caution remained evident, with most asset classes posting only modest moves. Nvidia is recovering from a torrid time marked by leadership turmoil and questions over compliance with rules aimed at keeping its most advanced chips out of China. The rebound will soon be put to the test as the company races to final",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-08/the-opening-trade-12-08-2026-video",
+     "published": "2026-12-08 6:39 AM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Mamdani Seeks $8 Billion Tax Hike on Wall Street & NYC's Rich",
+     "summary": "\"The Pulse With Francine Lacqua\" is all about conversations with high profile guests in the beating heart of global business, economics, finance and politics. Based in London, we go wherever the story is, bringing you exclusive interviews and market-moving scoops. Today's guests: Grace Peters, JPMorgan Private Bank Co-Head of Global Investment Strategy; Lars Danielsson, Incoming EU Sanctions Envoy",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-08/the-pulse-12-8-2026-video",
+     "published": "2026-12-08 6:38 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Centrient Cut to Triple-C at S&P as Antibiotic Competition Bites",
+     "summary": "S&P Global Ratings downgraded Centrient Holding BV\u2019s debt deeper into junk territory as the Dutch pharmaceuticals company grapples with competition from China that\u2019s pushing down antibiotics prices.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/centrient-cut-to-triple-c-at-s-p-as-antibiotic-competition-bites",
+     "published": "2026-12-08 6:36 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Cybersecurity Stocks Are a Rare Haven in Tech Selloff",
+     "summary": "Concern over hacks has sent cybersecurity ETF up 82% this year.",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/cybersecurity-stocks-are-a-rare-haven-in-tech-selloff",
+     "published": "2026-12-08 6:07 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Bonds More Favorable Than Stocks in 2027, Says BNY\u2019s Gude",
+     "summary": "Ella Gude, head of investment strategy and asset allocation at BNY Advisors, sees an environment in the year ahead that is \u201cless favorable for upside\u201d in stocks and expects bonds to \u201cplay more of a traditional role next year.\u201d She speaks on \u201cBloomberg Brief.\u201d (Source: Bloomberg)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-08/bny-s-gude-sees-bonds-more-favorable-than-stocks-in-2027-video",
+     "published": "2026-12-08 6:04 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "A Venezuelan Outcast Is Chasing Redemption as Trump\u2019s Oil Man",
+     "summary": "With political change looming in Caracas and Washington, Alejandro Betancourt, Venezuela\u2019s new oil titan, is spending billions to make his US-backed Nabep too big to fail. Patricia Garip reports. (Source: Bloomberg)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-08/a-venezuelan-outcast-is-chasing-redemption-as-trump-s-oil-man-mxel9eex",
+     "published": "2026-12-08 6:01 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Cybersecurity Stocks Are AI Winners as Hacks Expose Safety Risks",
+     "summary": "A succession of computer system hacks by artificial intelligence agents and tools is raising concerns about the safety of the emerging technology and weighing on many stocks linked to the AI trade. Yet one group stands out as a potential beneficiary from the chaos: cybersecurity companies.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/cybersecurity-stocks-are-ai-winners-as-hacks-expose-safety-risks",
+     "published": "2026-12-08 5:52 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Kenya Secures $251 Million Yuan Loan From China to Fund Highway",
+     "summary": "Kenya signed a yuan-denominated loan to widen a thoroughfare in its capital city, the latest financing it\u2019s booking in the Chinese currency as it diversifies funding away from the dollar.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/kenya-secures-251-million-yuan-loan-from-china-to-fund-highway",
+     "published": "2026-12-08 5:45 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
+     "summary": "Copper advanced after a two-day decline ahead of the Federal Reserve\u2019s interest-rate decision on Wednesday, as metals continued to be whipsawed by broader market volatility.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/copper-climbs-after-two-day-drop-ahead-of-fed-decision-on-rates",
+     "published": "2026-12-07 9:08 PM ET",
+     "tickers": [],
+     "marketWide": true
+    }
+   ]
+  },
+  {
+   "source": "Bloomberg Technology",
+   "tier": 2,
+   "items": [
+    {
+     "title": "Tesla, SpaceX Deal Could Still Happen, Dan Ives Says",
+     "summary": "Dan Ives, senior managing director at Yorkville Ives & Co., sees a 25-30% chance that a merger between Tesla and SpaceX still happens \u201cin the next few months.\u201d Ives says for both companies, \u201cthis is the golden vision, this is the right move. Comes down to price.\u201d He speaks on \u201cBloomberg Surveillance.\u201d (Source: Bloomberg)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-08/tesla-spacex-deal-could-still-happen-dan-ives-says-video",
+     "published": "2026-12-08 7:21 AM ET",
+     "tickers": [
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Nvidia Lawyer Testimony Counters CEO Huang\u2019s Memory Failures",
+     "summary": "Nvidia General Counsel Tim Teter\u2019s sworn testimony to lawmakers last Wednesday conflicts sharply with CEO Jensen Huang\u2019s responses from a day earlier. The billionaire CEO said \u201cI don\u2019t know\u201d or \u201cI don\u2019t recall\u201d 260 times in response to legislators\u2019 questions, while Teter pointed to Huang\u2019s command over a range of information. Tyler Kendall reports on Bloomberg Television. (Source: Bloomberg)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-08/nvidia-lawyer-testimony-counters-huang-s-memory-failures-video",
+     "published": "2026-12-08 6:54 AM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "China Targets US AI Lead With New Humanoid Robot Export Controls",
+     "summary": "As the US tightens exports on its best chips, China is pulling the curtain on its best robotics",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/china-targets-us-ai-lead-with-new-humanoid-robot-export-controls",
+     "published": "2026-12-08 6:28 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "BofA\u2019s Raedler Says Market Is Starting to Sense AI Boom\u2019s Peak",
+     "summary": "The market is starting to sense that the peak of the AI capital-expenditure cycle may be closer than previously thought, according to Sebastian Raedler, head of European equity strategy at Bank of America Corp., who recommends rotating into beaten-down defensive stocks.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/bofa-s-raedler-says-market-is-starting-to-sense-ai-boom-s-peak",
+     "published": "2026-12-08 6:06 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "UK Plans One of World\u2019s Strictest Social Media Bans From May",
+     "summary": "UK children under the age of 16 will be banned from popular social media services including YouTube and Instagram starting in May, marking some of the world\u2019s toughest limits on the platforms.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/uk-to-kick-off-one-of-world-s-strictest-social-media-bans-in-may",
+     "published": "2026-12-07 5:30 PM ET",
+     "tickers": [
+      "GOOG"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Can Crypto Survive the AI and Quantum Computing Threat?",
+     "summary": "Bitcoin traders remain on edge following a bruising selloff amid concerns over AI and quantum computing threats to encryption. OKX's Gracie Lin remains optimistic about Bitcoin's medium-term outlook, while QuSecure CEO Rebecca Krauthamer warns that AI-driven security threats are accelerating. (Source: Bloomberg)",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-08/can-crypto-survive-the-ai-and-quantum-computing-threat-video",
+     "published": "2026-12-08 2:18 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Anthropic Pact Makes Lab Firm Tecan a Top Stock on AI Drug Bets",
+     "summary": "A link with Anthropic PBC has helped transform a struggling Swiss laboratory-equipment maker into one of the top-performing stocks in Europe.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-pact-makes-lab-firm-tecan-top-stock-ai-drug-bets",
+     "published": "2026-12-08 1:30 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "India\u2019s Blue-Chip Comeback May Gather Pace After RBI Rate Hike",
+     "summary": "India\u2019s large-cap stocks look poised to extend their recent outperformance as the central bank\u2019s jumbo interest-rate hike drives investors toward financially resilient companies better placed to withstand higher borrowing costs.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/india-s-blue-chip-comeback-may-gather-pace-after-rbi-rate-hike",
+     "published": "2026-12-07 8:30 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Nvidia Gave China Assurances to Win Approval to Buy Israeli Firm",
+     "summary": "Nvidia Corp. secured regulatory approval from China to acquire Mellanox Technologies Ltd. in 2020 by promising not to move any resources of the Israel-based company to the US, General Counsel Tim Teter told lawmakers last week.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-gave-china-assurances-to-win-approval-to-buy-israeli-firm",
+     "published": "2026-12-07 6:44 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    }
+   ]
+  },
+  {
+   "source": "Financial Times",
+   "tier": 2,
+   "items": [
+    {
+     "title": "US in talks with Glencore and First Quantum to build copper smelter",
+     "summary": "Washington seeks to expand domestic processing capacity to break China\u2019s metals dominance",
+     "url": "https://www.ft.com/content/680e627d-7e14-4960-bbdc-e72efbb04d8b?syn-25a6b1a6=1",
+     "published": "2026-12-08 12:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Investment-grade inflation",
+     "summary": "Top credit ratings are opening the way for complex deals to fund the AI boom. Retirement savings could be at risk",
+     "url": "https://www.ft.com/content/d01b989c-c6d6-4597-bb6e-4486629576e7?syn-25a6b1a6=1",
+     "published": "2026-12-08 12:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    }
+   ]
+  },
+  {
+   "source": "Nikkei Asia",
+   "tier": 2,
+   "items": [
+    {
+     "title": "Australia arrests citizen on suspicion of spying for China",
+     "summary": "",
+     "url": "https://asia.nikkei.com/politics/international-relations/australia-arrests-citizen-on-suspicion-of-spying-for-china",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Korean won strengthens against dollar, yen on rising chip exports",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/markets/currencies/korean-won-strengthens-against-dollar-yen-on-rising-chip-exports",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China nears record trade surplus as exports power through headwinds",
+     "summary": "",
+     "url": "https://asia.nikkei.com/economy/trade/china-nears-record-trade-surplus-as-exports-power-through-headwinds",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Nvidia shares drop nearly 9% on earnings delay, reported Alice Huang probe",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-shares-drop-nearly-9-on-earnings-delay-reported-alice-huang-probe2",
+     "published": null,
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Hong Kong developers make contrarian bet on mainland China property market",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/markets/property/hong-kong-developers-make-contrarian-bet-on-mainland-china-property-market",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Musk's Tesla, SpaceX end merger talks as China, Terafab questions linger",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/technology/musk-s-tesla-spacex-end-merger-talks-as-china-terafab-questions-linger",
+     "published": null,
+     "tickers": [
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Bitcoin tries to regain footing after sell-off triggered by quantum risks",
+     "summary": "",
+     "url": "https://asia.nikkei.com/spotlight/cryptocurrencies/bitcoin-tries-to-regain-footing-after-sell-off-triggered-by-quantum-risks",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China picks Vice Premier Zhang to replace ousted Shanghai party chief",
+     "summary": "",
+     "url": "https://asia.nikkei.com/politics/china-picks-vice-premier-zhang-to-replace-ousted-shanghai-party-chief",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China calls for party discipline to keep economy stable in 2027",
+     "summary": "",
+     "url": "https://asia.nikkei.com/economy/china-calls-for-party-discipline-to-keep-economy-stable-in-2027",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China to commission 'light aircraft carrier' able to launch stealth drones",
+     "summary": "",
+     "url": "https://asia.nikkei.com/politics/defense/china-to-commission-light-aircraft-carrier-able-to-launch-stealth-drones",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "23-hour US stock trading gets off to quiet start in Japan",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/markets/23-hour-us-stock-trading-gets-off-to-quiet-start-in-japan",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Japan's Don Quijote owner pushes low-priced food as inflation hits shoppers",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/retail/japan-s-don-quijote-owner-pushes-low-priced-food-as-inflation-hits-shoppers",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Nikon to adopt US chip-patterning tech for advanced semiconductors",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/tech/semiconductors/nikon-to-adopt-us-chip-patterning-tech-for-advanced-semiconductors",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Asia's AI dependent markets move to defend stock prices",
+     "summary": "",
+     "url": "https://asia.nikkei.com/business/markets/trading-asia/asia-s-ai-dependent-markets-move-to-defend-stock-prices",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "AI must not be a race: China and the US should pump the brakes together",
+     "summary": "",
+     "url": "https://asia.nikkei.com/opinion/ai-must-not-be-a-race-china-and-the-us-should-pump-the-brakes-together",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China's trend inflation turns negative, IMF research shows",
+     "summary": "",
+     "url": "https://asia.nikkei.com/economy/china-s-trend-inflation-turns-negative-imf-research-shows",
+     "published": null,
+     "tickers": [],
+     "marketWide": true
+    }
+   ]
+  },
+  {
+   "source": "South China Morning Post (Business)",
+   "tier": 2,
+   "items": [
+    {
+     "title": "Spending arms race: China\u2019s US$5tr industrial push spurs US, global rivals to \u2018run faster\u2019",
+     "summary": "China is fuelling a global \u201cindustrial policy spending arms race\u201d as its outlays to bolster industrial development continue to outpace those of every other economy, reaching as much as US$5 trillion between 2019 and 2024, or five times the US total over the same period, according to a new report. Faced with the full-speed spending push, the US and other countries were scaling up their own support ",
+     "url": "https://www.scmp.com/economy/policy/article/3377230/spending-arms-race-chinas-us5tr-industrial-push-spurs-us-global-rivals-run-faster",
+     "published": "2026-12-08 6:30 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hong Kong\u2019s mid-sized developers have weathered worst of slump, FEC says",
+     "summary": "Hong Kong\u2019s mid-sized property developers are seeing signs of stabilisation, though high interest rates and slower home sales continue to weigh on their finances, according to David Chiu, chairman of Far East Consortium International. \u201cI personally think Hong Kong\u2019s residential market has stabilised, so for Hong Kong mid-sized property companies as a whole, I think the chance of further write-down",
+     "url": "https://www.scmp.com/business/companies/article/3377317/hong-kongs-mid-sized-developers-have-weathered-worst-slump-fec-says",
+     "published": "2026-12-08 6:27 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hong Kong fourth-most competitive financial hub as gap with Singapore narrows: NYU study",
+     "summary": "Hong Kong is now the world\u2019s fourth-most competitive financial centre, ahead of Tokyo, and has more than halved its gap with third-placed Singapore, helped by stronger equity trading, regulatory innovation and a rebound in initial public offerings, according to a new study. New York, London and Singapore retained their top three positions for a second consecutive year in the 2026 Cities of Finance",
+     "url": "https://www.scmp.com/business/banking-finance/article/3377280/hong-kong-fourth-most-competitive-financial-hub-gap-singapore-narrows-nyu-study",
+     "published": "2026-12-08 4:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China-built C909 jet to make Australian debut with new Darwin-Bali route",
+     "summary": "Indonesian airline TransNusa is set to launch flights between Bali and Australia using the China-built C909 regional jet, potentially marking a milestone in the aircraft\u2019s international expansion with its debut in the Australian market. The direct route would connect the Indonesian resort island with Darwin, the capital of Australia\u2019s Northern Territory, and was scheduled to begin in March 2027, a",
+     "url": "https://www.scmp.com/economy/china-economy/article/3377256/china-built-c909-jet-make-australian-debut-new-darwin-bali-route",
+     "published": "2026-12-08 2:42 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China needs more self-employed workers saving for retirement, global forum told",
+     "summary": "Mainland China and other markets need to encourage their public to contribute more to pension systems voluntarily as populations age and working arrangements change, according to panel speakers at a global pension forum. Tax incentives, easy account opening, stable investment returns and sound regulation would be required to encourage people to pay more into their accounts, they said at the 2026 G",
+     "url": "https://www.scmp.com/business/money/article/3377252/china-needs-more-self-employed-workers-saving-retirement-global-forum-told",
+     "published": "2026-12-08 2:13 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Wealth hub bet: Citi bolsters team as Hong Kong, mainland China rich ranks grow",
+     "summary": "Citigroup\u2019s wealth business has promoted two Hong Kong-based executives to managing director as the US bank seeks to deepen its local footprint amid ongoing wealth creation in the city and mainland China. Dana Chen, a business executive head of Citi Private Bank in Asia-Pacific, and Voon Hsien Lee, a senior equity adviser, were named managing directors, according to a note from the bank on Tuesday",
+     "url": "https://www.scmp.com/business/banking-finance/article/3377246/wealth-hub-bet-citi-bolsters-team-hong-kong-mainland-china-rich-ranks-grow",
+     "published": "2026-12-08 1:41 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China\u2019s second-richest man donates US$1.5 billion Nongfu Spring stake to build university",
+     "summary": "China\u2019s top billionaires are increasingly focusing their philanthropic attention on private universities, as Beijing bolsters its science and tech strength through new ventures. The latest case was Zhong Shanshan, China\u2019s second-richest person and founder of Nongfu Spring, who announced he would donate US$1.5 billion worth of company stake to the Hangzhou Tsientang Education Foundation on Friday. ",
+     "url": "https://www.scmp.com/business/china-business/article/3377223/chinas-second-richest-man-donates-us15-billion-nongfu-spring-stake-build-university",
+     "published": "2026-12-08 12:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hong Kong picks firms to invest US$638m from New CIES cash-for-residency scheme",
+     "summary": "Hong Kong selected 11 asset managers to invest at least HK$5 billion (US$638.2 million) of capital collected under the government\u2019s enhanced cash-for-residency programme, with the aim of supporting the city\u2019s development and sharpening its ability to compete with other global metropolises. The 11 successful bidders for the 2026 batch of the capital under the New Capital Investment Entrant Scheme (",
+     "url": "https://www.scmp.com/business/article/3377224/hong-kong-picks-firms-invest-us638m-new-cies-cash-residency-scheme",
+     "published": "2026-12-07 11:02 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hong Kong, Japan eyed for investment options as global firms diversify away from US assets",
+     "summary": "Global financial executives are looking increasingly beyond US assets for investment opportunities, picking Hong Kong, Japan and emerging markets as attractive destinations amid mounting concerns over government debt, stretched valuations and market volatility. Speaking at a panel discussion at Abu Dhabi Finance Week on Monday, Martin Gilbert, chairman of British fintech company Revolut and co-fou",
+     "url": "https://www.scmp.com/business/banking-finance/article/3377209/hong-kong-japan-eyed-investment-options-global-firms-diversify-away-us-assets",
+     "published": "2026-12-07 10:00 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hefei Kuxin Microelectronics share price climbs in best first-day performance this quarter",
+     "summary": "Shares of Hefei Kuxin Microelectronics, a Chinese chip designer backed by semiconductor giant GigaDevice Semiconductor, more than doubled in their Hong Kong trading debut on Tuesday, marking the best first-day performance for a Hong Kong listing this quarter, after the company raised HK$450 million (US$57.44 million) in its initial public offering. The drone video chip designer opened at HK$261.60",
+     "url": "https://www.scmp.com/business/banking-finance/article/3377211/hefei-kuxin-microelectronics-share-price-climbs-best-first-day-performance-quarter",
+     "published": "2026-12-07 9:03 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Bizarre drama in China\u2019s brokerage \u2018Oscars\u2019 as firms demand not to win awards",
+     "summary": "Once regarded as China\u2019s \u201cOscars of the brokerage industry\u201d, the New Fortune Best Analyst Awards have been hit by a major scandal this year as a string of firms have demanded to be removed from the list of winners. In the past, the release of the awards list would spark much excitement and lively debate among China\u2019s sell-side analysts and institutional investors, with the prize considered highly ",
+     "url": "https://www.scmp.com/business/banking-finance/article/3377161/bizarre-drama-chinas-brokerage-oscars-firms-demand-not-win-awards",
+     "published": "2026-12-07 8:00 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China\u2019s tax crackdown could weigh on Hong Kong stock market in 2027: Morgan Stanley",
+     "summary": "China\u2019s fiscally stretched local governments are expected to strengthen their tax enforcement efforts next year, which could create further headwinds for Hong Kong\u2019s stock market, according to Morgan Stanley. Levies from companies and high-net-worth individuals would be a key source of funds for Chinese authorities next year, as Beijing seeks to press ahead with large-scale projects laid out in it",
+     "url": "https://www.scmp.com/business/markets/article/3377203/chinas-tax-crackdown-weigh-hong-kong-stock-market-2027-morgan-stanley",
+     "published": "2026-12-07 7:00 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hong Kong investment banks expected to have 10% to 30% bonus growth due to strong IPOs",
+     "summary": "Hong Kong\u2019s major investment banks that are active in initial public offerings (IPOs) and other fundraising activities are set to have double-digit growth in bonuses this year, according to multiple sources. Among some of the biggest players such as Goldman Sachs, Morgan Stanley, JPMorgan Chase, and Swiss lender UBS are estimated to pay double-digit increases in bonuses this year across Asia-Pacif",
+     "url": "https://www.scmp.com/business/banking-finance/article/3377083/hong-kong-investment-banks-expected-have-10-30-bonus-growth-due-strong-ipos",
+     "published": "2026-12-07 6:00 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Trump fee, China strategy, security lapses: Nvidia CEO Jensen Huang\u2019s closed-door grilling",
+     "summary": "A 253-page transcript of Nvidia CEO Jensen Huang\u2019s closed-door grilling by US lawmakers has added fresh fuel to congressional probes into how the country\u2019s most valuable chipmaker navigated export controls on China. The record of the nearly 12-hour interview on December 1 has been made public by two US House committees. It reveals behind-the-scenes haggling with US President Donald Trump over a 25",
+     "url": "https://www.scmp.com/tech/big-tech/article/3377128/trumps-fee-china-strategy-security-lapses-inside-nvidia-ceos-closed-door-grilling",
+     "published": "2026-12-07 9:30 AM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "US suppliers land bigger roles in China\u2019s C929 widebody project despite tech-ban risks",
+     "summary": "More American aviation companies are set to play key roles in the development of China\u2019s latest widebody passenger jet, the C929, in a move that opens fresh avenues for cooperation between Beijing and Washington, but could also leave future Chinese airliners exposed to US tech export controls, the South China Morning Post has learned. Moog, a New York-based manufacturer of precision aerospace moti",
+     "url": "https://www.scmp.com/economy/policy/article/3377108/us-suppliers-land-bigger-roles-chinas-c929-widebody-project-despite-tech-ban-risks",
+     "published": "2026-12-07 9:30 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hong Kong suspends trading in ContiOcean as IPO manipulation crackdown widens",
+     "summary": "Hong Kong\u2019s Securities and Futures Commission (SFC) has ordered the stock exchange to suspend trading in ContiOcean Environment Tech Group, the fourth company the watchdog has suspended in three months over suspected IPO manipulation. \u201cThe SFC has serious concerns that ContiOcean\u2019s IPO may have been rigged to create an artificial impression of demand for its shares,\u201d the regulator said in a statem",
+     "url": "https://www.scmp.com/business/markets/article/3377174/hong-kong-suspends-trading-contiocean-ipo-manipulation-crackdown-widens",
+     "published": "2026-12-07 7:39 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hong Kong bolsters offshore yuan arsenal with new tender scheme",
+     "summary": "The Hong Kong Monetary Authority (HKMA) will introduce a 10 billion yuan (US$1.5 billion) seven-day offshore yuan liquidity tender facility from December 23, the city\u2019s de facto central bank said on Monday. The new facility was designed to meet increasing demand for offshore yuan funding and support further development of the market, according to the HKMA. Analysts said the move should enhance the",
+     "url": "https://www.scmp.com/business/banking-finance/article/3377157/hong-kong-bolsters-offshore-yuan-arsenal-new-tender-scheme",
+     "published": "2026-12-07 6:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China property stocks rally on Politburo pledge to stabilise housing market",
+     "summary": "Chinese property stocks rallied on Monday after Beijing pledged to stabilise the housing market in 2027, signalling a shift towards implementing long-term reforms rather than relying on frequent short-term stimuli to revive the struggling sector. Sunac China rose as much as 13.4 per cent before closing 4.5 per cent higher in Hong Kong, while China Vanke, Agile Group, China Jinmao and Longfor Group",
+     "url": "https://www.scmp.com/business/china-business/article/3377124/china-property-stocks-rally-politburo-pledge-stabilise-housing-market",
+     "published": "2026-12-07 3:33 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Chinese funds slash valuations of Hong Kong stocks suspended by watchdog",
+     "summary": "Mainland Chinese fund managers dramatically cut the valuations of some Hong Kong-listed shares that are under trading suspension amid the regulator\u2019s vow to tighten scrutiny over the sales process for new listings following a string of suspected frauds. China Universal Asset Management, which manages around 1.2 trillion yuan (US$180 billion) worth of assets, last week slashed the share price of Si",
+     "url": "https://www.scmp.com/business/markets/article/3377116/chinese-funds-slash-valuations-hong-kong-stocks-suspended-watchdog",
+     "published": "2026-12-07 3:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China\u2019s quant funds face tighter scrutiny under new CSRC non-public data rules",
+     "summary": "China\u2019s fast-growing quant funds appear to have landed in regulators\u2019 crosshairs as Beijing widens its crackdown against trading on confidential data amid market volatility and weak investor sentiment. In a draft rule released on Friday for public consultation, the China Securities Regulatory Commission (CSRC) made clear that protected non-public information included factor model parameters, algor",
+     "url": "https://www.scmp.com/business/markets/article/3377089/chinas-quant-funds-face-tighter-scrutiny-under-new-csrc-non-public-data-rules",
+     "published": "2026-12-07 2:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    }
+   ]
+  },
+  {
+   "source": "South China Morning Post (China economy)",
+   "tier": 2,
+   "items": [
+    {
+     "title": "Fairview Park owners to face pipe-replacement order after HK$1.2m monthly losses",
+     "summary": "Hong Kong authorities will order owners of Yuen Long\u2019s Fairview Park housing estate to fix its ageing pipes after identifying widespread water leakage there, with the monthly cost of water lost reaching about HK$1.2 million (US$153,170). The Water Supplies Department issued the investigation report by a three-member expert panel on Tuesday, saying that it would meet owners and the estate\u2019s managem",
+     "url": "https://www.scmp.com/news/hong-kong/society/article/3377328/fairview-park-owners-face-pipe-replacement-order-after-hk12m-monthly-losses",
+     "published": "2026-12-08 7:43 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Cyberattack on Hong Kong elderly care charity exposes data of 40,000 app users",
+     "summary": "A Hong Kong non-profit organisation that operates emergency alarm services for the elderly has been hit by a cyberattack exposing the personal data of about 40,000 users of its app, marking the latest in a spate of data breaches across the city. The Senior Citizens Home Safety Association revealed the breach on Tuesday, a day after it discovered unauthorised access to staff accounts on its EasyHom",
+     "url": "https://www.scmp.com/news/hong-kong/society/article/3377329/cyberattack-hong-kong-elderly-care-charity-exposes-data-40000-app-users",
+     "published": "2026-12-08 7:43 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Murdered New York chef\u2019s mother has not been told about his death",
+     "summary": "In the hometown of Jacky Liang Jiecai, the Chinese chef who died after being attacked on the New York subway, villagers and officials are trying to keep the news under the radar because of fears it might be harmful to his 75-year-old mother. When a South China Morning Post reporter arrived at Jinzhi village near Enping in the southern province of Guangdong on Tuesday, everything was quiet. One nar",
+     "url": "https://www.scmp.com/news/china/article/3377277/murdered-new-york-chefs-mother-has-not-been-told-about-his-death",
+     "published": "2026-12-08 7:30 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Top Chinese astronomers investigated over paid access to world\u2019s largest telescope",
+     "summary": "Astronomers leading China\u2019s top national observatory are under investigation for allowing some visitors to pay their way into the protected, phone-free grounds of the world\u2019s largest radio telescope. Investigators from the Chinese Academy of Sciences announced on Monday that a company had sold access to the restricted area around the Five-hundred-metre Aperture Spherical Telescope (FAST) in the mo",
+     "url": "https://www.scmp.com/news/china/science/article/3377318/top-chinese-astronomers-investigated-over-paid-access-worlds-largest-telescope",
+     "published": "2026-12-08 7:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Green group warns bottle return machines could add HK$1.2 to price of drinks",
+     "summary": "A green group has warned that using reverse vending machines (RVMs) to recycle plastic bottles in Hong Kong could cost consumers an extra HK$1.2 (15 US cents) per drink, as it urged authorities to tap into the city\u2019s existing network of frontline cleaners instead. Drink Without Waste, a coalition led by the Single-Use Beverage Packaging Working Group, on Tuesday commented on the government\u2019s propo",
+     "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3377322/green-group-warns-bottle-return-machines-could-add-hk12-price-drinks",
+     "published": "2026-12-08 6:57 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hong Kong travellers get a break as Cathay cuts fuel surcharges by up to 30%",
+     "summary": "Hong Kong flag carrier Cathay Pacific Airways will cut fuel surcharges by up to 30 per cent next Wednesday, after last raising them in August. Under the revised rates announced on Tuesday, surcharges on long-haul flights from Hong Kong to destinations in the South West Pacific, North America, Europe, the Middle East and Africa will fall by about 12.6 per cent, from HK$1,362 (US$174.6) to HK$1,191 ",
+     "url": "https://www.scmp.com/news/hong-kong/transport/article/3377314/hong-kong-travellers-get-break-cathay-cuts-fuel-surcharges-30",
+     "published": "2026-12-08 6:21 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China showcases export version of Atlas AI drone swarm at Zhuhai air show",
+     "summary": "China has displayed the export version of its Atlas artificial intelligence-powered drone swarm system at the Zhuhai air show this week after showing its full capabilities for the first time in March. The state-owned defence electronics conglomerate China Electronics Technology Group Corporation (CETC) showcased the truck-launched unmanned aerial vehicle (UAV) swarm system, called the ATLUSS-A180 ",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3377308/china-showcases-export-version-atlas-ai-drone-swarm-zhuhai-air-show",
+     "published": "2026-12-08 6:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China\u2019s subsidies fuel global industrial policy arms race, report finds",
+     "summary": "China spends more on subsidies and other forms of industrial policy than any country in the world, although other nations, including the United States, are slowly narrowing the gap in a race for competitiveness that is refashioning the global economy, according to an exhaustive report released on Tuesday. \u201cChina has induced a global industrial policy spending arms race,\u201d said Scott Kennedy, senior",
+     "url": "https://www.scmp.com/news/china/article/3377200/chinas-subsidies-fuel-global-industrial-policy-arms-race-report-finds",
+     "published": "2026-12-08 6:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hong Kong organiser of Japanese-language exam investigates mass-cheating claims",
+     "summary": "The local co-organiser of the world\u2019s largest Japanese-language exam has launched an investigation into alleged mass cheating in Hong Kong after several candidates were reportedly caught using hidden earpieces during the test. The magnetic micro-earpieces were said to have been listed on the mainland\u2019s Rednote platform for up to 30,000 yuan (US$4,500), with sellers guaranteeing users a pass in the",
+     "url": "https://www.scmp.com/news/hong-kong/education/article/3377313/hong-kong-organiser-japanese-language-exam-investigates-mass-cheating-claims",
+     "published": "2026-12-08 5:52 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hong Kong regulator plans platform to close mental health insurance gaps",
+     "summary": "People with mental health conditions in Hong Kong could gain wider coverage under the insurance regulator\u2019s plan to create a platform that connects doctors and insurers, aiming to close the awareness gaps suppressing demand for such policies. The Insurance Authority on Tuesday also released the results of a study conducted between 2023 and this year on mental health insurance coverage in Hong Kong",
+     "url": "https://www.scmp.com/news/hong-kong/society/article/3377306/hong-kong-regulator-plans-platform-close-mental-health-insurance-gaps",
+     "published": "2026-12-08 5:15 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hong Kong temperatures to fall to 16 degrees after record December warmth",
+     "summary": "Hong Kong temperatures will drop to around 16 degrees Celsius (60.8 Fahrenheit) on Thursday and Friday under the influence of a cold front, following two unusually warm, record-breaking minimum readings in December. The Hong Kong Observatory said on Tuesday that the cold front over the northern part of Guangdong province would move across the coastal areas on Wednesday, bringing increasing showers",
+     "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377303/hong-kong-temperatures-fall-16-degrees-after-record-december-warmth",
+     "published": "2026-12-08 5:14 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China park\u2019s tree obituary moves netizens, spotlights dignity of non-human life, sparks debate",
+     "summary": "A Shanghai park\u2019s poetic obituary for a tree has moved many online, reminding people of the dignity of non-human life. In October, a cedar tree that had stood tall in Shanghai\u2019s Zhongshan Park for half a century died. Rather than let it perish unnoticed, the park decided to write an obituary for it. The park printed and laminated the notice before placing it near the spot where the cedar once stoo",
+     "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377284/china-parks-tree-obituary-moves-netizens-spotlights-dignity-nonhuman-life-sparks-debate",
+     "published": "2026-12-08 5:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Defence-linked universities lead as China secures 75% of global drone patents",
+     "summary": "China continues to dominate global drone patent activity, with military and defence-affiliated universities leading the way, according to research released on Monday by British intellectual property law firm Mathys & Squire. More than 75 per cent of all drone patents granted worldwide last year went to Chinese entities, which secured 5,857 of the 7,750 total. The United States ranked second, with ",
+     "url": "https://www.scmp.com/news/china/military/article/3377229/defence-linked-universities-lead-china-secures-75-global-drone-patents",
+     "published": "2026-12-08 5:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Double-decker bus collision with light goods vehicle in Hong Kong injures more than 10",
+     "summary": "At least 10 people have sustained minor injuries after a KMB double-decker bus collided with a light goods vehicle and mounted a concrete barrier at the exit of Hong Kong\u2019s Tseung Kwan O Tunnel. The incident occurred at around 2.37pm on Tuesday along Tseung Kwan O Tunnel Road heading towards Po Lam, just outside the tunnel exit. The crash left at least seven men and three women with minor injuries",
+     "url": "https://www.scmp.com/news/hong-kong/transport/article/3377287/double-decker-bus-collision-light-goods-vehicle-hong-kong-injures-more-10",
+     "published": "2026-12-08 4:21 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hong Kong civic groups call for heat action plan, warn against \u2018Band-Aid approach\u2019",
+     "summary": "Eleven civic groups and three experts have urged Hong Kong authorities to adopt a heat action plan before next summer, including an interdepartmental task force and heat maps of high-risk areas for vulnerable residents. Their appeal, made on Tuesday, covers nine policy recommendations and follows earlier criticism that the city\u2019s first five-year plan lacked systematic heat adaptation. \u201cUnder the d",
+     "url": "https://www.scmp.com/news/hong-kong/society/article/3377281/hong-kong-civic-groups-call-heat-action-plan-warn-against-band-aid-approach",
+     "published": "2026-12-08 4:09 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hong Kong bus fares to increase by up to 9% in 2027 as fuel costs surge",
+     "summary": "Hong Kong authorities have approved franchised bus fare rises of up to 9 per cent from January 2027, noting that soaring diesel prices caused by war in the Middle East and low patronage put substantial financial pressure on the operators. The Chief Executive in Council on Tuesday approved weighted average increases of 9 per cent for Citybus\u2019 urban and New Territories franchise, 7.3 per cent for KM",
+     "url": "https://www.scmp.com/news/hong-kong/transport/article/3377275/hong-kong-bus-fares-increase-9-cent-2027-fuel-costs-surge",
+     "published": "2026-12-08 3:50 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Hong Kong mediation body seeks wider global reach as membership climbs to 51",
+     "summary": "A Hong Kong-based intergovernmental mediation body is setting its sights on Africa, Central Asia and Latin America as it seeks to broaden the use of alternative dispute resolution, with membership now at 51 signatory and acceding states amid the city\u2019s bid to become a global arbitration hub. Teresa Cheng Yeuk-wah, secretary general of the International Organisation for Mediation, said demand for m",
+     "url": "https://www.scmp.com/news/hong-kong/politics/article/3377272/hong-kong-mediation-body-seeks-wider-global-reach-member-states-climb-51",
+     "published": "2026-12-08 3:45 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "China debuts next-gen stealth fighter Tianshan engine at Zhuhai air show",
+     "summary": "China has displayed the most powerful engine for its advanced stealth fighter jets for the first time at a flagship air show. The Tianshan engine stands centre stage in the exhibit space for Aero Engine Corporation of China (AECC) at this week\u2019s Zhuhai air show, an event held every two years. Its visually striking, silver-grey frame represents the country\u2019s latest and one of the most powerful engi",
+     "url": "https://www.scmp.com/news/china/military/article/3377265/china-debuts-next-gen-stealth-fighter-tianshan-engine-zhuhai-air-show",
+     "published": "2026-12-08 3:07 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Dutch tech group calls for joint EU response, dialogue with China to block US Match Act",
+     "summary": "The Dutch technology industry group FME representing 2,100 members, including chip-equipment giant ASML, is calling for a joint European response \u2013 and diplomatic engagement with China where possible \u2013 to prevent the US Match Act from being adopted. The position paper was published ahead of a Dutch parliamentary discussion on trade relations with Beijing scheduled for Wednesday. At issue is the Mu",
+     "url": "https://www.scmp.com/tech/policy/article/3377238/dutch-tech-group-calls-joint-eu-response-dialogue-china-block-us-match-act",
+     "published": "2026-12-08 2:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Solina Chau charity gives HK$150 million to back aspiring female doctors in Hong Kong",
+     "summary": "Hong Kong businesswoman Solina Chau Hoi-shuen, a long-time associate of tycoon Li Ka-shing, will donate HK$150 million (US$19.1 million) through her foundation to help female graduates become doctors and improve healthcare for women in the city. The H.S. Chau Foundation, led by Chau, announced on Tuesday that the donation would be made to the University of Hong Kong (HKU), the Chinese University o",
+     "url": "https://www.scmp.com/news/hong-kong/education/article/3377247/solina-chau-charity-donates-hk150-million-women-graduate-entry-medical-programmes",
+     "published": "2026-12-08 1:26 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "The great reversal: how Europe\u2019s free traders turned into China hawks",
+     "summary": "Through the summer and autumn of 2024, Germany\u2019s powerful car industry fought tooth and nail to prevent the European Union from imposing anti-subsidy tariffs on electric vehicles made in China. After lobbying failed and Brussels moved to impose duties of up to 35.3 per cent on the cars in October of that year, head of the German Association of the Automotive Industry (VDA), Hildegard Mueller, lash",
+     "url": "https://www.scmp.com/news/china/diplomacy/article/3377231/great-reversal-how-europes-free-traders-turned-china-hawks",
+     "published": "2026-12-08 1:00 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Winter blues? Not for long, as Hong Kong braces for warmer, wetter weather",
+     "summary": "Hong Kong is set to experience a warmer and rainier winter and spring because of a super El Nino and a weaker northeast monsoon, a leading climate expert has said after the city recorded another record-high December minimum temperature. Leung Wing-mo, a former assistant director at the Hong Kong Observatory, said on Tuesday that some of the weaker northeast monsoons that usually brought colder wea",
+     "url": "https://www.scmp.com/news/hong-kong/health-environment/article/3377243/winter-blues-not-long-hong-kong-braces-warmer-wetter-weather",
+     "published": "2026-12-08 12:49 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Private boat strikes reef in waters south of Hong Kong, 4 airlifted to hospital",
+     "summary": "Four people have been airlifted to hospital after a private boat struck a reef and took on water near a group of islands to the south of Hong Kong. The accident was reported at about 8pm on Monday in waters south of Hong Kong around the Dangan Islands, north of Beijian Island \u2013 or about 30km (18.6 miles) south of Lamma Island. The 15-metre-long (49-foot) Hong Kong-registered boat carrying six resi",
+     "url": "https://www.scmp.com/news/hong-kong/society/article/3377239/private-boat-strikes-reef-waters-south-hong-kong-4-airlifted-hospital",
+     "published": "2026-12-08 12:34 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "World-leading chemist Chen Jingguang picks China after decades in top US labs",
+     "summary": "Chen Jingguang, a world-leading chemical engineer, has left a career of more than four decades in the United States and moved to China where he will build an engineering school from scratch at his alma mater, Nanjing University. Chen, 65, is a pioneer in clean-energy catalysts and one of the world\u2019s most cited scientists. Last week, he showed up at a young scientists\u2019 forum in Nanjing and invited ",
+     "url": "https://www.scmp.com/news/china/science/article/3377225/world-renowned-chemist-chen-jingguang-picks-china-after-decades-top-us-labs",
+     "published": "2026-12-07 11:13 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "UBS starts moving into new Hong Kong home in West Kowloon",
+     "summary": "What is it like to work in one of Hong Kong\u2019s most iconic districts, next door to a global arts hub? Employees of global wealth manager UBS are finding out. The new 20-storey UBS Tower, located above the high-speed rail station in West Kowloon, began its phased opening in October. By the first quarter of 2027, the bank\u2019s entire Hong Kong-based workforce will be under the same roof. \u201cOur ambition f",
+     "url": "https://www.scmp.com/native/news/hong-kong/topics/ubs-new-hub-west-kowloon/article/3376789/ubs-starts-moving-new-hong-kong-home-west-kowloon",
+     "published": "2026-12-07 11:00 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Chinese youth embrace prenuptial agreements covering fidelity, housework, parenting",
+     "summary": "While China\u2019s marriage rate has declined in recent years, more people are taking a rational approach to marriage. One sign of this is the growing number of couples signing prenuptial agreements. Once associated mainly with celebrities and wealthy families, the trend runs counter to a common saying in China: talking about money harms a relationship. But many couples are changing their mindset, embr",
+     "url": "https://www.scmp.com/news/people-culture/trending-china/article/3377215/chinese-youth-embrace-prenuptial-agreements-covering-fidelity-housework-parenting",
+     "published": "2026-12-07 9:39 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Australian man charged over allegedly spying for China",
+     "summary": "Australian police charged a man with allegedly gathering information for Beijing\u2019s spy agency on Tuesday, saying he had sought details on pro-Hong Kong democracy activists, religious leaders and government officials. The man, 40, was arrested in Sydney\u2019s central business district and charged with intentional foreign interference and knowingly supporting a foreign intelligence agency, court documen",
+     "url": "https://www.scmp.com/news/asia/australasia/article/3377213/police-arrest-australian-man-sydney-accused-spying-china",
+     "published": "2026-12-07 9:17 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "The universe, supersized: Nasa releases first images from new Roman Space Telescope",
+     "summary": "Nasa threw open an extra-wide window on the cosmos Monday, unveiling the first pictures from its Nancy Grace Roman Space Telescope, which scientists hope will usher in a new era of astronomy. From placing the Carina Nebula\u2019s famous cosmic cliffs in their much broader celestial context to offering exceptional new views of the stars swirling around the black hole at the centre of our own Milky Way, ",
+     "url": "https://www.scmp.com/news/world/united-states-canada/article/3377212/universe-supersized-nasa-releases-first-images-new-roman-space-telescope",
+     "published": "2026-12-07 9:09 PM ET",
+     "tickers": [],
+     "marketWide": true
+    }
+   ]
+  },
+  {
+   "source": "The Block",
+   "tier": 2,
+   "items": [
+    {
+     "title": "Ionic Digital sells entire bitcoin treasury for $175 million to fund AI expansion",
+     "summary": "Ionic Digital sold its entire remaining bitcoin treasury for $175 million to fund a shift toward AI data center infrastructure.",
+     "url": "https://www.theblock.co/news/business/2026-12-08-ionic-digital-sells-entire-bitcoin-treasury-for-175-million-to-fund-ai-expansion-451236",
+     "published": "2026-12-08 5:31 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Bitcoin OG miner moves $879 million in BTC then pauses: onchain analysts",
+     "summary": "Analysts say the miner moved the bitcoin from legacy addresses to new ones to protect holdings against quantum threats.",
+     "url": "https://www.theblock.co/news/web3/2026-12-08-bitcoin-og-miner-pauses-transfers-after-moving-879-million-451216",
+     "published": "2026-12-08 2:38 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Musk says bitcoin holders needn\u2019t panic over quantum threats, BlackRock and others back Bitcoin\u2019s security push, and more",
+     "summary": "In today's newsletter, Elon Musk says Bitcoin has 'plenty of time' to address cryptographic threats; BlackRock, Coinbase and Strategy back Bitcoin's quantum security push; and more.",
+     "url": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
+     "published": "2026-12-08 12:40 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Anthropic, OpenAI discover \u2018serious\u2019 weakness in elliptic-curve cryptography: NYT",
+     "summary": "The NYT report said the severity of the flaw had not been determined, while some sources said it posed a practical threat.",
+     "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
+     "published": "2026-12-08 12:13 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
+     "summary": "The design would be built around the SHRINCS signature scheme, with the P-521 elliptic curve as an option to ease adoption.",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
+     "published": "2026-12-08 12:11 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
+     "summary": "The recent slump in crypto prices is unlikely to put pressure on Congress to pass the Clarity Act, according to investment bank TD Cowen.",
+     "url": "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159",
+     "published": "2026-12-07 3:41 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Bitcoin treasury firm Empery Digital sells remaining BTC to prioritize AI investments",
+     "summary": "Empery Digital sold its remaining bitcoin last week to fund current and potential AI data center investments.",
+     "url": "https://www.theblock.co/news/business/2026-12-07-bitcoin-treasury-firm-empery-digital-sells-remaining-btc-451139",
+     "published": "2026-12-07 2:33 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
+     "summary": "DTCC is moving tokenized equities closer to functional parity with traditional securities by bringing shareholder governance onchain.",
+     "url": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118",
+     "published": "2026-12-07 11:46 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
+     "summary": "Strive added 758 BTC last week, bringing its total bitcoin holdings to 44,210 BTC once the purchase settles.",
+     "url": "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
+     "published": "2026-12-07 11:30 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "BlackRock, Coinbase and Strategy back Bitcoin developers\u2019 quantum security push",
+     "summary": "The Bitcoin Security Consortium, which includes financial heavyweights, pledged to fund, review and test quantum-resistant signature upgrades.",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
+     "published": "2026-12-07 11:17 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Elon Musk says Bitcoin has \u2018plenty of time\u2019 to address cryptographic threats as Tesla-SpaceX merger talks end",
+     "summary": "Elon Musk said Bitcoin had time to upgrade its cryptography and forecast \"universal epic income\" within five to 10 years.",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105",
+     "published": "2026-12-07 10:38 AM ET",
+     "tickers": [
+      "TSLA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Tom Lee calls crypto selloff over AI and quantum fears a \u2018fire, ready, aim\u2019 reaction as Bitmine adds 8,623 ETH",
+     "summary": "Bitmine bought 8,623 ETH, bringing its treasury to 6.1 million ETH as Tom Lee criticized quantum-related market selling.",
+     "url": "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927",
+     "published": "2026-12-07 9:56 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Michael Saylor\u2019s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
+     "summary": "Strategy's total holdings account for more than 4% of bitcoin's supply cap, but $24.4 billion in paper losses.",
+     "url": "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
+     "published": "2026-12-07 8:09 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
+     "summary": "The Smarter Web Company sold 805 BTC, reducing its bitcoin holdings by 28%, to fund full repayment of its Coinbase credit facility.",
+     "url": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
+     "published": "2026-12-07 6:03 AM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Japan\u2019s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
+     "summary": "Seturion aims to build a pan-European blockchain-based platform designed to support settlement against onchain money and central bank money.",
+     "url": "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877",
+     "published": "2026-12-07 5:32 AM ET",
+     "tickers": [],
+     "marketWide": true
+    }
+   ]
+  }
+ ],
+ "official": [
+  {
+   "source": "Federal Reserve",
+   "tier": 1,
+   "items": []
+  },
+  {
+   "source": "BLS",
+   "tier": 1,
+   "items": []
+  },
+  {
+   "source": "BEA",
+   "tier": 1,
+   "items": []
+  }
+ ],
+ "analysts": {
+  "BABA": {
+   "actions": [],
+   "digest": [],
+   "debug": {
+    "yahooRows": 545,
+    "newestYahooTimestamp": "2026-10-12T16:16:03"
+   }
+  },
+  "CRCL": {
+   "actions": [],
+   "digest": [],
+   "debug": {
+    "yahooRows": 84,
+    "newestYahooTimestamp": "2026-11-05T22:40:19"
+   }
+  },
+  "ETHA": {
+   "actions": [],
+   "digest": [],
+   "debug": {
+    "yahooRows": 0,
+    "newestYahooTimestamp": null
+   }
+  },
+  "FUTU": {
+   "actions": [],
+   "digest": [],
+   "debug": {
+    "yahooRows": 49,
+    "newestYahooTimestamp": "2026-05-26T17:55:35"
+   }
+  },
+  "NVDA": {
+   "actions": [],
+   "digest": [],
+   "debug": {
+    "yahooRows": 950,
+    "newestYahooTimestamp": "2026-11-12T18:17:25"
+   }
+  },
+  "TIGR": {
+   "actions": [],
+   "digest": [],
+   "debug": {
+    "yahooRows": 9,
+    "newestYahooTimestamp": "2026-06-03T18:29:47"
+   }
+  },
+  "TSLA": {
+   "actions": [],
+   "digest": [],
+   "debug": {
+    "yahooRows": 974,
+    "newestYahooTimestamp": "2026-11-05T21:25:25"
+   }
+  },
+  "GOOG": {
+   "actions": [],
+   "digest": [],
+   "debug": {
+    "yahooRows": 708,
+    "newestYahooTimestamp": "2026-10-29T20:30:08"
+   }
+  },
+  "AVGO": {
+   "actions": [],
+   "digest": [],
+   "debug": {
+    "yahooRows": 635,
+    "newestYahooTimestamp": "2026-10-27T19:52:06"
+   }
+  }
+ },
+ "errors": [
+  "CoinDesk: HTTP 429"
+ ]
+}
