@@ -1,11 +1,11 @@
 {
  "mode": "recap",
  "reportDate": "2026-12-08",
- "generatedAt": "2026-12-08T17:05:49-05:00",
+ "generatedAt": "2026-12-08T17:39:44-05:00",
  "lookbackHours": 30,
  "note": "News items are feed headlines plus the publisher's own short summary only; article bodies were not read. Analyst data is from Yahoo Finance.",
  "complete": true,
- "final": false,
+ "final": true,
  "windowStart": "2026-12-07T16:00-05:00",
  "news": [
   {
@@ -228,6 +228,16 @@
      "marketWide": false
     },
     {
+     "title": "Opinion | Trump\u2019s Mystery Chip Policy",
+     "summary": "Behind the Nvidia mess is the president\u2019s chaotic quest for a detente with China.",
+     "url": "https://www.wsj.com/opinion/trumps-mystery-chip-policy-d0759bf4?mod=rss_Technology",
+     "published": "2026-12-08 5:14 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
      "title": "Opinion | C-Suites Don\u2019t Set the Laws",
      "summary": "Congressional lawmakers are the ones who should worry about China as an adversary.",
      "url": "https://www.wsj.com/opinion/c-suites-dont-set-the-laws-ae3321c3?mod=rss_Technology",
@@ -433,6 +443,50 @@
    "tier": 2,
    "items": [
     {
+     "title": "Micron is gearing up for a historic stock-buyback push, \u2018but nobody believes it,\u2019 analyst says",
+     "summary": "Micron could reach a higher valuation that could send shares up 80% in the next two years, according to Melius analyst Ben Reitzes.",
+     "url": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+     "published": "2026-12-08 5:26 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "A new batch of SpaceX shares will soon hit the market. Here\u2019s what to know about the next lockup expiration.",
+     "summary": "Hundreds of millions of SpaceX shares are set to be unlocked for trading on Tuesday, but the stock\u2019s decline may limit any selling, according to one analyst.",
+     "url": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
+     "published": "2026-12-08 5:24 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+     "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
+     "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+     "published": "2026-12-08 5:20 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+     "summary": "S&P 500\u2019s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
+     "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+     "published": "2026-12-08 5:16 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Investors are anxious ahead of the Federal Reserve\u2019s interest-rate decision. These charts show why.",
+     "summary": "Stocks rose on Tuesday, but a look under the hood shows why this bounce looks so tentative.",
+     "url": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
+     "published": "2026-12-08 5:06 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
      "title": "Has inflation peaked? This bond giant says yes.",
      "summary": "Pimco has made a bold contrarian call. Here\u2019s what investors need to consider.",
      "url": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
@@ -441,46 +495,10 @@
      "marketWide": true
     },
     {
-     "title": "Aside from tech, U.S. stocks are actually holding up this quarter",
-     "summary": "S&P 500\u2019s tech sector has plunged this quarter as scrutiny of Nvidia, chip smuggling and the AI trade grows",
-     "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-     "published": "2026-12-08 4:26 PM ET",
-     "tickers": [
-      "NVDA"
-     ],
-     "marketWide": false
-    },
-    {
      "title": "How to stop money anxiety from ruining your holidays \u2014 without ignoring your finances",
      "summary": "Even if your own financial house is in order, volatile swings in the stock market can sour your holiday mood.",
      "url": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
      "published": "2026-12-08 3:40 PM ET",
-     "tickers": [],
-     "marketWide": true
-    },
-    {
-     "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-     "summary": "The move comes as Silicon Valley, Wall Street and Washington, D.C., have been fixated for weeks on who may have violated U.S. export-control rules to provide China with access to restricted Nvidia chips.",
-     "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-     "published": "2026-12-08 2:56 PM ET",
-     "tickers": [
-      "NVDA"
-     ],
-     "marketWide": false
-    },
-    {
-     "title": "Tired of AI whiplash? Buy these 4 \u2018chokepoint\u2019 stocks instead, according to one fund manager.",
-     "summary": "From TSMC to two under-the-radar Japanese robotics companies, here is how one money manager is playing the physical AI buildout.",
-     "url": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-     "published": "2026-12-08 2:12 PM ET",
-     "tickers": [],
-     "marketWide": true
-    },
-    {
-     "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-     "summary": "The central bank has been struggling for several years to bring inflation back to its 2% annual target.",
-     "url": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
-     "published": "2026-12-08 1:44 PM ET",
      "tickers": [],
      "marketWide": true
     }
@@ -495,6 +513,32 @@
    "source": "Bloomberg Markets",
    "tier": 2,
    "items": [
+    {
+     "title": "BMO US President on 4Q, Fed Preview & Bank Outlook",
+     "summary": "BMO US President Aron Levine said the bank\u2019s U.S. business ended the year with solid momentum, including 7% year-over-year revenue growth, 5% commercial loan growth, higher core operating deposits and a 120-basis-point increase in ROE to 10.4%. He described commercial and industrial lending pipelines as more robust than a year earlier and broad across regions and industries, with clients consideri",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-08/bmo-us-president-on-4q-fed-preview-bank-outlook-video",
+     "published": "2026-12-08 5:28 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "Asian Stocks Face AI Volatility, Fed Rate Test: Markets Wrap",
+     "summary": "Asian stocks were poised to fall as renewed volatility in technology shares threatened to unsettle markets ahead of Nvidia Corp.\u2019s delayed quarterly financial filing and the Federal Reserve\u2019s interest-rate decision.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
+     "published": "2026-12-08 5:08 PM ET",
+     "tickers": [
+      "NVDA"
+     ],
+     "marketWide": false
+    },
+    {
+     "title": "Bond Traders Bet on Fed Hikes While Hedging Against a Pivot",
+     "summary": "Bond traders who are locked into a Federal Reserve interest-rate increase on Wednesday are also buying protection in case policymakers are eventually forced to backtrack. Swaps currently indicate near certainty that central bankers will raise their target rate by a quarter-point at Wednesday\u2019s policy announcement, with 72% odds for another hike next month. Tom Porcelli, Chief Economist at Wells Fa",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-08/traders-bet-on-fed-hikes-while-hedging-against-a-pivot-video",
+     "published": "2026-12-08 5:02 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
     {
      "title": "US Invites Oil Traders to Talk Boosting Mideast Energy Flows",
      "summary": "The US is inviting oil traders, Persian Gulf producers and global shipping companies to a meeting in London to discuss ideas for bolstering energy flows from the Middle East even as shipping is under near-daily attack around the Strait of Hormuz.",
@@ -554,38 +598,6 @@
      "published": "2026-12-07 6:30 PM ET",
      "tickers": [],
      "marketWide": true
-    },
-    {
-     "title": "Wells Fargo Investment Institute Sees Earnings Driving 2027 Stock Market Gains",
-     "summary": "Earnings growth will be the key driver of further equity market gains in 2027, according to Wells Fargo Investment Institute.",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-08/wells-fargo-investment-institute-sees-earnings-driving-2027-stock-market-gains",
-     "published": "2026-12-08 3:47 PM ET",
-     "tickers": [],
-     "marketWide": true
-    },
-    {
-     "title": "SEC Foreign Stock Manipulation Crackdown Cites More Brokers",
-     "summary": "A US crackdown on illicit stock trading widened on Tuesday with regulators taking aim at an array of broker-dealers, public companies and more than a dozen individuals.",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-08/sec-crackdown-on-foreign-stock-manipulation-cites-more-brokers",
-     "published": "2026-12-08 12:37 PM ET",
-     "tickers": [],
-     "marketWide": true
-    },
-    {
-     "title": "Latest Oil Market News and Analysis for Dec. 8",
-     "summary": "Oil swung as scant market participation limited buying appetite despite a fresh wave of attacks on vessels around the Persian Gulf.",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8",
-     "published": "2026-12-07 6:03 PM ET",
-     "tickers": [],
-     "marketWide": true
-    },
-    {
-     "title": "Australia in Grip of Stagflation-Like Forces, Testing RBA Policy",
-     "summary": "Australia is in the grip of a rare combination of accelerating inflation and rising unemployment, drawing comparisons with the stagflation that ravaged economies in the 1970s and highlighting the Reserve Bank\u2019s policy challenge heading into 2027.",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-08/australia-in-grip-of-stagflation-like-forces-testing-rba-policy",
-     "published": "2026-12-08 3:00 PM ET",
-     "tickers": [],
-     "marketWide": true
     }
    ]
   },
@@ -593,6 +605,14 @@
    "source": "Bloomberg Technology",
    "tier": 2,
    "items": [
+    {
+     "title": "Colliers\u2019 Solanki: The Mall Is Turning Into an Experience",
+     "summary": "Anjee Solanki, National Director of Retail Services at Colliers US, says the forecast for holiday spending growth of more than 4% year over year does not tell the full story: merchandise purchases are expected to rise about 1%, with inflation contributing to the increase. Although online shopping continues to grow, Solanki notes that two out of three retail dollars are spent in stores, where consu",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-08/colliers-solanki-malls-are-turning-into-an-experience-video",
+     "published": "2026-12-08 5:35 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
     {
      "title": "AI Shakes the Technology Protecting the World\u2019s Secrets",
      "summary": "The US-China Economic Security Review Commission warned that Chinese hacking groups are amassing Western files containing secrets protected with encryption technology, which they can't yet access but plan to decrypt in the \"near future\". Anthropic PBC and OpenAI discovered weaknesses in some current cryptography standards, prompting the NSA to issue an urgent warning for organizations to transitio",
@@ -706,14 +726,6 @@
      "summary": "Alex Thorn, head of firmwide research at Galaxy Digital, joins Scarlet Fu and Dushyant Shahrawat on \u201cBloomberg Crypto.\u201d Thorn is part of a group that aims to have a set of proposals together by the end of January that would better safeguard Bitcoin against threats from post-quantum artificial intelligence. (Source: Bloomberg)",
      "url": "https://www.bloomberg.com/news/videos/2026-12-08/people-will-be-shocked-at-bitcoin-upgrade-speed-thorn-video",
      "published": "2026-12-08 3:00 PM ET",
-     "tickers": [],
-     "marketWide": true
-    },
-    {
-     "title": "Galaxy Digital Joins BlackRock, Others To Defend Bitcoin",
-     "summary": "Alex Thorn, head of firmwide research at Galaxy Digital, joins Scarlet Fu and Dushyant Shahrawat on \u201cBloomberg Crypto.\u201d A coalition that includes some of the biggest names in digital assets and traditional finance is backing an effort by top Bitcoin developers to make its underlying code much safer. (Source: Bloomberg)",
-     "url": "https://www.bloomberg.com/news/videos/2026-12-08/galaxy-digital-joins-blackrock-others-to-defend-bitcoin-video",
-     "published": "2026-12-08 2:50 PM ET",
      "tickers": [],
      "marketWide": true
     }
@@ -1190,14 +1202,6 @@
      "published": "2026-12-08 3:45 AM ET",
      "tickers": [],
      "marketWide": true
-    },
-    {
-     "title": "China debuts next-gen stealth fighter Tianshan engine at Zhuhai air show",
-     "summary": "China has displayed the most powerful engine for its advanced stealth fighter jets for the first time at a flagship air show. The Tianshan engine stands centre stage in the exhibit space for Aero Engine Corporation of China (AECC) at this week\u2019s Zhuhai air show, an event held every two years. Its visually striking, silver-grey frame represents the country\u2019s latest and one of the most powerful engi",
-     "url": "https://www.scmp.com/news/china/military/article/3377265/china-debuts-next-gen-stealth-fighter-tianshan-engine-zhuhai-air-show",
-     "published": "2026-12-08 3:07 AM ET",
-     "tickers": [],
-     "marketWide": true
     }
    ]
   },
@@ -1205,6 +1209,14 @@
    "source": "The Block",
    "tier": 2,
    "items": [
+    {
+     "title": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
+     "summary": "Strategy CEO told Mizuho a Bitcoin quantum fix could be agreed in weeks, but migrating exchanges and wallets may take until Q2 2027 at best.",
+     "url": "https://www.theblock.co/news/markets/2026-12-08-strategy-bitcoin-quantum-upgrade-migration-2027-mizuho-451618",
+     "published": "2026-12-08 5:16 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
     {
      "title": "Circle defeats medtech company\u2019s bid to recover $1 million in USDC lost to a typo",
      "summary": "The USDC remains untouched at an Ethereum address that CelaCare claims nobody controls.",
@@ -1313,14 +1325,6 @@
      "summary": "The NYT report said the severity of the flaw had not been determined, while some sources said it posed a practical threat.",
      "url": "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185",
      "published": "2026-12-08 12:13 AM ET",
-     "tickers": [],
-     "marketWide": true
-    },
-    {
-     "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
-     "summary": "The design would be built around the SHRINCS signature scheme, with the P-521 elliptic curve as an option to ease adoption.",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
-     "published": "2026-12-08 12:11 AM ET",
      "tickers": [],
      "marketWide": true
     }
