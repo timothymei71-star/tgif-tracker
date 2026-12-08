@@ -219,43 +219,55 @@
   "morning": {
     "label": "Morning Brief",
     "populated": true,
-    "reportDate": "December 7, 2026",
-    "periodStart": "Fri, Dec 4, 2026, 4:00 PM ET (market close)",
-    "periodEnd": "Mon, Dec 7, 2026, 7:52 AM ET",
-    "lastUpdated": "Mon, Dec 7, 2026, 7:53 AM ET",
-    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary or visible opening lines. Based on the final news and filings snapshot (7:52 AM ET). No analyst actions were found for the holdings in this window. Weekend rolled up from Friday's close.",
+    "reportDate": "December 8, 2026",
+    "periodStart": "Mon, Dec 7, 2026, 4:00 PM ET (market close)",
+    "periodEnd": "Tue, Dec 8, 2026, 7:51 AM ET",
+    "lastUpdated": "Tue, Dec 8, 2026, 7:58 AM ET",
+    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:51 AM ET); the CoinDesk feed failed. No analyst actions were found for the holdings in this window.",
     "revisions": [],
     "market": {
       "driver": {
-        "text": "Concerns around Nvidia are the main pre-market driver. FT reported Nvidia shares fell in pre-market trading after the chipmaker delayed its quarterly report, putting pressure on tech stocks in the first extended pre-market session for Wall Street exchanges, which began overnight trading on Dec. 6. Bloomberg reported emerging-market equities fell for a second day as the Nvidia concerns triggered a selloff in Taiwanese technology shares. WSJ reported Treasury yields were stable to marginally higher ahead of the Federal Reserve's Wednesday decision, with an interest-rate hike anticipated.",
-        "sourceName": "Financial Times",
-        "sourceUrl": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
-        "pubTime": "Dec 7, 2026, 7:39 AM ET",
+        "text": "Bloomberg reported US equity futures rose as Nvidia extended its rebound from a four-day selloff, while President Trump threatened to cut off aid to Ukraine and relocate US troops from overseas if lawmakers fail to reach a spending deal and avert a government shutdown. WSJ reported investors cautiously returned to the artificial-intelligence trade during a lull in catalysts ahead of market-moving events later this week.",
+        "sourceName": "Bloomberg",
+        "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-brief-12-08-2026-video",
+        "pubTime": "Dec 8, 2026, 7:26 AM ET",
         "sourceDepth": "headline"
       },
       "cryptoDriver": {
-        "text": "WSJ reported bitcoin recovered after OpenAI and Anthropic sought to ease concerns over newly discovered weaknesses in cryptography that have rattled digital-asset markets.",
-        "sourceName": "WSJ",
-        "sourceUrl": "https://www.wsj.com/finance/investing/bitcoin-rallies-as-ai-companies-seek-to-ease-encryption-fears-e383ba55?mod=rss_markets_main"
+        "text": "The Block reported Bitcoin developers detailed a post-quantum upgrade design as large industry firms pledged support for security efforts.",
+        "sourceName": "The Block",
+        "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186"
       },
       "calendar": [
         {
-          "time": "Wed, Dec 9",
-          "text": "Federal Reserve policy decision; WSJ reported markets anticipate an interest-rate hike.",
-          "sourceName": "WSJ",
-          "sourceUrl": "https://www.wsj.com/economy/trade/u-s-treasury-yields-edge-up-feds-wednesday-policy-decision-awaited-13fb2e21?mod=rss_markets_main"
+          "time": "Tue, Dec 8, 8:30 AM ET",
+          "text": "BLS releases revised Productivity and Costs for the third quarter.",
+          "sourceName": "BLS",
+          "sourceUrl": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
         },
         {
           "time": "Wed, Dec 9",
-          "text": "Nvidia faces a deadline to file its delayed quarterly financial statement.",
+          "text": "Federal Reserve interest-rate decision.",
           "sourceName": "Bloomberg",
-          "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-huang-to-face-more-questions-as-crisis-deepens-video"
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-08/copper-climbs-after-two-day-drop-ahead-of-fed-decision-on-rates"
         },
         {
-          "time": "Thu, Dec 10",
-          "text": "Nvidia CEO Jensen Huang is scheduled for a classified session with the House Intelligence Committee.",
-          "sourceName": "Bloomberg",
-          "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-huang-to-face-more-questions-as-crisis-deepens-video"
+          "time": "Wed, Dec 9, after the close",
+          "text": "Broadcom reports fiscal fourth-quarter and full-year 2026 results; conference call at 5:00 PM ET.",
+          "sourceName": "Broadcom",
+          "sourceUrl": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026"
+        },
+        {
+          "time": "Wed, Dec 9",
+          "text": "Extended deadline for Nvidia to file its delayed 10-Q.",
+          "sourceName": "MarketWatch",
+          "sourceUrl": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories"
+        },
+        {
+          "time": "Thu, Dec 10, 8:30 AM ET",
+          "text": "BLS releases the Consumer Price Index for November.",
+          "sourceName": "BLS",
+          "sourceUrl": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
         }
       ]
     },
@@ -277,18 +289,9 @@
       {
         "ticker": "ETHA",
         "name": "iShares Ethereum Trust ETF",
-        "status": "updated",
-        "items": [
-          {
-            "type": "news",
-            "headline": "The Block: Ethereum Foundation says widely used cryptography is weak",
-            "summary": "The Block reported the Ethereum Foundation said widely used cryptography is weak and urged Tornado Cash users to withdraw funds over the coming weeks, but said regular ETH holders don't need to do anything. Written from the headline and the publisher's summary only.",
-            "sourceName": "The Block",
-            "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
-            "pubTime": "Dec 6, 2026, 12:14 PM ET",
-            "sourceDepth": "headline"
-          }
-        ]
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
       },
       {
         "ticker": "FUTU",
@@ -304,29 +307,38 @@
         "items": [
           {
             "type": "news",
-            "headline": "WSJ: Nvidia delays quarterly report, cites material weaknesses in internal controls",
-            "summary": "WSJ reported Nvidia delayed its quarterly report. The company said failures in the reporting of executives' relationships mean past audit reports can't be relied upon. Written from the headline and the publisher's summary only.",
-            "sourceName": "WSJ",
-            "sourceUrl": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main",
-            "pubTime": "Dec 4, 2026, 8:19 PM ET",
+            "headline": "Bloomberg: Nvidia lawyer's testimony conflicts with Huang's answers",
+            "summary": "Bloomberg reported General Counsel Tim Teter's sworn testimony to lawmakers last Wednesday conflicts sharply with CEO Jensen Huang's responses a day earlier. Bloomberg said Huang answered \"I don't know\" or \"I don't recall\" 260 times, while Teter pointed to Huang's command of a range of information. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-08/nvidia-lawyer-testimony-counters-huang-s-memory-failures-video",
+            "pubTime": "Dec 8, 2026, 6:54 AM ET",
             "sourceDepth": "headline"
           },
           {
             "type": "news",
-            "headline": "Bloomberg: Huang returns to Washington; Nvidia faces Wednesday filing deadline",
-            "summary": "Bloomberg reported CEO Jensen Huang will appear in a classified session with the House Intelligence Committee on Thursday, and that Nvidia faces a Wednesday deadline to file a delayed quarterly financial statement. Written from the headline and the publisher's summary only.",
+            "headline": "Bloomberg: Nvidia gave China assurances to win approval for Mellanox deal",
+            "summary": "Bloomberg reported Teter told lawmakers Nvidia secured China's regulatory approval to acquire Mellanox Technologies in 2020 by promising not to move any of the Israel-based company's resources to the US. Written from the headline and the publisher's summary only.",
             "sourceName": "Bloomberg",
-            "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-07/nvidia-s-huang-to-face-more-questions-as-crisis-deepens-video",
-            "pubTime": "Dec 7, 2026, 6:49 AM ET",
+            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-gave-china-assurances-to-win-approval-to-buy-israeli-firm",
+            "pubTime": "Dec 7, 2026, 6:44 PM ET",
             "sourceDepth": "headline"
           },
           {
             "type": "news",
-            "headline": "Bloomberg: Huang admits 'leakages' of banned chips to China have occurred",
-            "summary": "Bloomberg's newsletter headline says Nvidia is feeling pressure to take chip compliance seriously, with Huang admitting leakages of banned chips to China have occurred. Written from the headline and the publisher's summary only.",
+            "headline": "Bloomberg: Vance defends his role in Huang's reinstatement",
+            "summary": "Bloomberg reported Vice President JD Vance defended his role in helping Jensen Huang return to Nvidia amid national security concerns, saying the CEO was not the target of a federal probe. Written from the headline and the publisher's summary only.",
             "sourceName": "Bloomberg",
-            "sourceUrl": "https://www.bloomberg.com/news/newsletters/2026-12-07/nvidia-feels-heat-to-take-chip-compliance-seriously",
-            "pubTime": "Dec 7, 2026, 7:02 AM ET",
+            "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-07/vance-defends-his-role-in-huang-reinstatement-video",
+            "pubTime": "Dec 7, 2026, 5:32 PM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "Bloomberg: Nvidia board asked top lawyer if he would resign when Huang came back",
+            "summary": "Bloomberg reported Nvidia asked its top lawyer whether he would resign if the company moved to reinstate Jensen Huang as chief executive officer, suggesting it was concerned about fallout from the decision. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back",
+            "pubTime": "Dec 7, 2026, 4:42 PM ET",
             "sourceDepth": "headline"
           }
         ]
@@ -344,13 +356,31 @@
         "status": "updated",
         "items": [
           {
-            "type": "filing",
-            "headline": "Tesla and SpaceX end merger discussions",
-            "summary": "In an 8-K (Item 8.01), Tesla said the special committees of Tesla and SpaceX had been negotiating a potential business combination but were unable to reach agreement on terms, including valuation. The companies have terminated discussions, the Tesla Special Committee has been dissolved and its advisors' engagements have been terminated.",
-            "sourceName": "SEC filing (8-K)",
-            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm",
-            "pubTime": "Dec 7, 2026, 6:45 AM ET",
-            "sourceDepth": "full"
+            "type": "news",
+            "headline": "WSJ: Valuation hurdle sank the Tesla-SpaceX merger at the 11th hour",
+            "summary": "WSJ reported a valuation hurdle torpedoed the merger late in the process, and that many investors had seen a deal as a foregone conclusion until the companies announced talks were off. Written from the headline and the publisher's summary only.",
+            "sourceName": "WSJ",
+            "sourceUrl": "https://www.wsj.com/business/deals/a-valuation-hurdle-torpedoed-the-tesla-spacex-merger-at-the-11th-hour-9f34f42c?mod=pls_whats_news_us_business_f",
+            "pubTime": "Dec 7, 2026, 9:00 PM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "WSJ: Why the Tesla-SpaceX tie-up unraveled, and why it could still happen",
+            "summary": "WSJ's headline says it explains why Musk's Tesla-SpaceX tie-up unraveled and why it could still happen. Written from the headline and the publisher's summary only.",
+            "sourceName": "WSJ",
+            "sourceUrl": "https://www.wsj.com/world/why-musks-tesla-spacex-tie-up-unraveledand-why-it-could-still-happen-f5fbe594?mod=rss_markets_main",
+            "pubTime": "Dec 8, 2026, 6:01 AM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "WSJ: SpaceX, Tesla call off merger talks",
+            "summary": "WSJ reported the Elon Musk-run companies had been working for weeks on a potential combination but were unable to agree on price and other terms. Written from the headline and the publisher's summary only.",
+            "sourceName": "WSJ",
+            "sourceUrl": "https://www.wsj.com/business/spacex-tesla-stop-merger-talks-d258a995?mod=rss_Technology",
+            "pubTime": "Dec 7, 2026, 5:53 PM ET",
+            "sourceDepth": "headline"
           }
         ]
       },
@@ -361,11 +391,11 @@
         "items": [
           {
             "type": "news",
-            "headline": "WSJ: Alphabet's Wing expands drone-delivery partnership with DoorDash",
-            "summary": "WSJ reported Alphabet's Wing drone-delivery service is expanding its partnership with DoorDash, as the companies compete in an intensifying race to deliver food, groceries and other items in ever-shorter times. Written from the headline and the publisher's summary only.",
-            "sourceName": "WSJ",
-            "sourceUrl": "https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3?mod=rss_Technology",
-            "pubTime": "Dec 7, 2026, 6:00 AM ET",
+            "headline": "Bloomberg: UK social media ban for under-16s, including YouTube, to start in May",
+            "summary": "Bloomberg reported UK children under 16 will be banned from popular social media services including YouTube and Instagram starting in May, among the world's toughest limits on the platforms. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-07/uk-to-kick-off-one-of-world-s-strictest-social-media-bans-in-may",
+            "pubTime": "Dec 7, 2026, 5:30 PM ET",
             "sourceDepth": "headline"
           }
         ]
