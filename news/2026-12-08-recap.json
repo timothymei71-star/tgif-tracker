@@ -1,7 +1,7 @@
 {
  "mode": "recap",
  "reportDate": "2026-12-08",
- "generatedAt": "2026-12-08T17:39:44-05:00",
+ "generatedAt": "2026-12-08T18:08:35-05:00",
  "lookbackHours": 30,
  "note": "News items are feed headlines plus the publisher's own short summary only; article bodies were not read. Analyst data is from Yahoo Finance.",
  "complete": true,
@@ -155,14 +155,6 @@
      "marketWide": true
     },
     {
-     "title": "Sterling Likely to Hold Steady Ahead of Fed Rate Decision",
-     "summary": "The dollar treaded water as investors awaited the Federal Reserve\u2019s next interest-rate decision. Sterling also held relatively steady.",
-     "url": "https://www.wsj.com/finance/currencies/aussie-dollar-down-but-not-out-as-rba-looms-f47bd335?mod=rss_markets_main",
-     "published": "2026-12-08 3:09 PM ET",
-     "tickers": [],
-     "marketWide": true
-    },
-    {
      "title": "IRS Pays More Than $310 Million in Largest-Ever Whistleblower Award",
      "summary": "Information about an offshore tax-dodging scheme used by a wealthy individual aided an investigation that yielded more than $1 billion in federal revenue.",
      "url": "https://www.wsj.com/politics/policy/irs-pays-more-than-310-million-in-largest-ever-whistleblower-award-5754aad4?mod=rss_markets_main",
@@ -191,7 +183,7 @@
      "title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
      "summary": "Charges are first chip-smuggling prosecution since Jensen Huang\u2019s affair with Alice Huang became public.",
      "url": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_Technology",
-     "published": "2026-12-08 2:57 PM ET",
+     "published": "2026-12-08 5:46 PM ET",
      "tickers": [
       "NVDA"
      ],
@@ -265,7 +257,7 @@
      "title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
      "summary": "Charges are first chip-smuggling prosecution since Jensen Huang\u2019s affair with Alice Huang became public.",
      "url": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=pls_whats_news_us_business_f",
-     "published": "2026-12-08 2:57 PM ET",
+     "published": "2026-12-08 5:46 PM ET",
      "tickers": [
       "NVDA"
      ],
@@ -514,6 +506,14 @@
    "tier": 2,
    "items": [
     {
+     "title": "Jen Warns AI Puts China on Path Toward $3 Trillion Trade Surplus",
+     "summary": "The ongoing artificial intelligence frenzy could help China dominate the global economy alongside with the US, but that may also push Beijing\u2019s trade surplus \u2014 already a source of trade tensions \u2014 to nearly $3 trillion.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/jen-warns-ai-puts-china-on-path-toward-3-trillion-trade-surplus",
+     "published": "2026-12-08 5:40 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
      "title": "BMO US President on 4Q, Fed Preview & Bank Outlook",
      "summary": "BMO US President Aron Levine said the bank\u2019s U.S. business ended the year with solid momentum, including 7% year-over-year revenue growth, 5% commercial loan growth, higher core operating deposits and a 120-basis-point increase in ROE to 10.4%. He described commercial and industrial lending pipelines as more robust than a year earlier and broad across regions and industries, with clients consideri",
      "url": "https://www.bloomberg.com/news/videos/2026-12-08/bmo-us-president-on-4q-fed-preview-bank-outlook-video",
@@ -590,14 +590,6 @@
       "NVDA"
      ],
      "marketWide": false
-    },
-    {
-     "title": "Gold Wavers as Focus Turns to Federal Reserve\u2019s Path for Rates",
-     "summary": "Gold fluctuated as investors assessed the prospect of US interest-rate hikes ahead of the Federal Reserve\u2019s final policy meeting of the year.",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path",
-     "published": "2026-12-07 6:30 PM ET",
-     "tickers": [],
-     "marketWide": true
     }
    ]
   },
@@ -610,6 +602,14 @@
      "summary": "Anjee Solanki, National Director of Retail Services at Colliers US, says the forecast for holiday spending growth of more than 4% year over year does not tell the full story: merchandise purchases are expected to rise about 1%, with inflation contributing to the increase. Although online shopping continues to grow, Solanki notes that two out of three retail dollars are spent in stores, where consu",
      "url": "https://www.bloomberg.com/news/videos/2026-12-08/colliers-solanki-malls-are-turning-into-an-experience-video",
      "published": "2026-12-08 5:35 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
+     "title": "AI Demand to Drive Double-Digit Asia Bond Sale Growth, Banks Say",
+     "summary": "Soaring demand for AI computing capacity will spur more global bond sales by Asia-Pacific issuers next year, even as borrowers navigate tighter US chip rules and volatile markets, bankers say.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/ai-demand-to-drive-double-digit-asia-bond-sale-growth-banks-say",
+     "published": "2026-12-08 5:30 PM ET",
      "tickers": [],
      "marketWide": true
     },
@@ -712,22 +712,6 @@
      "published": "2026-12-08 3:04 PM ET",
      "tickers": [],
      "marketWide": true
-    },
-    {
-     "title": "Regulator to Speed up Cryptography Standards for Canada\u2019s Banks",
-     "summary": "Canada\u2019s banking regulator will require financial firms to improve cryptography protections more quickly, after urgent warnings from artificial intelligence firms and national security bodies that AI models are getting closer to cracking the encryption that protects personal data.",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-08/regulator-to-speed-up-cryptography-standards-for-canada-s-banks",
-     "published": "2026-12-08 3:01 PM ET",
-     "tickers": [],
-     "marketWide": true
-    },
-    {
-     "title": "People Will Be \u201cShocked\u201d At Bitcoin Upgrade Speed: Thorn",
-     "summary": "Alex Thorn, head of firmwide research at Galaxy Digital, joins Scarlet Fu and Dushyant Shahrawat on \u201cBloomberg Crypto.\u201d Thorn is part of a group that aims to have a set of proposals together by the end of January that would better safeguard Bitcoin against threats from post-quantum artificial intelligence. (Source: Bloomberg)",
-     "url": "https://www.bloomberg.com/news/videos/2026-12-08/people-will-be-shocked-at-bitcoin-upgrade-speed-thorn-video",
-     "published": "2026-12-08 3:00 PM ET",
-     "tickers": [],
-     "marketWide": true
     }
    ]
   },
@@ -744,14 +728,6 @@
       "NVDA"
      ],
      "marketWide": false
-    },
-    {
-     "title": "US diesel prices expected to remain elevated in 2027 as Iran war reverberates",
-     "summary": "Fuel costs remain more than 25% above prewar levels as the nation struggles to contain inflation",
-     "url": "https://www.ft.com/content/f060f5eb-465c-4a1e-b752-f9dde645e8d2?syn-25a6b1a6=1",
-     "published": "2026-12-08 4:41 PM ET",
-     "tickers": [],
-     "marketWide": true
     }
    ]
   },
@@ -873,6 +849,14 @@
    "source": "South China Morning Post (Business)",
    "tier": 2,
    "items": [
+    {
+     "title": "As crypto sees poor performance this year, top investors remain split over bitcoin",
+     "summary": "Cryptocurrencies have become one of this year\u2019s worst-performing asset classes amid concerns over AI\u2019s threat to encryption, hitting Hong Kong\u2019s growing digital-asset investor base as market heavyweights remain divided over bitcoin\u2019s future. Bitcoin, the world\u2019s largest crypto token, is down more than 45 per cent since the beginning of this year, hovering at around US$47,800 on Tuesday after plung",
+     "url": "https://www.scmp.com/business/cryptocurrency/article/3377278/crypto-sees-poor-performance-year-top-investors-remain-split-over-bitcoin",
+     "published": "2026-12-08 6:00 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
     {
      "title": "Spending arms race: China\u2019s US$5tr industrial push spurs US, global rivals to \u2018run faster\u2019",
      "summary": "China is fuelling a global \u201cindustrial policy spending arms race\u201d as its outlays to bolster industrial development continue to outpace those of every other economy, reaching as much as US$5 trillion between 2019 and 2024, or five times the US total over the same period, according to a new report. Faced with the full-speed spending push, the US and other countries were scaling up their own support ",
