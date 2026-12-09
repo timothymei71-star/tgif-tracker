@@ -1,0 +1,73 @@
+{
+ "mode": "recap",
+ "reportDate": "2026-12-09",
+ "generatedAt": "2026-12-09T18:07:56-05:00",
+ "lookbackHours": 30,
+ "final": true,
+ "source": "SEC EDGAR",
+ "entities": {
+  "BABA": "Alibaba Group Holding Ltd",
+  "CRCL": "Circle Internet Group, Inc.",
+  "ETHA": "iShares Ethereum Trust ETF",
+  "FUTU": "Futu Holdings Ltd",
+  "NVDA": "NVIDIA CORP",
+  "TIGR": "UP Fintech Holding Ltd",
+  "TSLA": "Tesla, Inc.",
+  "GOOG": "Alphabet Inc.",
+  "AVGO": "Broadcom Inc."
+ },
+ "filings": {
+  "BABA": [],
+  "CRCL": [],
+  "ETHA": [],
+  "FUTU": [],
+  "NVDA": [
+   {
+    "form": "10-Q",
+    "filed": "2026-12-09",
+    "acceptedET": "2026-12-09 4:41 PM ET",
+    "items": "",
+    "description": "10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+    "indexUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/0001045810-26-000101-index.htm"
+   },
+   {
+    "form": "8-K",
+    "filed": "2026-12-09",
+    "acceptedET": "2026-12-09 4:39 PM ET",
+    "items": "5.02",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+    "indexUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100-index.htm",
+    "textFiles": [
+     "filings/text/2026-12-09/NVDA-8-K-000104581026000100-0.txt"
+    ],
+    "excerpt": "nvda-20261207 0001045810 false 0001045810 2026-12-07 2026-12-07 UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, DC 20549 ______________ FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 7, 2026 NVIDIA CORP ORATION (Exact name of registrant as specified in its charter) Delaware 0-23985 94-3177549 (State or other jurisdiction (Commission (IRS Employer of incorporation) File Number) Identification No.) 2788 San Tomas Expressway , Santa Clara , CA 95051 (Address of principal executive offices) (Zip Code) Registrant\u2019s telephone number, including area code: ( 408 ) 486-2000 Not Applicable (Former name or former address, if changed since last report) Check the appropriate box below if the Form 8-K filing is intended to simultaneously satisfy the filing obligation of the registrant under any of the following provisions: \u2610 Written communications pursuant to Rule 425 under the Securities Act (17 CFR 230.425) \u2610 Soliciting material pursuant to Rule 14a-12 under the Exchange Act (17 CFR 240.14a-12) \u2610 Pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act (17 CFR 240.14d-2(b)) \u2610 Pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act (17 CFR 240.13e-4(c)) Securities registered pursuant to Section 12(b) of the Act: Title of each class Trading Symbol(s) Name of each exchange on which registered Common Stock, $0.001 par value per share NVDA The Nasdaq Global Select Market Indicate by check mark whether the registrant is an emerging growth company as defined in Rule 405 of the Securities Act of 1933 (\u00a7230.405 of this chapter) or Rule 12b-2 of the Securities Exchange Act of 1934 (\u00a7240.12b-2 of this chapter). Emerging Growth Company \u2610 If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. \u2610 Item 5.02. Departure of Directors or Certain Officers; Election of Directors; Appointment of Certain Officers; Compensatory Arrangements of Certain Officers. (e) On December 7, 2026, the Compensation Committee, or the Committee, of the Board of Directors of NVIDIA Corporation, or the Company, approved certain compensation changes for the Company\u2019s executive officers, as described below. Chief Executive Officer Compensation Jen-Hsun Huang, the Company\u2019s President and Chief Executive Officer, resigned on November 11, 2026 due to his violations of the Company\u2019s Code of Conduct and Conflict of Interest Policy. Upon his resignation, Mr. Huang forfeited all equity awards that were unvested, valued at approximately $189 million based on the Company\u2019s closing stock price on November 11, 2026, assuming maximum achievement of associated corporate performance goals. After Mr. Huang\u2019s reinstatement as the Company\u2019s President and Chief Executive Officer, the Committee determined, and Mr. Huang agreed, to reduce his annual base salary to $1 (after deductions for amounts necessary to cover employee benefit contributions), and that he will not participate in any cash incentive plan, through the end of the Company\u2019s fiscal year 2028, or Fiscal 2028, nor receive any new equity awards during the Fiscal 2028 annual executive compensation process expected in March 2027. Other Executive Officer Retention Awards The Committee approved the grant, effective December 8, 2026, of retention awards of restricted stock units, or RSUs, under the Company\u2019s Amended and Restated 2007 Equity Incentive Plan, or the Plan, to each executive officer set forth below, vesting quarterly over a two-year period, subject to the executive officer\u2019s continuous service to the Company through each applicable vesting date. The awards are intended to support leadership team continuity and consistent execution of the Company\u2019s strategic and operating pri",
+    "textChars": 5222
+   }
+  ],
+  "TIGR": [],
+  "TSLA": [],
+  "GOOG": [],
+  "AVGO": [
+   {
+    "form": "8-K",
+    "filed": "2026-12-09",
+    "acceptedET": "2026-12-09 4:17 PM ET",
+    "items": "2.02,8.01,9.01",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+    "indexUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/0001730168-26-000089-index.htm",
+    "exhibitUrls": [
+     "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+    ],
+    "textFiles": [
+     "filings/text/2026-12-09/AVGO-8-K-000173016826000089-0.txt"
+    ],
+    "excerpt": "EX-99.1 2 avgo-11012026x8kxex99.htm EX-99.1 Document Exhibit 99.1 Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend \u2022 Revenue of $35.4 billion for the fourth quarter, up 97 percent from the prior year period \u2022 GAAP operating income of $19.4 billion for the fourth quarter; Non-GAAP operating income of $23.6 billion for the fourth quarter \u2022 GAAP diluted EPS of $3.22 for the fourth quarter; Non-GAAP diluted EPS of $3.91 for the fourth quarter \u2022 Cash from operations of $14.3 billion for the fourth quarter, less capital expenditures of $0.9 billion, resulted in $13.3 billion of free cash flow, or 38 percent of revenue \u2022 Quarterly common stock dividend increased by 11 percent from the prior quarter to $0.72 per share \u2022 First quarter fiscal year 2027 revenue guidance of approximately $38.7 billion, an increase of 100 percent from the prior year period \u2022 First quarter fiscal year 2027 Non-GAAP operating income guidance of approximately 66 percent of projected revenue (1) PALO ALTO, Calif. \u2013 December 9, 2026 \u2013 Broadcom Inc. (Nasdaq: AVGO), a global technology leader that designs, develops and supplies semiconductor and infrastructure software solutions, today reported financial results for its fourth quarter and fiscal year ended November 1, 2026, provided guidance for its first quarter of fiscal year 2027 and announced its quarterly dividend. \u201cThe fundamentals of our AI business continue to be strong. In Q4, AI semiconductor revenue of $22.3 billion increased 245% year-over-year,\u201d said Hock Tan, President and CEO of Broadcom Inc. \u201cThe robust growth continues in Q1 2027, and we expect AI semiconductor revenue of $26.0 billion.\u201d \u201cBroadcom achieved record revenue and operating profit in Q4. Consolidated revenue grew 97% year-over-year to $35.4 billion, and non-GAAP EPS grew 100% year-over-year to $3.91,\u201d said Amie Thuener, CFO of Broadcom Inc. \u201cWe expect Q1 2027 consolidated revenue of $38.7 billion, an increase of 100% year-over-year, and we expect to maintain our non-GAAP operating margin at 66%.\u201d ________________________________ (1) The Company is not readily able to provide a reconciliation of projected non-GAAP financial measures presented to the relevant projected GAAP measures without unreasonable effort. 1 Fourth Quarter Fiscal Year 2026 Financial Highlights GAAP Non-GAAP (Dollars in millions, except per share data) Q4 26 Q4 25 Change Q4 26 Q4 25 Change Revenue $ 35,442 $ 18,015 +97 % $ 35,442 $ 18,015 +97 % Operating income $ 19,436 $ 7,508 +159 % $ 23,551 $ 11,921 +98 % Net income $ 15,719 $ 8,518 +85 % $ 19,272 $ 9,714 +98 % Earnings per common share - diluted $ 3.22 $ 1.74 +85 % $ 3.91 $ 1.95 +101 % (Dollars in millions) Q4 26 Q4 25 Change Cash flow from operations $ 14,289 $ 7,703 +85 % Free cash flow $ 13,344 $ 7,466 +79 % Revenue by segment (Dollars in millions) Q4 26 Q4 25 Change Semiconductor solutions $ 26,534 75 % $ 11,072 61 % +140 % Infrastructure software 8,908 25 6,943 39 +28 % Total revenue $ 35,442 100 % $ 18,015 100 % The Company\u2019s cash and cash equivalents at the end of the fiscal quarter were $28.6 billion, compared to $24.0 billion at the end of the prior fiscal quarter. During the fourth fiscal quarter, the Company generated $14.3 billion in cash from operations and spent $0.9 billion on capital expenditures, resulting in $13.3 billion of free cash flow. On September 30, 2026, the Company paid a cash dividend of $0.65 per share, totaling $3.1 billion. The differences between the Company\u2019s GAAP and non-GAAP results are described generally under \u201cNon-GAAP Financial Measures\u201d below and presented in detail in the financial reconciliation tables attached to this release. Fiscal Year 2026 Financial Highlights GAAP Non-GAAP (Dollars in millions, except per share data) FY 26 FY 25 Change FY 26 FY 25 Change Revenue $ 106,531 $ 63,887 +67 % $ 106,531 $ 63,887 +67 % Operating income $ 54,742 $ 25,484 +115 % $ 71,400 $ 41,997 +70 % Net income $ 45,466 $ 23,126 +97 % $ 5",
+    "textChars": 24170
+   }
+  ]
+ },
+ "errors": []
+}
