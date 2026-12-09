@@ -1,0 +1,221 @@
+{
+ "label": "Daily Recap",
+ "populated": true,
+ "reportDate": "December 9, 2026",
+ "periodStart": "Tue, Dec 8, 2026, 4:00 PM ET (market close)",
+ "periodEnd": "Wed, Dec 9, 2026, 4:00 PM ET (market close)",
+ "lastUpdated": "Wed, Dec 9, 2026, 6:11 PM ET",
+ "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Some stories published shortly after the 4:00 PM close are included, among them Broadcom's results and Nvidia's quarterly filing. Based on the final news and filings snapshot (6:08 PM ET); the CoinDesk feed failed. The text of Nvidia's 10-Q was not available, so its contents are as reported by news outlets. No analyst actions were found for the holdings in this window.",
+ "revisions": [],
+ "market": {
+  "driver": {
+   "text": "Bloomberg reported Federal Reserve officials voted unanimously to raise interest rates by a quarter percentage point and signaled more hikes are likely next year to combat persistent inflation, despite President Trump's calls for lower borrowing costs. WSJ reported U.S. stocks finished more or less flat after the decision.",
+   "sourceName": "Bloomberg",
+   "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-09/fed-raises-interest-rates-signals-more-hikes-on-the-way-video",
+   "pubTime": "Dec 9, 2026, 5:30 PM ET",
+   "sourceDepth": "headline"
+  },
+  "cryptoDriver": {
+   "text": "The Block reported bitcoin and ether walked back gains after the Fed's rate increase. It earlier reported US spot bitcoin ETFs drew $418 million, the biggest daily inflow in over a month, led by Fidelity's and BlackRock's ETFs.",
+   "sourceName": "The Block",
+   "sourceUrl": "https://www.theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807"
+  },
+  "calendar": []
+ },
+ "tickers": [
+  {
+   "ticker": "BABA",
+   "name": "Alibaba Group Holding Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "CRCL",
+   "name": "Circle Internet Group, Inc.",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "The Block: Circle defeats medtech company's bid to recover $1 million in USDC lost to a typo",
+     "summary": "The Block reported the USDC remains untouched at an Ethereum address that CelaCare claims nobody controls. Circle shares closed up 5.08%. Written from the headline and the publisher's summary only.",
+     "sourceName": "The Block",
+     "sourceUrl": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+     "pubTime": "Dec 8, 2026, 5:04 PM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  },
+  {
+   "ticker": "ETHA",
+   "name": "iShares Ethereum Trust ETF",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "FUTU",
+   "name": "Futu Holdings Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corp",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "Bloomberg: Nvidia files delayed 10-Q and warns of potentially 'material' fines",
+     "summary": "Nvidia filed its delayed quarterly report on the final deadline day. Bloomberg reported the company warned it faces potentially \"material\" fines tied to Taiwan deliveries of chips to one unidentified customer, saying it is \"reasonably possible\" the US government finds export-restriction violations. Nvidia shares closed up 2.28% before the filing arrived after the close. Written from the headline and the publisher's summary only.",
+     "sourceName": "Bloomberg",
+     "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
+     "pubTime": "Dec 9, 2026, 4:44 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "8-K: Huang's base salary cut to $1; retention awards for other executives",
+     "summary": "Nvidia said CEO Jensen Huang resigned on November 11 due to violations of its Code of Conduct and Conflict of Interest Policy and forfeited unvested equity valued at about $189 million. After his reinstatement, Huang agreed to a $1 base salary and no cash incentive plan through fiscal 2028, and no new equity awards in the fiscal 2028 compensation process. CFO Colette Kress, Nicholas Parker, Debora Shoquist and Timothy Teter each received $15 million in retention restricted stock units vesting quarterly over two years. Kress also receives a $250,000 cash stipend and $20 million in restricted stock units for serving as interim CEO.",
+     "sourceName": "SEC filing (Form 8-K)",
+     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+     "pubTime": "Dec 9, 2026, 4:39 PM ET",
+     "sourceDepth": "full"
+    },
+    {
+     "type": "news",
+     "headline": "FT: Nvidia says it was subpoenaed over Megaspeed",
+     "summary": "The Financial Times reported Nvidia disclosed the subpoena in its delayed financial filing. It said the company had missed the 10-Q filing deadline after flagging \"material weaknesses\" following revelations about Huang's affairs. Written from the headline and the publisher's summary only.",
+     "sourceName": "Financial Times",
+     "sourceUrl": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+     "pubTime": "Dec 9, 2026, 5:29 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "MarketWatch: Nvidia warns of stock volatility and investor lawsuits in 10-Q",
+     "summary": "MarketWatch reported Nvidia got the filing out by its extended deadline and warned of stock volatility and investor lawsuits. Written from the headline and the publisher's summary only.",
+     "sourceName": "MarketWatch",
+     "sourceUrl": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+     "pubTime": "Dec 9, 2026, 6:03 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "WSJ: U.S. accuses Chinese executive of helping Megaspeed divert Nvidia chips",
+     "summary": "WSJ reported the charges are the first chip-smuggling prosecution since Jensen Huang's affair with Alice Huang became public. Written from the headline and the publisher's summary only.",
+     "sourceName": "WSJ",
+     "sourceUrl": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_Technology",
+     "pubTime": "Dec 8, 2026, 5:46 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "WSJ: Megaspeed denies authorizing executive to divert Nvidia chips to China",
+     "summary": "WSJ reported the denial from Alice Huang's former company came a day after federal officials charged Shuwei Shao with contravening US export-control laws. Written from the headline and the publisher's summary only.",
+     "sourceName": "WSJ",
+     "sourceUrl": "https://www.wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=rss_Technology",
+     "pubTime": "Dec 9, 2026, 9:57 AM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  },
+  {
+   "ticker": "TIGR",
+   "name": "UP Fintech Holding Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "Germany sees good chance of EU agreement on Tesla's 'Full Self-Driving'",
+     "summary": "German Transport Minister Steffen Bilger said on Wednesday he saw a good chance of European agreement on Tesla's \"Full Self-Driving\" system, with a decision expected in the next few days. EU countries are expected to vote on December 15; a rejection would invalidate national approvals already granted by the Netherlands and nearly a dozen other countries. Germany has said the name could be misleading because the driver remains responsible, and has raised concerns about the system's speed capabilities. Tesla shares closed down 4.3%.",
+     "sourceName": "Reuters via MarketScreener",
+     "sourceUrl": "https://www.marketscreener.com/news/germany-expects-eu-agreement-on-tesla-assisted-driving-tech-in-coming-days-ce7850dbd880f626",
+     "pubTime": "Dec 9, 2026, 10:05 AM ET",
+     "sourceDepth": "full"
+    },
+    {
+     "type": "news",
+     "headline": "SCMP: Tesla posts a sales rebound in China",
+     "summary": "SCMP reported Tesla's Shanghai Gigafactory sold 54,591 vehicles to mainland Chinese consumers last month, more than six times its deliveries of 8,817 units in October. Written from the headline and the publisher's summary only.",
+     "sourceName": "South China Morning Post",
+     "sourceUrl": "https://www.scmp.com/business/china-business/article/3377414/tesla-posts-sales-rebound-china-easing-downturn-concern-worlds-largest-ev-market",
+     "pubTime": "Dec 9, 2026, 5:00 AM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  },
+  {
+   "ticker": "GOOG",
+   "name": "Alphabet Inc.",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "Nikkei Asia: Google strikes hydro power deal with TEPCO and Sumitomo for Japan data centers",
+     "summary": "Nikkei Asia reported Google struck a hydropower deal with TEPCO and Sumitomo for its data centers in Japan. Alphabet shares closed down 0.52%. Written from the headline and the publisher's summary only.",
+     "sourceName": "Nikkei Asia",
+     "sourceUrl": "https://asia.nikkei.com/business/energy/google-strikes-hydro-deal-with-tepco-sumitomo-for-japan-data-centers",
+     "pubTime": "Dec 9, 2026",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "Bloomberg: MIT to host Google's quantum computer",
+     "summary": "Bloomberg reported MIT will host the first Google quantum computing system installed outside the company's campuses, in a bid to jointly push forward the technology. Written from the headline and the publisher's summary only.",
+     "sourceName": "Bloomberg",
+     "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-09/mit-to-host-google-s-quantum-computer-in-first-for-universities",
+     "pubTime": "Dec 9, 2026, 6:30 AM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom Inc.",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "Broadcom revenue up 97% in Q4; guides to about $38.7 billion for Q1",
+     "summary": "Fiscal Q4 revenue was $35.4 billion, up 97% from a year earlier, with AI semiconductor revenue of $22.3 billion, up 245%. Non-GAAP diluted EPS was $3.91 (GAAP $3.22), and free cash flow was $13.3 billion. For fiscal Q1 2027, Broadcom guided to revenue of about $38.7 billion, AI semiconductor revenue of $26.0 billion and a non-GAAP operating margin of about 66%. It raised the quarterly dividend 11% to $0.72 per share and authorized up to $20 billion of share repurchases through December 31, 2027. Shares closed up 1.39% before the release, which came after the close.",
+     "sourceName": "SEC filing (Form 8-K)",
+     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+     "pubTime": "Dec 9, 2026, 4:17 PM ET",
+     "sourceDepth": "full"
+    },
+    {
+     "type": "news",
+     "headline": "Bloomberg: Broadcom touts gains against Nvidia chips in AI outlook",
+     "summary": "Bloomberg reported Broadcom predicted a surge in AI computing revenue, fueled by customer wins and market-share gains against the kinds of chips Nvidia sells. Written from the headline and the publisher's summary only.",
+     "sourceName": "Bloomberg",
+     "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-09/broadcom-s-forecast-tops-estimates-in-sign-of-further-ai-inroads",
+     "pubTime": "Dec 9, 2026, 4:18 PM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  }
+ ],
+ "droppedLinks": [
+  {
+   "source": "South China Morning Post",
+   "headline": "Alibaba overhauls operations in AI-driven restructuring, uniting enterprise teams",
+   "url": "https://www.scmp.com/tech/big-tech/article/3377415/alibaba-overhauls-operations-ai-driven-restructuring-uniting-enterprise-teams",
+   "reason": "SCMP is owned by Alibaba and no allowed source to back up the story was found."
+  },
+  {
+   "source": "Nikkei Asia",
+   "headline": "Japan's Rapidus taps Nvidia to speed up chipmaking",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-taps-nvidia-to-speed-up-chipmaking",
+   "reason": "The feed gave no publication time and the date could not be confirmed."
+  }
+ ]
+}
