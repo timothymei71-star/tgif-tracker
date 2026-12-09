@@ -1,0 +1,158 @@
+{
+ "label": "Morning Brief",
+ "populated": true,
+ "reportDate": "December 9, 2026",
+ "periodStart": "Tue, Dec 8, 2026, 4:00 PM ET (market close)",
+ "periodEnd": "Wed, Dec 9, 2026, 7:51 AM ET",
+ "lastUpdated": "Wed, Dec 9, 2026, 7:57 AM ET",
+ "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:51 AM ET); the CoinDesk feed failed. No analyst actions or new SEC filings were found for the holdings in this window.",
+ "revisions": [],
+ "market": {
+  "driver": {
+   "text": "Bloomberg reported US equity futures fell ahead of the Federal Reserve's final rate decision of 2026, with policymakers widely expected to raise rates, while President Trump reportedly wrote directly to Fed governors urging cuts. Bloomberg also said Nvidia is rushing to file its 10-Q amid intense scrutiny. WSJ reported technology stocks were under pressure again ahead of the decision, with a quarter-point hike widely expected and focus on 2027 expectations.",
+   "sourceName": "Bloomberg",
+   "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-brief-12-09-2026-video",
+   "pubTime": "Dec 9, 2026, 7:19 AM ET",
+   "sourceDepth": "headline"
+  },
+  "cryptoDriver": {
+   "text": "The Block reported US spot bitcoin ETFs drew $418 million in inflows, the biggest daily inflow in over a month, led by Fidelity's and BlackRock's ETFs.",
+   "sourceName": "The Block",
+   "sourceUrl": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566"
+  },
+  "calendar": [
+   {
+    "time": "Wed, Dec 9",
+    "text": "Federal Reserve interest-rate decision.",
+    "sourceName": "WSJ",
+    "sourceUrl": "https://www.wsj.com/livecoverage/fed-meeting-interest-rates-12-09-2026?mod=rss_markets_main"
+   },
+   {
+    "time": "Wed, Dec 9",
+    "text": "Deadline for Nvidia to file its delayed 10-Q.",
+    "sourceName": "MarketWatch",
+    "sourceUrl": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories"
+   }
+  ]
+ },
+ "tickers": [
+  {
+   "ticker": "BABA",
+   "name": "Alibaba Group Holding Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "CRCL",
+   "name": "Circle Internet Group, Inc.",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "The Block: Circle defeats medtech company's bid to recover $1 million in USDC lost to a typo",
+     "summary": "The Block reported the USDC remains untouched at an Ethereum address that CelaCare claims nobody controls. Written from the headline and the publisher's summary only.",
+     "sourceName": "The Block",
+     "sourceUrl": "https://www.theblock.co/news/business/2026-12-08-circle-defeats-medtech-companys-bid-recover-1-million-usdc-lost-to-typo-451619",
+     "pubTime": "Dec 8, 2026, 5:04 PM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  },
+  {
+   "ticker": "ETHA",
+   "name": "iShares Ethereum Trust ETF",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "FUTU",
+   "name": "Futu Holdings Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corp",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "Bloomberg: DOJ indictment adds scrutiny to Nvidia ahead of 10-Q filing",
+     "summary": "Bloomberg reported Nvidia is rushing to complete its quarterly financials by end of day Wednesday. It said an unsealed Justice Department indictment, accusing an executive working on behalf of Singapore's Megaspeed of attempting to illegally divert Nvidia products to China, could hamper efforts to close the books. Written from the headline and the publisher's summary only.",
+     "sourceName": "Bloomberg",
+     "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-09/doj-case-heaps-scrutiny-on-nvidia-ahead-of-10-q-filing-video",
+     "pubTime": "Dec 9, 2026, 3:03 AM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "WSJ: U.S. accuses Chinese executive of helping Megaspeed divert Nvidia chips",
+     "summary": "WSJ reported the charges are the first chip-smuggling prosecution since Jensen Huang's affair with Alice Huang became public. Written from the headline and the publisher's summary only.",
+     "sourceName": "WSJ",
+     "sourceUrl": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_Technology",
+     "pubTime": "Dec 8, 2026, 5:46 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "MarketWatch: Nvidia's delayed 10-Q is due today",
+     "summary": "MarketWatch reported that if Nvidia misses the Wednesday deadline to file its 10-Q, the company will be found in noncompliance, according to an expert. Written from the headline and the publisher's summary only.",
+     "sourceName": "MarketWatch",
+     "sourceUrl": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories",
+     "pubTime": "Dec 9, 2026, 6:00 AM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  },
+  {
+   "ticker": "TIGR",
+   "name": "UP Fintech Holding Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "SCMP: Tesla posts a sales rebound in China",
+     "summary": "SCMP reported Tesla's Shanghai Gigafactory sold 54,591 vehicles to mainland Chinese consumers last month, more than six times its deliveries of 8,817 units in October. Written from the headline and the publisher's summary only.",
+     "sourceName": "South China Morning Post",
+     "sourceUrl": "https://www.scmp.com/business/china-business/article/3377414/tesla-posts-sales-rebound-china-easing-downturn-concern-worlds-largest-ev-market",
+     "pubTime": "Dec 9, 2026, 5:00 AM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  },
+  {
+   "ticker": "GOOG",
+   "name": "Alphabet Inc.",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "Bloomberg: MIT to host Google's quantum computer",
+     "summary": "Bloomberg reported MIT will host the first Google quantum computing system installed outside the company's campuses, in a bid to jointly push forward the technology. Written from the headline and the publisher's summary only.",
+     "sourceName": "Bloomberg",
+     "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-09/mit-to-host-google-s-quantum-computer-in-first-for-universities",
+     "pubTime": "Dec 9, 2026, 6:30 AM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  }
+ ],
+ "droppedLinks": []
+}
