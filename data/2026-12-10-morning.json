@@ -1,0 +1,186 @@
+{
+ "label": "Morning Brief",
+ "populated": true,
+ "reportDate": "December 10, 2026",
+ "periodStart": "Wed, Dec 9, 2026, 4:00 PM ET (market close)",
+ "periodEnd": "Thu, Dec 10, 2026, 7:51 AM ET",
+ "lastUpdated": "Thu, Dec 10, 2026, 7:58 AM ET",
+ "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:51 AM ET); the CoinDesk feed failed. No analyst actions were found for the holdings in this window.",
+ "revisions": [],
+ "market": {
+  "driver": {
+   "text": "Bloomberg reported US stock futures fell on renewed concern about artificial intelligence after Nscale paused construction on a data center project that will support Anthropic. WSJ reported Nasdaq futures led the declines as investors weighed AI worries and the Federal Reserve's hawkish tilt. MarketWatch reported the Fed raised rates Wednesday and pointed toward two more increases next year.",
+   "sourceName": "Bloomberg",
+   "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment",
+   "pubTime": "Dec 10, 2026, 3:06 AM ET",
+   "sourceDepth": "headline"
+  },
+  "cryptoDriver": {
+   "text": "The Block reported Sen. Cynthia Lummis introduced a bill to protect customers' assets in crypto ETFs, amid concerns about future quantum-computing threats.",
+   "sourceName": "The Block",
+   "sourceUrl": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120"
+  },
+  "calendar": [
+   {
+    "time": "Thu, Dec 10",
+    "text": "November CPI inflation report. WSJ said data is likely to show inflation cooled, with the annual rate still seen high at 3.7%.",
+    "sourceName": "WSJ",
+    "sourceUrl": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026?mod=rss_markets_main"
+   },
+   {
+    "time": "Thu, Dec 10",
+    "text": "Nvidia CEO Jensen Huang appears before the House Intelligence Committee in a classified session.",
+    "sourceName": "Reuters via WKZO",
+    "sourceUrl": "https://wkzo.com/2026/12/10/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing/"
+   }
+  ]
+ },
+ "tickers": [
+  {
+   "ticker": "BABA",
+   "name": "Alibaba Group Holding Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "CRCL",
+   "name": "Circle Internet Group, Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "ETHA",
+   "name": "iShares Ethereum Trust ETF",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "FUTU",
+   "name": "Futu Holdings Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corp",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "Bloomberg: Nvidia warns of 'material' fines in delayed 10-Q",
+     "summary": "Bloomberg reported Nvidia warned in its delayed filing that it faces the prospect of 'material' fines tied to a single unidentified customer, Taiwan deliveries and possible violations of US export controls. Written from the headline and the publisher's summary only.",
+     "sourceName": "Bloomberg",
+     "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
+     "pubTime": "Dec 9, 2026, 4:44 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "FT: Nvidia says it was subpoenaed over Megaspeed",
+     "summary": "FT reported Nvidia disclosed the subpoena in its delayed quarterly filing, after flagging 'material weaknesses' following revelations about its CEO. Written from the headline and the publisher's summary only.",
+     "sourceName": "Financial Times",
+     "sourceUrl": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+     "pubTime": "Dec 10, 2026, 12:27 AM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "8-K: Huang's base salary cut to $1; retention awards for other executives",
+     "summary": "After CEO Jensen Huang's reinstatement, his base salary was reduced to $1. He will not take part in any cash incentive plan through the end of fiscal 2028 and will not receive new equity awards in the fiscal 2028 process. Each of CFO Colette Kress, Chief Commercial Officer Nicholas Parker, Debora Shoquist and Timothy Teter received a $15 million retention award of restricted stock units. Kress also received a $250,000 cash stipend and a $20 million award for serving as interim CEO.",
+     "sourceName": "SEC filing (Form 8-K)",
+     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+     "pubTime": "Dec 9, 2026, 4:39 PM ET",
+     "sourceDepth": "full"
+    },
+    {
+     "type": "news",
+     "headline": "Reuters: Huang faces classified House Intelligence session today",
+     "summary": "Reuters reported Nvidia CEO Jensen Huang faces questions from the House Intelligence Committee in a classified session on Thursday. The report said US and Singaporean authorities are investigating Megaspeed over potential smuggling of Nvidia chips to China, and that Beijing denies the espionage allegations connected to Huang's affair with a Megaspeed executive.",
+     "sourceName": "Reuters via WKZO",
+     "sourceUrl": "https://wkzo.com/2026/12/10/us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing/",
+     "pubTime": "Dec 10, 2026",
+     "sourceDepth": "full"
+    }
+   ]
+  },
+  {
+   "ticker": "TIGR",
+   "name": "UP Fintech Holding Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "GOOG",
+   "name": "Alphabet Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom Inc.",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "Broadcom Q4 revenue up 97%; guides to about $38.7 billion for Q1",
+     "summary": "Fiscal fourth-quarter revenue was $35.4 billion, up 97% from a year earlier, with GAAP diluted EPS of $3.22 and non-GAAP diluted EPS of $3.91. AI semiconductor revenue was $22.3 billion, up 245%. For the first quarter of fiscal 2027 the company expects revenue of about $38.7 billion, including $26.0 billion of AI semiconductor revenue, and a non-GAAP operating margin of 66%.",
+     "sourceName": "SEC filing (Form 8-K)",
+     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+     "pubTime": "Dec 9, 2026, 4:17 PM ET",
+     "sourceDepth": "full"
+    },
+    {
+     "type": "news",
+     "headline": "Broadcom authorizes up to $20 billion in buybacks and raises dividend 11%",
+     "summary": "The board authorized share repurchases of up to $20 billion through December 31, 2027. The quarterly dividend rises to $0.72 per share, payable December 31, 2026 to holders of record on December 21.",
+     "sourceName": "SEC filing (Form 8-K)",
+     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+     "pubTime": "Dec 9, 2026, 4:17 PM ET",
+     "sourceDepth": "full"
+    },
+    {
+     "type": "news",
+     "headline": "Bloomberg: Broadcom touts gains against Nvidia chips in AI outlook",
+     "summary": "Bloomberg reported Broadcom predicted a surge in AI computing revenue, fueled by customer wins and market-share gains against the kinds of chips Nvidia sells. Written from the headline and the publisher's summary only.",
+     "sourceName": "Bloomberg",
+     "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-09/broadcom-s-forecast-tops-estimates-in-sign-of-further-ai-inroads",
+     "pubTime": "Dec 9, 2026, 4:18 PM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  }
+ ],
+ "droppedLinks": [
+  {
+   "source": "WSJ",
+   "headline": "Auto & Transport Roundup: Market Talk",
+   "url": "https://www.wsj.com/business/auto-transport-roundup-market-talk-e53f8d57?mod=pls_whats_news_us_business_f",
+   "reason": "Feed summary names Tesla but gives no news content."
+  },
+  {
+   "source": "WSJ",
+   "headline": "Tech, Media & Telecom Roundup: Market Talk",
+   "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-25a7b474?mod=rss_markets_main",
+   "reason": "Feed summary names Broadcom but gives no news content."
+  },
+  {
+   "source": "Nikkei Asia",
+   "headline": "Japan's Rapidus taps Nvidia to speed up chipmaking",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/japan-s-rapidus-taps-nvidia-to-speed-up-chipmaking",
+   "reason": "No publish time or summary in the feed, so it could not be placed in this window."
+  }
+ ]
+}
