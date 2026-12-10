@@ -1,0 +1,94 @@
+{
+  "mode": "recap",
+  "reportDate": "2026-12-10",
+  "generatedAt": "2026-12-10 18:08 ET",
+  "tickers": {
+    "BABA": {
+      "close": 85.29,
+      "prevClose": 87.55,
+      "changePct": -2.58
+    },
+    "CRCL": {
+      "close": 45.88,
+      "prevClose": 48.78,
+      "changePct": -5.95
+    },
+    "ETHA": {
+      "close": 33.1,
+      "prevClose": 34.0,
+      "changePct": -2.65
+    },
+    "FUTU": {
+      "close": 88.13,
+      "prevClose": 93.48,
+      "changePct": -5.72
+    },
+    "NVDA": {
+      "close": 125.57,
+      "prevClose": 132.82,
+      "changePct": -5.46
+    },
+    "TIGR": {
+      "close": 4.41,
+      "prevClose": 4.46,
+      "changePct": -1.12
+    },
+    "TSLA": {
+      "close": 347.87,
+      "prevClose": 349.02,
+      "changePct": -0.33
+    },
+    "GOOG": {
+      "close": 268.34,
+      "prevClose": 278.59,
+      "changePct": -3.68
+    },
+    "AVGO": {
+      "close": 322.66,
+      "prevClose": 316.37,
+      "changePct": 1.99
+    }
+  },
+  "indices": [
+    {
+      "name": "Golden Dragon (China)",
+      "value": "5,326.28",
+      "changePct": -0.2
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,046.57",
+      "changePct": -2.91
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "23,334.34",
+      "changePct": -3.03
+    },
+    {
+      "name": "SOX (semis)",
+      "value": "8,794.95",
+      "changePct": -4.69
+    }
+  ],
+  "tenYear": {
+    "value": "4.93%",
+    "changeBp": 1,
+    "asOfDate": "2026-12-10",
+    "source": "US Treasury daily par yield curve"
+  },
+  "crypto": [
+    {
+      "name": "Bitcoin (BTC)",
+      "price": "$47,304.84",
+      "changePct": -5.65
+    },
+    {
+      "name": "Ethereum (ETH)",
+      "price": "$1,462.68",
+      "changePct": -2.69
+    }
+  ],
+  "cryptoTime": "4:00 PM ET prices (Coinbase)",
+  "errors": []
+}
