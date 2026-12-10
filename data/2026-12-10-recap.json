@@ -1,0 +1,214 @@
+{
+ "label": "Daily Recap",
+ "populated": true,
+ "reportDate": "December 10, 2026",
+ "periodStart": "Wed, Dec 9, 2026, 4:00 PM ET (market close)",
+ "periodEnd": "Thu, Dec 10, 2026, 4:00 PM ET (market close)",
+ "lastUpdated": "Thu, Dec 10, 2026, 6:15 PM ET",
+ "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Some stories published shortly after the 4:00 PM close are included. Based on the final news and filings snapshot (6:08 PM ET); the CoinDesk feed failed. The text of Nvidia's 10-Q was not available, so its contents are as reported by news outlets. No analyst actions were found for the holdings in this window.",
+ "revisions": [],
+ "market": {
+  "driver": {
+   "text": "WSJ reported U.S. stocks slid as stubborn consumer inflation and the continuing Nvidia crisis worsened worries about the debt-fueled artificial-intelligence boom. FT reported indexes fell after the Federal Reserve signaled further rate rises and data confirmed stubbornly high inflation. WSJ also reported that Nvidia-backed Nscale paused work on a West Virginia data-center project over a financing holdup.",
+   "sourceName": "WSJ",
+   "sourceUrl": "https://www.wsj.com/finance/investing/u-s-stocks-slide-on-inflation-nvidia-ai-funding-fears-b29dcc33?mod=rss_markets_main",
+   "pubTime": "Dec 10, 2026, 5:45 PM ET",
+   "sourceDepth": "headline"
+  },
+  "cryptoDriver": {
+   "text": "The Block reported Ethereum core developers will drop non-critical upgrades from the H* fork to speed up a post-quantum consensus design, according to Vitalik Buterin. It reported Wednesday that Sen. Cynthia Lummis introduced a bill to protect customers' assets in crypto ETFs amid quantum-computing concerns.",
+   "sourceName": "The Block",
+   "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-10-ethereum-shelves-non-critical-upgrades-race-quantum-safe-consensus-buterin-says-454252"
+  },
+  "dataRelease": {
+   "name": "November CPI",
+   "actual": "-0.1% m/m, 3.7% y/y",
+   "expected": "3.7% y/y (WSJ preview)"
+  },
+  "calendar": []
+ },
+ "tickers": [
+  {
+   "ticker": "BABA",
+   "name": "Alibaba Group Holding Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "CRCL",
+   "name": "Circle Internet Group, Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "ETHA",
+   "name": "iShares Ethereum Trust ETF",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "FUTU",
+   "name": "Futu Holdings Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corp",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "Bloomberg: Nvidia shares come close to erasing the gain from Huang's return",
+     "summary": "Bloomberg reported Nvidia shares came within inches of wiping out the $952 billion rally that followed the decision to reinstate Jensen Huang as chief executive. The stock closed down 5.46%. Written from the headline and the publisher's summary only.",
+     "sourceName": "Bloomberg",
+     "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-set-to-erase-952-billion-jump-from-huang-s-return-as-ceo",
+     "pubTime": "Dec 10, 2026, 1:47 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "FT: Nvidia proposes renting chips to foreign customers to limit smuggling",
+     "summary": "FT reported Huang told Congress that the proposed change to Nvidia's business model would have avoided the company's smuggling issues. Bloomberg separately reported Nvidia is tightening control of its technology in response to allegations that its AI chips were smuggled to China. Written from the headline and the publisher's summary only.",
+     "sourceName": "Financial Times",
+     "sourceUrl": "https://www.ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
+     "pubTime": "Dec 10, 2026, 3:16 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "Bloomberg: Huang apologizes to lawmakers in closed House Intelligence session",
+     "summary": "Bloomberg reported Nvidia CEO Jensen Huang apologized to U.S. lawmakers for \"poor judgment\" about security in his affair with a former Megaspeed executive suspected of spying for China, and said the company would shore up its standards. Written from the headline and the publisher's summary only.",
+     "sourceName": "Bloomberg",
+     "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-10/nvidia-s-huang-voices-regret-for-poor-judgment-video",
+     "pubTime": "Dec 10, 2026, 4:23 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "AP: Indictment alleges Megaspeed-linked executive helped divert Nvidia servers",
+     "summary": "AP reported a Justice Department indictment unsealed Tuesday in New York alleges that a Megaspeed-linked executive, Shuwei \"Sam\" Shao, helped divert Nvidia AI-chip servers to China. Megaspeed denies he was an employee. The report said Nvidia disclosed ahead of Thursday's session that it is likely to face large fines and penalties over the alleged smuggling.",
+     "sourceName": "AP via PBS News",
+     "sourceUrl": "https://www.pbs.org/newshour/politics/jensen-huang-returns-to-capitol-hill-as-probes-deepen-into-ai-chip-sales",
+     "pubTime": "Dec 10, 2026, 12:57 PM ET",
+     "sourceDepth": "full"
+    },
+    {
+     "type": "news",
+     "headline": "Bloomberg: Nvidia warns of 'material' fines in delayed 10-Q",
+     "summary": "Bloomberg reported Nvidia warned in its delayed filing that it faces the prospect of 'material' fines tied to a single unidentified customer, Taiwan deliveries and possible violations of US export controls. Written from the headline and the publisher's summary only.",
+     "sourceName": "Bloomberg",
+     "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline",
+     "pubTime": "Dec 9, 2026, 4:44 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "FT: Nvidia says it was subpoenaed over Megaspeed",
+     "summary": "FT reported Nvidia disclosed the subpoena in its delayed quarterly filing, after flagging 'material weaknesses' following revelations about its CEO. Written from the headline and the publisher's summary only.",
+     "sourceName": "Financial Times",
+     "sourceUrl": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+     "pubTime": "Dec 10, 2026, 12:27 AM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "8-K: Huang's base salary cut to $1; retention awards for other executives",
+     "summary": "After CEO Jensen Huang's reinstatement, his base salary was reduced to $1. He will not take part in any cash incentive plan through the end of fiscal 2028 and will not receive new equity awards in the fiscal 2028 process. Each of CFO Colette Kress, Chief Commercial Officer Nicholas Parker, Debora Shoquist and Timothy Teter received a $15 million retention award of restricted stock units. Kress also received a $250,000 cash stipend and a $20 million award for serving as interim CEO.",
+     "sourceName": "SEC filing (Form 8-K)",
+     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+     "pubTime": "Dec 9, 2026, 4:39 PM ET",
+     "sourceDepth": "full"
+    }
+   ]
+  },
+  {
+   "ticker": "TIGR",
+   "name": "UP Fintech Holding Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "GOOG",
+   "name": "Alphabet Inc.",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "Bloomberg: Google and Samsung release smart glasses",
+     "summary": "Bloomberg reported Google and Samsung released their smart glasses on Thursday, developed in partnership with Warby Parker and Gentle Monster, in competition with Meta's Ray-Bans. Alphabet shares closed down 3.68%. Written from the headline and the publisher's summary only.",
+     "sourceName": "Bloomberg",
+     "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-10/google-s-new-smart-glasses-are-worthy-rival-to-meta-s-video",
+     "pubTime": "Dec 10, 2026, 4:37 PM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom Inc.",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "Broadcom Q4 revenue up 97%; guides to about $38.7 billion for Q1",
+     "summary": "Fiscal fourth-quarter revenue was $35.4 billion, up 97% from a year earlier, with GAAP diluted EPS of $3.22 and non-GAAP diluted EPS of $3.91. AI semiconductor revenue was $22.3 billion, up 245%. For the first quarter of fiscal 2027 the company expects revenue of about $38.7 billion, including $26.0 billion of AI semiconductor revenue, and a non-GAAP operating margin of 66%. Broadcom shares closed up 1.99% on Thursday.",
+     "sourceName": "SEC filing (Form 8-K)",
+     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+     "pubTime": "Dec 9, 2026, 4:17 PM ET",
+     "sourceDepth": "full"
+    },
+    {
+     "type": "news",
+     "headline": "Broadcom authorizes up to $20 billion in buybacks and raises dividend 11%",
+     "summary": "The board authorized share repurchases of up to $20 billion through December 31, 2027. The quarterly dividend rises to $0.72 per share, payable December 31, 2026 to holders of record on December 21.",
+     "sourceName": "SEC filing (Form 8-K)",
+     "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+     "pubTime": "Dec 9, 2026, 4:17 PM ET",
+     "sourceDepth": "full"
+    },
+    {
+     "type": "news",
+     "headline": "Bloomberg: Broadcom touts gains against Nvidia chips in AI outlook",
+     "summary": "Bloomberg reported Broadcom predicted a surge in AI computing revenue, fueled by customer wins and market-share gains against the kinds of chips Nvidia sells. Written from the headline and the publisher's summary only.",
+     "sourceName": "Bloomberg",
+     "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-09/broadcom-s-forecast-tops-estimates-in-sign-of-further-ai-inroads",
+     "pubTime": "Dec 9, 2026, 4:18 PM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  }
+ ],
+ "droppedLinks": [
+  {
+   "source": "WSJ",
+   "headline": "Auto & Transport Roundup: Market Talk",
+   "url": "https://www.wsj.com/business/auto-transport-roundup-market-talk-e53f8d57?mod=pls_whats_news_us_business_f",
+   "reason": "Feed summary names Tesla but gives no news content."
+  },
+  {
+   "source": "WSJ",
+   "headline": "Tech, Media & Telecom Roundup: Market Talk",
+   "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-25a7b474?mod=rss_markets_main",
+   "reason": "Feed summary names Alibaba and Broadcom but gives no news content."
+  },
+  {
+   "source": "Nikkei Asia",
+   "headline": "Google strikes hydro deal with TEPCO, Sumitomo for Japan data centers",
+   "url": "https://asia.nikkei.com/business/energy/google-strikes-hydro-deal-with-tepco-sumitomo-for-japan-data-centers",
+   "reason": "No publish time or summary in the feed, and the page could not be opened."
+  }
+ ]
+}
