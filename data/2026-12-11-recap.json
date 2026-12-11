@@ -1,0 +1,158 @@
+{
+ "label": "Daily Recap",
+ "populated": true,
+ "reportDate": "December 11, 2026",
+ "periodStart": "Thu, Dec 10, 2026, 4:00 PM ET (market close)",
+ "periodEnd": "Fri, Dec 11, 2026, 4:00 PM ET (market close)",
+ "lastUpdated": "Fri, Dec 11, 2026, 6:10 PM ET",
+ "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (6:08 PM ET); the CoinDesk feed failed. No new SEC filings or analyst actions were found for the holdings in this window.",
+ "revisions": [],
+ "market": {
+  "driver": {
+   "text": "WSJ reported U.S. stocks finished mixed Friday, failing to reverse deep losses for the week, as a plunge in oil prices offset fears that the artificial-intelligence buildout would have to be scaled back. WSJ also reported crude oil futures settled the week down 7.2% at $77.20 a barrel, with much of the loss coming Friday, and that Treasury yields fell further as stocks stabilized after Thursday's drop. FT reported Brent crude fell to a four-month low on Iran peace hopes.",
+   "sourceName": "WSJ",
+   "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main",
+   "pubTime": "Dec 11, 2026, 5:13 PM ET",
+   "sourceDepth": "headline"
+  },
+  "cryptoDriver": {
+   "text": "The Block reported the FDIC board approved a final rule implementing the GENIUS Act for payment stablecoins, mandating 1:1 reserve backing, a two-day redemption window and corporate deposit insurance treatment for stablecoin reserves.",
+   "sourceName": "The Block",
+   "sourceUrl": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693"
+  },
+  "calendar": []
+ },
+ "tickers": [
+  {
+   "ticker": "BABA",
+   "name": "Alibaba Group Holding Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "CRCL",
+   "name": "Circle Internet Group, Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "ETHA",
+   "name": "iShares Ethereum Trust ETF",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "FUTU",
+   "name": "Futu Holdings Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corp",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "WSJ: Nvidia overhauls overseas business after Alice Huang scandal",
+     "summary": "WSJ reported CEO Jensen Huang detailed the changes during a briefing with the House Intelligence Committee, which left some members frustrated. Nvidia shares closed up 1.56% on Friday. Written from the headline and the publisher's summary only.",
+     "sourceName": "WSJ",
+     "sourceUrl": "https://www.wsj.com/tech/nvidia-overhauls-overseas-business-in-response-to-alice-huang-scandal-304ac679?mod=rss_Technology",
+     "pubTime": "Dec 10, 2026, 5:33 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "SCMP: Nvidia to lease, not sell, Vera Rubin systems to regional cloud providers",
+     "summary": "SCMP reported Nvidia will effectively lease out, rather than sell, its next-generation Vera Rubin AI systems supplied to regional cloud providers to stop advanced chips being diverted to China, according to remarks Huang prepared for a classified congressional hearing. Written from the headline and the publisher's summary only.",
+     "sourceName": "South China Morning Post",
+     "sourceUrl": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
+     "pubTime": "Dec 11, 2026, 12:10 AM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "FT: Lawmaker calls Huang's affair a 'counter-intelligence catastrophe'",
+     "summary": "FT reported the top Democrat on the House Intelligence Committee joined criticism of the Nvidia chief after the hearings. Written from the headline and the publisher's summary only.",
+     "sourceName": "Financial Times",
+     "sourceUrl": "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
+     "pubTime": "Dec 10, 2026, 8:35 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "MarketWatch: Nvidia changes how it supplies new chips; one analyst expects a 'modest' revenue hit for fiscal 2028",
+     "summary": "MarketWatch reported the chip maker is aiming to crack down on chip diversion, and one analyst expects a \"modest\" hit for fiscal year 2028. Written from the headline and the publisher's summary only.",
+     "sourceName": "MarketWatch",
+     "sourceUrl": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
+     "pubTime": "Dec 11, 2026, 5:27 PM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  },
+  {
+   "ticker": "TIGR",
+   "name": "UP Fintech Holding Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "GOOG",
+   "name": "Alphabet Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  }
+ ],
+ "droppedLinks": [
+  {
+   "source": "WSJ",
+   "headline": "Tech, Media & Telecom Roundup: Market Talk",
+   "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-60fff3c9?mod=rss_markets_main",
+   "reason": "Feed summary names Broadcom but gives no news content."
+  },
+  {
+   "source": "WSJ",
+   "headline": "Tech, Media & Telecom Roundup: Market Talk",
+   "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-25a7b474?mod=rss_Technology",
+   "reason": "Feed summary names Alibaba and Broadcom but gives no news content."
+  },
+  {
+   "source": "Nikkei Asia",
+   "headline": "Nvidia's Huang unveils chip sales overhaul amid congressional pressure",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-unveils-chip-sales-overhaul-amid-congressional-pressure",
+   "reason": "No publish time or summary in the feed; the same development is covered above from other sources."
+  },
+  {
+   "source": "Bloomberg",
+   "headline": "Tesla Merger Deal Made No Sense for SpaceX: Chanos",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-11/tesla-merger-deal-made-no-sense-for-spacex-chanos-video",
+   "reason": "Guest-opinion video; the feed summary gives no reported news content."
+  },
+  {
+   "source": "TeslaNorth",
+   "headline": "Tesla Ends Two-Year Battery Battle With Its Equipment Supplier",
+   "url": "https://teslanorth.com/2026/12/10/tesla-matthews-dry-battery-settlement/",
+   "reason": "Not an allowed source, and no allowed source for the settlement was found."
+  }
+ ]
+}
