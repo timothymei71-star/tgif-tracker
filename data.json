@@ -2,24 +2,24 @@
  "recap": {
   "label": "Daily Recap",
   "populated": true,
-  "reportDate": "December 11, 2026",
-  "periodStart": "Thu, Dec 10, 2026, 4:00 PM ET (market close)",
-  "periodEnd": "Fri, Dec 11, 2026, 4:00 PM ET (market close)",
-  "lastUpdated": "Fri, Dec 11, 2026, 6:10 PM ET",
-  "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (6:08 PM ET); the CoinDesk feed failed. No new SEC filings or analyst actions were found for the holdings in this window.",
+  "reportDate": "December 14, 2026",
+  "periodStart": "Fri, Dec 11, 2026, 4:00 PM ET (market close)",
+  "periodEnd": "Mon, Dec 14, 2026, 4:00 PM ET (market close)",
+  "lastUpdated": "Mon, Dec 14, 2026, 6:15 PM ET",
+  "timezoneNote": "All times shown in ET (America/New_York). Includes the weekend. Items marked headline were written only from the publisher's headline and summary; article pages could not be opened this run. Based on the final news and filings snapshot (6:08 PM ET); the CoinDesk feed failed. No new SEC filings or analyst actions were found for the holdings in this window.",
   "revisions": [],
   "market": {
    "driver": {
-    "text": "WSJ reported U.S. stocks finished mixed Friday, failing to reverse deep losses for the week, as a plunge in oil prices offset fears that the artificial-intelligence buildout would have to be scaled back. WSJ also reported crude oil futures settled the week down 7.2% at $77.20 a barrel, with much of the loss coming Friday, and that Treasury yields fell further as stocks stabilized after Thursday's drop. FT reported Brent crude fell to a four-month low on Iran peace hopes.",
+    "text": "WSJ reported U.S. stocks ended broadly lower Monday on continued worries over the AI trade and the hawkish shift by monetary policy officials. Bloomberg reported U.S. chipmakers tumbled on doubts over the AI trade before Oracle reported revenue growth that beat analysts' estimates.",
     "sourceName": "WSJ",
-    "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-major-indexes-slide-for-the-week-430c7b4f?mod=rss_markets_main",
-    "pubTime": "Dec 11, 2026, 5:13 PM ET",
+    "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-tech-fears-fed-outlook-cast-long-shadow-343d9dfa?mod=rss_markets_main",
+    "pubTime": "Dec 14, 2026, 4:39 PM ET",
     "sourceDepth": "headline"
    },
    "cryptoDriver": {
-    "text": "The Block reported the FDIC board approved a final rule implementing the GENIUS Act for payment stablecoins, mandating 1:1 reserve backing, a two-day redemption window and corporate deposit insurance treatment for stablecoin reserves.",
+    "text": "The Block reported the Office of the Comptroller of the Currency is urging stablecoin issuers to submit federal license applications in the coming weeks, ahead of the GENIUS Act.",
     "sourceName": "The Block",
-    "sourceUrl": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693"
+    "sourceUrl": "https://www.theblock.co/news/regulation/2026-12-14-occ-opens-stablecoin-license-window-ahead-genius-act-holiday-crunch-issuers-455353"
    },
    "calendar": []
   },
@@ -59,38 +59,38 @@
     "items": [
      {
       "type": "news",
-      "headline": "WSJ: Nvidia overhauls overseas business after Alice Huang scandal",
-      "summary": "WSJ reported CEO Jensen Huang detailed the changes during a briefing with the House Intelligence Committee, which left some members frustrated. Nvidia shares closed up 1.56% on Friday. Written from the headline and the publisher's summary only.",
-      "sourceName": "WSJ",
-      "sourceUrl": "https://www.wsj.com/tech/nvidia-overhauls-overseas-business-in-response-to-alice-huang-scandal-304ac679?mod=rss_Technology",
-      "pubTime": "Dec 10, 2026, 5:33 PM ET",
-      "sourceDepth": "headline"
-     },
-     {
-      "type": "news",
-      "headline": "SCMP: Nvidia to lease, not sell, Vera Rubin systems to regional cloud providers",
-      "summary": "SCMP reported Nvidia will effectively lease out, rather than sell, its next-generation Vera Rubin AI systems supplied to regional cloud providers to stop advanced chips being diverted to China, according to remarks Huang prepared for a classified congressional hearing. Written from the headline and the publisher's summary only.",
-      "sourceName": "South China Morning Post",
-      "sourceUrl": "https://www.scmp.com/tech/big-tech/article/3377691/nvidia-lease-not-sell-vera-rubin-ai-systems-curb-chip-diversion-china",
-      "pubTime": "Dec 11, 2026, 12:10 AM ET",
-      "sourceDepth": "headline"
-     },
-     {
-      "type": "news",
-      "headline": "FT: Lawmaker calls Huang's affair a 'counter-intelligence catastrophe'",
-      "summary": "FT reported the top Democrat on the House Intelligence Committee joined criticism of the Nvidia chief after the hearings. Written from the headline and the publisher's summary only.",
-      "sourceName": "Financial Times",
-      "sourceUrl": "https://www.ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
-      "pubTime": "Dec 10, 2026, 8:35 PM ET",
-      "sourceDepth": "headline"
-     },
-     {
-      "type": "news",
-      "headline": "MarketWatch: Nvidia changes how it supplies new chips; one analyst expects a 'modest' revenue hit for fiscal 2028",
-      "summary": "MarketWatch reported the chip maker is aiming to crack down on chip diversion, and one analyst expects a \"modest\" hit for fiscal year 2028. Written from the headline and the publisher's summary only.",
+      "headline": "MarketWatch: Senators push for immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+      "summary": "MarketWatch reported a bipartisan group of four senators called for an end to certain export licenses that let Nvidia sell AI chips and server systems. Written from the headline and the publisher's summary only.",
       "sourceName": "MarketWatch",
-      "sourceUrl": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
-      "pubTime": "Dec 11, 2026, 5:27 PM ET",
+      "sourceUrl": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
+      "pubTime": "Dec 14, 2026, 4:23 PM ET",
+      "sourceDepth": "headline"
+     },
+     {
+      "type": "news",
+      "headline": "FT: Key Nvidia China partner cuts financing for chip purchases",
+      "summary": "FT reported server supplier H3C halved its credit guarantee for subsidiaries' orders as companies prepare for tighter US controls. Nvidia shares closed down 3.07% on Monday. Written from the headline and the publisher's summary only.",
+      "sourceName": "Financial Times",
+      "sourceUrl": "https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0?syn-25a6b1a6=1",
+      "pubTime": "Dec 14, 2026, 1:28 AM ET",
+      "sourceDepth": "headline"
+     },
+     {
+      "type": "news",
+      "headline": "WSJ: A location-tracking test aimed at keeping Nvidia AI chips out of China",
+      "summary": "WSJ reported that Congress's only physics Ph.D. wants to track where the chips are, but Jensen Huang has resisted. Written from the headline and the publisher's summary only.",
+      "sourceName": "WSJ",
+      "sourceUrl": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f?mod=rss_Technology",
+      "pubTime": "Dec 13, 2026, 12:00 PM ET",
+      "sourceDepth": "headline"
+     },
+     {
+      "type": "news",
+      "headline": "WSJ: SoftBank sold data-center startup over possible Alice Huang link",
+      "summary": "WSJ reported that Nvidia CEO Jensen Huang had talked up the firm, SkyVault, to SoftBank's Masayoshi Son. Written from the headline and the publisher's summary only.",
+      "sourceName": "WSJ",
+      "sourceUrl": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?mod=rss_Technology",
+      "pubTime": "Dec 11, 2026, 11:39 PM ET",
       "sourceDepth": "headline"
      }
     ]
@@ -105,16 +105,43 @@
    {
     "ticker": "TSLA",
     "name": "Tesla, Inc.",
-    "status": "clean",
-    "items": [],
-    "cleanNote": "No material company news in this window."
+    "status": "updated",
+    "items": [
+     {
+      "type": "news",
+      "headline": "WSJ: After SpaceX-Tesla merger talks fail, some Musk fans feel betrayed",
+      "summary": "WSJ reported that everyday Tesla shareholders are expressing frustration about being left out of the AI boom. Tesla shares closed up 3.84% on Monday. Written from the headline and the publisher's summary only.",
+      "sourceName": "WSJ",
+      "sourceUrl": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a?mod=rss_Technology",
+      "pubTime": "Dec 12, 2026, 5:30 AM ET",
+      "sourceDepth": "headline"
+     }
+    ]
    },
    {
     "ticker": "GOOG",
     "name": "Alphabet Inc.",
-    "status": "clean",
-    "items": [],
-    "cleanNote": "No material company news in this window."
+    "status": "updated",
+    "items": [
+     {
+      "type": "news",
+      "headline": "WSJ: Google unveils redesigned personal agent for Gemini",
+      "summary": "WSJ reported the agent gives Google an offering that competes more directly with Meta's Muse, OpenAI's Dot and Instinct. Google shares closed down 0.66% on Monday. Written from the headline and the publisher's summary only.",
+      "sourceName": "WSJ",
+      "sourceUrl": "https://www.wsj.com/tech/ai/google-unveils-redesigned-personal-agent-for-gemini-1c925241?mod=rss_Technology",
+      "pubTime": "Dec 14, 2026, 12:00 PM ET",
+      "sourceDepth": "headline"
+     },
+     {
+      "type": "news",
+      "headline": "MarketWatch: Oracle reports new cloud deals with Google and Meta",
+      "summary": "MarketWatch reported Oracle's shares jumped after an earnings beat, and that new cloud contracts with Google and Meta are giving investors confidence in Oracle's AI push. Written from the headline and the publisher's summary only.",
+      "sourceName": "MarketWatch",
+      "sourceUrl": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+      "pubTime": "Dec 14, 2026, 4:30 PM ET",
+      "sourceDepth": "headline"
+     }
+    ]
    },
    {
     "ticker": "AVGO",
@@ -127,33 +154,21 @@
   "droppedLinks": [
    {
     "source": "WSJ",
-    "headline": "Tech, Media & Telecom Roundup: Market Talk",
-    "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-60fff3c9?mod=rss_markets_main",
-    "reason": "Feed summary names Broadcom but gives no news content."
+    "headline": "Opinion | Let Jensen Huang Win the AI Race",
+    "url": "https://www.wsj.com/opinion/let-jensen-huang-win-the-ai-race-2cecf997?mod=rss_Technology",
+    "reason": "Opinion piece; not an allowed source."
    },
    {
     "source": "WSJ",
-    "headline": "Tech, Media & Telecom Roundup: Market Talk",
-    "url": "https://www.wsj.com/business/tech-media-telecom-roundup-market-talk-25a7b474?mod=rss_Technology",
-    "reason": "Feed summary names Alibaba and Broadcom but gives no news content."
+    "headline": "Opinion | Enlarging the AI Problem Helps, and So Does AOC",
+    "url": "https://www.wsj.com/opinion/enlarging-the-ai-problem-helps-and-so-does-aoc-9b3e93fc?mod=rss_Technology",
+    "reason": "Opinion piece; not an allowed source."
    },
    {
-    "source": "Nikkei Asia",
-    "headline": "Nvidia's Huang unveils chip sales overhaul amid congressional pressure",
-    "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-unveils-chip-sales-overhaul-amid-congressional-pressure",
-    "reason": "No publish time or summary in the feed; the same development is covered above from other sources."
-   },
-   {
-    "source": "Bloomberg",
-    "headline": "Tesla Merger Deal Made No Sense for SpaceX: Chanos",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-11/tesla-merger-deal-made-no-sense-for-spacex-chanos-video",
-    "reason": "Guest-opinion video; the feed summary gives no reported news content."
-   },
-   {
-    "source": "TeslaNorth",
-    "headline": "Tesla Ends Two-Year Battery Battle With Its Equipment Supplier",
-    "url": "https://teslanorth.com/2026/12/10/tesla-matthews-dry-battery-settlement/",
-    "reason": "Not an allowed source, and no allowed source for the settlement was found."
+    "source": "MarketWatch",
+    "headline": "Nvidia could be at 'higher risk' as neoclouds struggle with financing, an analyst says",
+    "url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+    "reason": "Analyst estimate change that is not in the analyst data file."
    }
   ]
  },
