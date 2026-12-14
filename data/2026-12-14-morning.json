@@ -1,0 +1,136 @@
+{
+ "label": "Morning Brief",
+ "populated": true,
+ "reportDate": "December 14, 2026",
+ "periodStart": "Fri, Dec 11, 2026, 4:00 PM ET (market close)",
+ "periodEnd": "Mon, Dec 14, 2026, 7:51 AM ET",
+ "lastUpdated": "Mon, Dec 14, 2026, 7:58 AM ET",
+ "timezoneNote": "All times shown in ET (America/New_York). Includes the weekend. Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:51 AM ET); the CoinDesk feed failed. No new SEC filings or analyst actions were found for the holdings. No holding was moving 3% or more premarket at the time of the price snapshot. Official Federal Reserve and Census calendar pages could not be opened, so the calendar may be incomplete.",
+ "revisions": [],
+ "market": {
+  "driver": {
+   "text": "WSJ reported stock futures were up ahead of a busy week of central bank decisions, U.S. inflation data and some major earnings, and that Asian equities rose as tech stocks rebounded after oil prices and Treasury yields closed lower last week. WSJ also reported the dollar rose to a 21-month high on the Fed's hawkish stance and oil rebounded after Friday's losses. FT reported U.S.-China AI dialogue has stalled ahead of the Xi-Trump meeting in Miami, with chip-access rules and the Nvidia scandal complicating talks.",
+   "sourceName": "WSJ",
+   "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38?mod=rss_markets_main",
+   "pubTime": "Dec 14, 2026, 4:28 AM ET",
+   "sourceDepth": "headline"
+  },
+  "calendar": [
+   {
+    "time": "Mon, Dec 14 (afternoon)",
+    "text": "Oracle earnings report (not a holding). Bloomberg reported it is expected to show strong revenue growth.",
+    "sourceName": "Bloomberg",
+    "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-growth-unlikely-to-save-stock-from-worst-year-since-2001"
+   }
+  ]
+ },
+ "tickers": [
+  {
+   "ticker": "BABA",
+   "name": "Alibaba Group Holding Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "CRCL",
+   "name": "Circle Internet Group, Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "ETHA",
+   "name": "iShares Ethereum Trust ETF",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "FUTU",
+   "name": "Futu Holdings Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corp",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "FT: Key Nvidia China partner cuts financing for chip purchases",
+     "summary": "FT reported server supplier H3C halved its credit guarantee for subsidiaries' orders as companies prepare for tighter US controls. Written from the headline and the publisher's summary only.",
+     "sourceName": "Financial Times",
+     "sourceUrl": "https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0?syn-25a6b1a6=1",
+     "pubTime": "Dec 14, 2026, 1:28 AM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "WSJ: SoftBank sold data-center startup over possible Alice Huang link",
+     "summary": "WSJ reported that Nvidia CEO Jensen Huang had talked up the firm, SkyVault, to SoftBank's Masayoshi Son. Written from the headline and the publisher's summary only.",
+     "sourceName": "WSJ",
+     "sourceUrl": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?mod=rss_Technology",
+     "pubTime": "Dec 11, 2026, 11:39 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "WSJ: A location-tracking test aimed at keeping Nvidia AI chips out of China",
+     "summary": "WSJ reported that Congress's only physics Ph.D. wants to track where the chips are, but Jensen Huang has resisted. Written from the headline and the publisher's summary only.",
+     "sourceName": "WSJ",
+     "sourceUrl": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f?mod=rss_Technology",
+     "pubTime": "Dec 13, 2026, 12:00 PM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  },
+  {
+   "ticker": "TIGR",
+   "name": "UP Fintech Holding Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "WSJ: After SpaceX-Tesla merger talks fail, some Musk fans feel betrayed",
+     "summary": "WSJ reported that everyday Tesla shareholders are expressing frustration about being left out of the AI boom. Written from the headline and the publisher's summary only.",
+     "sourceName": "WSJ",
+     "sourceUrl": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a?mod=rss_Technology",
+     "pubTime": "Dec 12, 2026, 5:30 AM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  },
+  {
+   "ticker": "GOOG",
+   "name": "Alphabet Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  }
+ ],
+ "droppedLinks": [
+  {
+   "source": "WSJ",
+   "headline": "Opinion | Enlarging the AI Problem Helps, and So Does AOC",
+   "url": "https://www.wsj.com/opinion/enlarging-the-ai-problem-helps-and-so-does-aoc-9b3e93fc?mod=rss_Technology",
+   "reason": "Opinion piece; not an allowed source."
+  }
+ ]
+}
