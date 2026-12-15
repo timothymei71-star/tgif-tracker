@@ -175,26 +175,26 @@
  "morning": {
   "label": "Morning Brief",
   "populated": true,
-  "reportDate": "December 14, 2026",
-  "periodStart": "Fri, Dec 11, 2026, 4:00 PM ET (market close)",
-  "periodEnd": "Mon, Dec 14, 2026, 7:51 AM ET",
-  "lastUpdated": "Mon, Dec 14, 2026, 7:58 AM ET",
-  "timezoneNote": "All times shown in ET (America/New_York). Includes the weekend. Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:51 AM ET); the CoinDesk feed failed. No new SEC filings or analyst actions were found for the holdings. No holding was moving 3% or more premarket at the time of the price snapshot. Official Federal Reserve and Census calendar pages could not be opened, so the calendar may be incomplete.",
+  "reportDate": "December 15, 2026",
+  "periodStart": "Mon, Dec 14, 2026, 4:00 PM ET (market close)",
+  "periodEnd": "Tue, Dec 15, 2026, 7:51 AM ET",
+  "lastUpdated": "Tue, Dec 15, 2026, 7:59 AM ET",
+  "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:51 AM ET); the CoinDesk feed failed. No new SEC filings or analyst actions were found for the holdings. No holding was moving 3% or more premarket at the time of the price snapshot. The official Federal Reserve, BLS and BEA feeds had no items, so the calendar may be incomplete.",
   "revisions": [],
   "market": {
    "driver": {
-    "text": "WSJ reported stock futures were up ahead of a busy week of central bank decisions, U.S. inflation data and some major earnings, and that Asian equities rose as tech stocks rebounded after oil prices and Treasury yields closed lower last week. WSJ also reported the dollar rose to a 21-month high on the Fed's hawkish stance and oil rebounded after Friday's losses. FT reported U.S.-China AI dialogue has stalled ahead of the Xi-Trump meeting in Miami, with chip-access rules and the Nvidia scandal complicating talks.",
+    "text": "WSJ reported U.S. futures rose ahead of inflation data due later Tuesday, with Nasdaq futures up after closing the prior session lower on continued AI trade fears, and that Oracle's earnings gave futures a lift as results reassured on AI compute demand from Big Tech. WSJ also reported Asian stocks fell as comments by Fed officials since last week's meeting reaffirmed prospects of further monetary-policy tightening, and that the dollar index hit a 21-month high.",
     "sourceName": "WSJ",
-    "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-busy-week-for-central-bank-rate-decisions-7689aa38?mod=rss_markets_main",
-    "pubTime": "Dec 14, 2026, 4:28 AM ET",
+    "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_markets_main",
+    "pubTime": "Dec 15, 2026, 4:48 AM ET",
     "sourceDepth": "headline"
    },
    "calendar": [
     {
-     "time": "Mon, Dec 14 (afternoon)",
-     "text": "Oracle earnings report (not a holding). Bloomberg reported it is expected to show strong revenue growth.",
-     "sourceName": "Bloomberg",
-     "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-growth-unlikely-to-save-stock-from-worst-year-since-2001"
+     "time": "Tue, Dec 15 (later today)",
+     "text": "U.S. inflation data is due later Tuesday, according to WSJ.",
+     "sourceName": "WSJ",
+     "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-futures-rise-ahead-of-inflation-data-fc906bb6?mod=rss_markets_main"
     }
    ]
   },
@@ -202,23 +202,50 @@
    {
     "ticker": "BABA",
     "name": "Alibaba Group Holding Ltd",
-    "status": "clean",
-    "items": [],
-    "cleanNote": "No material company news in this window."
+    "status": "updated",
+    "items": [
+     {
+      "type": "news",
+      "headline": "Bloomberg: Alibaba executive's firm was a client of alleged Nvidia smuggler",
+      "summary": "Bloomberg reported that a Shanghai firm controlled by an Alibaba Group executive was a big customer for computing from companies affiliated with Megaspeed founder Alice Huang and Shuwei \"Sam\" Shao, central figures of investigations. Written from the headline and the publisher's summary only.",
+      "sourceName": "Bloomberg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-15/alibaba-executive-firm-client-alleged-nvidia-smuggler-megaspeed-alice-huang-shuwei-sam-shao",
+      "pubTime": "Dec 15, 2026, 1:36 AM ET",
+      "sourceDepth": "headline"
+     }
+    ]
    },
    {
     "ticker": "CRCL",
     "name": "Circle Internet Group, Inc.",
-    "status": "clean",
-    "items": [],
-    "cleanNote": "No material company news in this window."
+    "status": "updated",
+    "items": [
+     {
+      "type": "news",
+      "headline": "The Block: Circle sets March 2027 target to make USDC, core product keys quantum-safe",
+      "summary": "The Block reported that Circle outlined three principles guiding its post-quantum roadmap: crypto-agility, hybrid verification, and backwards compatibility. Written from the headline and the publisher's summary only.",
+      "sourceName": "The Block",
+      "sourceUrl": "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418",
+      "pubTime": "Dec 15, 2026, 5:18 AM ET",
+      "sourceDepth": "headline"
+     }
+    ]
    },
    {
     "ticker": "ETHA",
     "name": "iShares Ethereum Trust ETF",
-    "status": "clean",
-    "items": [],
-    "cleanNote": "No material company news in this window."
+    "status": "updated",
+    "items": [
+     {
+      "type": "news",
+      "headline": "The Block: Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff",
+      "summary": "The Block reported that Ethereum's staking exit queue stood at 1.45 million ETH on Tuesday, more than four times the amount waiting to enter staking. Written from the headline and the publisher's summary only.",
+      "sourceName": "The Block",
+      "sourceUrl": "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432",
+      "pubTime": "Dec 15, 2026, 7:03 AM ET",
+      "sourceDepth": "headline"
+     }
+    ]
    },
    {
     "ticker": "FUTU",
@@ -234,29 +261,47 @@
     "items": [
      {
       "type": "news",
-      "headline": "FT: Key Nvidia China partner cuts financing for chip purchases",
-      "summary": "FT reported server supplier H3C halved its credit guarantee for subsidiaries' orders as companies prepare for tighter US controls. Written from the headline and the publisher's summary only.",
+      "headline": "FT: Nvidia gives Amazon 'buy now, pay later' deal on chips",
+      "summary": "FT reported that Meta was also given generous payment terms as the chipmaker looks to keep its largest customers happy. Bloomberg, citing the FT, reported Amazon has up to 364 days to pay for deliveries of Nvidia's most advanced GPUs. Written from the headline and the publisher's summary only.",
       "sourceName": "Financial Times",
-      "sourceUrl": "https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0?syn-25a6b1a6=1",
-      "pubTime": "Dec 14, 2026, 1:28 AM ET",
+      "sourceUrl": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1",
+      "pubTime": "Dec 15, 2026, 12:00 AM ET",
       "sourceDepth": "headline"
      },
      {
       "type": "news",
-      "headline": "WSJ: SoftBank sold data-center startup over possible Alice Huang link",
-      "summary": "WSJ reported that Nvidia CEO Jensen Huang had talked up the firm, SkyVault, to SoftBank's Masayoshi Son. Written from the headline and the publisher's summary only.",
-      "sourceName": "WSJ",
-      "sourceUrl": "https://www.wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?mod=rss_Technology",
-      "pubTime": "Dec 11, 2026, 11:39 PM ET",
+      "headline": "SCMP: Nvidia halts shipments of 4 AI chip models to China amid US export scrutiny, sources say",
+      "summary": "SCMP reported, citing two people familiar with the matter, that Nvidia has halted shipments of at least four AI chip models to Chinese clients. Written from the headline and the publisher's summary only.",
+      "sourceName": "South China Morning Post",
+      "sourceUrl": "https://www.scmp.com/tech/tech-war/article/3378176/nvidia-halts-shipments-four-ai-chip-models-china-amid-us-export-scrutiny-sources",
+      "pubTime": "Dec 15, 2026, 6:00 AM ET",
       "sourceDepth": "headline"
      },
      {
       "type": "news",
-      "headline": "WSJ: A location-tracking test aimed at keeping Nvidia AI chips out of China",
-      "summary": "WSJ reported that Congress's only physics Ph.D. wants to track where the chips are, but Jensen Huang has resisted. Written from the headline and the publisher's summary only.",
+      "headline": "Bloomberg: Nvidia's stock swings wildly as Huang scrutiny lingers",
+      "summary": "Bloomberg reported that the drama surrounding Nvidia is making its stock historically volatile as public scrutiny of CEO Jensen Huang continues. Written from the headline and the publisher's summary only.",
+      "sourceName": "Bloomberg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm",
+      "pubTime": "Dec 15, 2026, 6:01 AM ET",
+      "sourceDepth": "headline"
+     },
+     {
+      "type": "news",
+      "headline": "Bloomberg: Alleged Nvidia chip smuggler resigns following US charges",
+      "summary": "Bloomberg reported that a Chinese businessman accused of smuggling Nvidia chips into China stepped down as chairman of his electronics company days after the US named him in an indictment. Written from the headline and the publisher's summary only.",
+      "sourceName": "Bloomberg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-15/chinese-executive-resigns-after-us-accusations-of-chip-smuggling",
+      "pubTime": "Dec 15, 2026, 3:48 AM ET",
+      "sourceDepth": "headline"
+     },
+     {
+      "type": "news",
+      "headline": "WSJ: DeepSeek releases AI model upgrade trained on Nvidia and Huawei chips",
+      "summary": "WSJ reported that the Chinese AI startup upgraded its workhorse model using Nvidia and Huawei Technologies chips. Written from the headline and the publisher's summary only.",
       "sourceName": "WSJ",
-      "sourceUrl": "https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f?mod=rss_Technology",
-      "pubTime": "Dec 13, 2026, 12:00 PM ET",
+      "sourceUrl": "https://www.wsj.com/tech/ai/chinas-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips-d278abec?mod=rss_Technology",
+      "pubTime": "Dec 15, 2026, 3:03 AM ET",
       "sourceDepth": "headline"
      }
     ]
@@ -275,11 +320,11 @@
     "items": [
      {
       "type": "news",
-      "headline": "WSJ: After SpaceX-Tesla merger talks fail, some Musk fans feel betrayed",
-      "summary": "WSJ reported that everyday Tesla shareholders are expressing frustration about being left out of the AI boom. Written from the headline and the publisher's summary only.",
+      "headline": "WSJ: Tesla wins EU approval for assisted-driving rollout",
+      "summary": "WSJ reported that Tesla said European Union countries voted in favor of its assisted-driving technology, paving the way for the software to roll out across the bloc soon. Written from the headline and the publisher's summary only.",
       "sourceName": "WSJ",
-      "sourceUrl": "https://www.wsj.com/business/autos/tesla-spacex-merger-elon-musk-investors-3e7b8f0a?mod=rss_Technology",
-      "pubTime": "Dec 12, 2026, 5:30 AM ET",
+      "sourceUrl": "https://www.wsj.com/business/autos/european-union-votes-to-approve-teslas-assisted-driving-software-17c47da0?mod=pls_whats_news_us_business_f",
+      "pubTime": "Dec 15, 2026, 7:19 AM ET",
       "sourceDepth": "headline"
      }
     ]
@@ -302,8 +347,8 @@
   "droppedLinks": [
    {
     "source": "WSJ",
-    "headline": "Opinion | Enlarging the AI Problem Helps, and So Does AOC",
-    "url": "https://www.wsj.com/opinion/enlarging-the-ai-problem-helps-and-so-does-aoc-9b3e93fc?mod=rss_Technology",
+    "headline": "Opinion | Let Jensen Huang Win the AI Race",
+    "url": "https://www.wsj.com/opinion/let-jensen-huang-win-the-ai-race-2cecf997?mod=rss_Technology",
     "reason": "Opinion piece; not an allowed source."
    }
   ]
