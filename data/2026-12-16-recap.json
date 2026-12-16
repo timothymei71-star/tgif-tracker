@@ -1,0 +1,191 @@
+{
+ "label": "Daily Recap",
+ "populated": true,
+ "reportDate": "December 16, 2026",
+ "periodStart": "Tue, Dec 15, 2026, 4:00 PM ET (market close)",
+ "periodEnd": "Wed, Dec 16, 2026, 4:00 PM ET (market close)",
+ "lastUpdated": "Wed, Dec 16, 2026, 6:15 PM ET",
+ "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (6:08 PM ET); the CoinDesk feed failed. No new analyst actions were found for the holdings. Broadcom filed its annual report (10-K) with the SEC at 4:55 PM ET, after this window closed; its contents are not covered here. No company-specific reason from an allowed source is reported for the moves in AVGO or ETHA.",
+ "revisions": [],
+ "market": {
+  "driver": {
+   "text": "WSJ reported stocks settled higher, regaining some of this week's losses after positive moves in the technology industry eased broader concerns about artificial intelligence. Bloomberg reported that Micron surged on an $8.5 billion Apple partnership as chip stocks rallied. WSJ also reported that Treasury yields rose amid a flurry of economic data. On China, Chinese state media said the two presidents agreed to cooperate on chips, and cited the U.S. president as saying the U.S. was willing to export more chips to China, according to South China Morning Post.",
+   "sourceName": "WSJ",
+   "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-stocks-rise-after-tech-deals-ease-ai-fears-4cc5aee2?mod=rss_markets_main",
+   "pubTime": "Dec 16, 2026, 4:41 PM ET",
+   "sourceDepth": "headline"
+  },
+  "cryptoDriver": {
+   "text": "The Block reported that four days of spot bitcoin ETF outflows have nearly erased last week's $809 million in net inflows, raising doubts over sustained demand.",
+   "sourceName": "The Block",
+   "sourceUrl": "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803"
+  },
+  "calendar": []
+ },
+ "tickers": [
+  {
+   "ticker": "BABA",
+   "name": "Alibaba Group Holding Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "CRCL",
+   "name": "Circle Internet Group, Inc.",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "The Block: Ark Invest buys Circle shares as stock hits fresh 52-week low",
+     "summary": "The Block reported that Cathie Wood-led Ark Invest bought $8.1 million in Circle shares through its ARKK ETF on Tuesday, along with $8.1 million in Coinbase shares, as both stocks hit fresh 52-week lows. Circle shares closed down 0.15% on Wednesday. Written from the headline and the publisher's summary only.",
+     "sourceName": "The Block",
+     "sourceUrl": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
+     "pubTime": "Dec 16, 2026, 1:34 AM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  },
+  {
+   "ticker": "ETHA",
+   "name": "iShares Ethereum Trust ETF",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "FUTU",
+   "name": "Futu Holdings Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corp",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "Bloomberg: New York Attorney General launches probe of Nvidia and Huang scandal",
+     "summary": "Bloomberg reported that New York Attorney General Letitia James has launched an investigation into what Nvidia's board knew about CEO Jensen Huang's relationship with a woman reportedly suspected of being a Chinese intelligence asset, citing a person familiar with the matter. WSJ first reported the inquiry's focus, including dealings with Megaspeed, overnight. Nvidia shares closed up 3.41% on Wednesday. Written from the headline and the publisher's summary only.",
+     "sourceName": "Bloomberg",
+     "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-16/new-york-ag-james-launches-probe-of-nvidia-and-huang-scandal",
+     "pubTime": "Dec 16, 2026, 3:29 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "FT: Nvidia nears $17 billion chip sale to Anthropic in Wall Street financing deal",
+     "summary": "The Financial Times reported that the deal would be the first part of an agreement Huang made with Apollo Global, Blackstone, Goldman Sachs and others. Written from the headline and the publisher's summary only.",
+     "sourceName": "Financial Times",
+     "sourceUrl": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
+     "pubTime": "Dec 16, 2026, 2:06 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "Bloomberg: Nvidia chip smuggling may have been broader problem, Warner says",
+     "summary": "Bloomberg reported that the top Democrat on the Senate intelligence committee said he would investigate possible chip smuggling to China by other business units tied to the parent company of Megaspeed. Written from the headline and the publisher's summary only.",
+     "sourceName": "Bloomberg",
+     "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-may-have-been-broader-problem-warner-says",
+     "pubTime": "Dec 16, 2026, 3:00 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "FT: Nvidia executive takes on duties of employee Huang had affair with",
+     "summary": "The Financial Times reported that Nvidia temporarily shifted the responsibilities of Kimberly Powell, with whom the CEO had an affair and who is now on leave. Written from the headline and the publisher's summary only.",
+     "sourceName": "Financial Times",
+     "sourceUrl": "https://www.ft.com/content/04bf845b-448b-40c5-b052-00b04f9f0436?syn-25a6b1a6=1",
+     "pubTime": "Dec 16, 2026, 12:23 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "SCMP: Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
+     "summary": "SCMP reported, citing sources familiar with his testimony, that Huang admitted to multiple affairs with foreign nationals during a classified congressional hearing last week, and that the disclosures are likely to intensify scrutiny of his suitability to lead Nvidia. Written from the headline and the publisher's summary only.",
+     "sourceName": "South China Morning Post",
+     "sourceUrl": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing",
+     "pubTime": "Dec 15, 2026, 9:21 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "WSJ: Chinese military has developed an appetite for Nvidia chips",
+     "summary": "WSJ reported that new research shows orders for U.S.-made hardware to control robots, track targets and train models despite export controls. Written from the headline and the publisher's summary only.",
+     "sourceName": "WSJ",
+     "sourceUrl": "https://www.wsj.com/world/china/china-military-nvidia-chips-80cb1c1d?mod=rss_Technology",
+     "pubTime": "Dec 15, 2026, 9:00 PM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  },
+  {
+   "ticker": "TIGR",
+   "name": "UP Fintech Holding Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "GOOG",
+   "name": "Alphabet Inc.",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "FTC: Google to pay record $1 billion to settle children's privacy charges over Gemini",
+     "summary": "The FTC said Google will pay a $1 billion civil penalty to settle allegations that it turned on Gemini by default for children under 13 without adequate parental and school notice or consent. Under the proposed order, Google must provide a version of Search without AI chatbot modes to users under 13, give parents and schools a control for web-only Search and Gemini on/off controls, and delete certain children's data. The order has the force of law once a federal judge approves and signs it. Alphabet shares closed up 1.17%.",
+     "sourceName": "Federal Trade Commission",
+     "sourceUrl": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+     "pubTime": "Dec 16, 2026, 10:46 AM ET",
+     "sourceDepth": "full"
+    },
+    {
+     "type": "news",
+     "headline": "WSJ: Google rolls out new Gemini cybersecurity model to select partners",
+     "summary": "WSJ reported that Gemini Titanium is being released only to partners who meet heightened review standards, and that the company said it outperforms other frontier AI models on a range of cybersecurity benchmarks. Written from the headline and the publisher's summary only.",
+     "sourceName": "WSJ",
+     "sourceUrl": "https://www.wsj.com/tech/ai/google-rolls-out-new-gemini-cybersecurity-model-to-select-cyber-partners-1b5d6353?mod=rss_Technology",
+     "pubTime": "Dec 16, 2026, 12:39 PM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  }
+ ],
+ "droppedLinks": [
+  {
+   "source": "Nikkei Asia",
+   "headline": "Chinese electronics chairman quits after US Nvidia chip indictment",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/chinese-electronics-chairman-quits-after-us-nvidia-chip-indictment",
+   "reason": "No summary in the feed; the resignation was already reported in the Dec 15 brief."
+  },
+  {
+   "source": "U.S. News (Reuters)",
+   "headline": "Exclusive-Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+   "url": "https://money.usnews.com/investing/news/articles/2026-12-16/exclusive-google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement",
+   "reason": "Blocked to automated access; covered from the FTC release instead."
+  },
+  {
+   "source": "CNBC",
+   "headline": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+   "url": "https://www.cnbc.com/2026/12/16/google-to-pay-1-billion-let-schools-opt-out-of-ai-mode-in-ftc-settlement.html",
+   "reason": "Could not be opened; covered from the FTC release instead."
+  }
+ ]
+}
