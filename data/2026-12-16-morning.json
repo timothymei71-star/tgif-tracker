@@ -1,0 +1,148 @@
+{
+ "label": "Morning Brief",
+ "populated": true,
+ "reportDate": "December 16, 2026",
+ "periodStart": "Tue, Dec 15, 2026, 4:00 PM ET (market close)",
+ "periodEnd": "Wed, Dec 16, 2026, 7:51 AM ET",
+ "lastUpdated": "Wed, Dec 16, 2026, 7:53 AM ET",
+ "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:51 AM ET); the CoinDesk feed failed. No new SEC filings or analyst actions were found for the holdings. CRCL, ETHA and AVGO were moving 3% or more premarket at the time of the price snapshot; no company-specific reason from an allowed source is reported for these moves. The official Federal Reserve and BEA feeds had no items and the calendar lists only the retail sales release, so it may be incomplete.",
+ "revisions": [],
+ "market": {
+  "driver": {
+   "text": "Bloomberg reported that artificial-intelligence stocks rose in U.S. overnight trading as speculation over Anthropic's next AI model and upbeat analyst commentary on chip demand lifted sentiment. WSJ reported that S&P 500, Dow and Nasdaq futures rose, partially reversing losses from the past two days. The Financial Times reported, citing Chinese state media, that the U.S. president offered to export more semiconductors to China and that China said the two leaders agreed to co-operate on chips.",
+   "sourceName": "Bloomberg",
+   "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease",
+   "pubTime": "Dec 16, 2026, 12:04 AM ET",
+   "sourceDepth": "headline"
+  },
+  "calendar": [
+   {
+    "time": "Wed, Dec 16, 8:30 AM ET",
+    "text": "Census Bureau advance monthly retail sales report for November 2026.",
+    "sourceName": "U.S. Census Bureau",
+    "sourceUrl": "https://census.gov/retail/release_schedule.html"
+   }
+  ]
+ },
+ "tickers": [
+  {
+   "ticker": "BABA",
+   "name": "Alibaba Group Holding Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "CRCL",
+   "name": "Circle Internet Group, Inc.",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "The Block: Ark Invest buys Circle shares as stock hits fresh 52-week low",
+     "summary": "The Block reported that Cathie Wood-led Ark Invest bought $8.1 million in Circle shares through its ARKK ETF on Tuesday, along with $8.1 million in Coinbase shares, as both stocks hit fresh 52-week lows. Written from the headline and the publisher's summary only.",
+     "sourceName": "The Block",
+     "sourceUrl": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
+     "pubTime": "Dec 16, 2026, 1:34 AM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  },
+  {
+   "ticker": "ETHA",
+   "name": "iShares Ethereum Trust ETF",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "FUTU",
+   "name": "Futu Holdings Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corp",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "WSJ: New York Attorney General probes Nvidia over Huang's affairs, Megaspeed dealings",
+     "summary": "WSJ reported that the state inquiry focuses on what Nvidia's board and leaders knew about the CEO's relationship with a former Megaspeed executive and dealings with her company. Written from the headline and the publisher's summary only.",
+     "sourceName": "WSJ",
+     "sourceUrl": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_Technology",
+     "pubTime": "Dec 15, 2026, 10:53 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "SCMP: Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
+     "summary": "SCMP reported, citing sources familiar with his testimony, that Huang admitted to multiple affairs with foreign nationals during a classified congressional hearing last week, and that the disclosures are likely to intensify scrutiny of his suitability to lead Nvidia. Written from the headline and the publisher's summary only.",
+     "sourceName": "South China Morning Post",
+     "sourceUrl": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing",
+     "pubTime": "Dec 15, 2026, 9:21 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "WSJ: Chinese military has developed an appetite for Nvidia chips",
+     "summary": "WSJ reported that new research shows orders for U.S.-made hardware to control robots, track targets and train models despite export controls. Written from the headline and the publisher's summary only.",
+     "sourceName": "WSJ",
+     "sourceUrl": "https://www.wsj.com/world/china/china-military-nvidia-chips-80cb1c1d?mod=rss_Technology",
+     "pubTime": "Dec 15, 2026, 9:00 PM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  },
+  {
+   "ticker": "TIGR",
+   "name": "UP Fintech Holding Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "GOOG",
+   "name": "Alphabet Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  }
+ ],
+ "droppedLinks": [
+  {
+   "source": "Invezz",
+   "headline": "Why Broadcom shares are rising in premarket trading on Wednesday?",
+   "url": "https://invezz.com/news/2026/12/16/why-broadcom-shares-are-rising-in-premarket-trading-on-wednesday/",
+   "reason": "Not an allowed source."
+  },
+  {
+   "source": "Yahoo Finance (Reuters story)",
+   "headline": "S&P 500, Nasdaq futures gain as AI trade picks up ahead of economic data",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
+   "reason": "Yahoo Finance is allowed only for analyst data."
+  },
+  {
+   "source": "Nikkei Asia",
+   "headline": "Chinese electronics chairman quits after US Nvidia chip indictment",
+   "url": "https://asia.nikkei.com/business/tech/semiconductors/chinese-electronics-chairman-quits-after-us-nvidia-chip-indictment",
+   "reason": "No summary in the feed; the resignation was already reported in the Dec 15 brief."
+  }
+ ]
+}
