@@ -9,6 +9,7 @@ short summary. Writes news/<ET date>-<morning|recap>.json for the Claude tasks.
 Usage: python scripts/fetch_news.py morning|recap [--force] [--only-if-et-hour N]
 Optional env: BLS_CONTACT (contact string for the BLS User-Agent; BLS asks for one).
 """
+import time
 import argparse, email.utils, html, json, os, re, sys, xml.etree.ElementTree as ET_, datetime as dt
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -76,9 +77,18 @@ def clean(s, n=400):
 
 
 def fetch_feed(url, ua=BROWSER_UA):
-    r = requests.get(url, headers={"User-Agent": ua, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"}, timeout=30)
+    hdrs = {"User-Agent": ua, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"}
+    for attempt in range(4):  # "too many requests" (429) and server errors are usually brief: wait and retry
+        r = requests.get(url, headers=hdrs, timeout=30)
+        if r.ok or r.status_code not in (429, 500, 502, 503, 504) or attempt == 3:
+            break
+        try:
+            wait = min(int(r.headers.get("Retry-After", "")), 60)
+        except ValueError:
+            wait = 0
+        time.sleep(max(wait, (10, 25, 45)[attempt]))
     if not r.ok:
-        raise RuntimeError(f"HTTP {r.status_code}")
+        raise RuntimeError(f"HTTP {r.status_code}" + (" after 3 retries" if r.status_code in (429, 500, 502, 503, 504) else ""))
     root = ET_.fromstring(r.content)
     out = []
     for it in root.iter():
