@@ -193,26 +193,38 @@
  "morning": {
   "label": "Morning Brief",
   "populated": true,
-  "reportDate": "December 16, 2026",
-  "periodStart": "Tue, Dec 15, 2026, 4:00 PM ET (market close)",
-  "periodEnd": "Wed, Dec 16, 2026, 7:51 AM ET",
-  "lastUpdated": "Wed, Dec 16, 2026, 7:53 AM ET",
-  "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:51 AM ET); the CoinDesk feed failed. No new SEC filings or analyst actions were found for the holdings. CRCL, ETHA and AVGO were moving 3% or more premarket at the time of the price snapshot; no company-specific reason from an allowed source is reported for these moves. The official Federal Reserve and BEA feeds had no items and the calendar lists only the retail sales release, so it may be incomplete.",
+  "reportDate": "December 17, 2026",
+  "periodStart": "Wed, Dec 16, 2026, 4:00 PM ET (market close)",
+  "periodEnd": "Thu, Dec 17, 2026, 7:51 AM ET",
+  "lastUpdated": "Thu, Dec 17, 2026, 8:05 AM ET",
+  "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary, or for filings from the form type alone. Based on the final news and filings snapshot (7:51 AM ET); the CoinDesk feed failed. No new analyst actions were found for the holdings. CRCL, ETHA, NVDA and TSLA were moving 3% or more premarket at the time of the price snapshot; no company-specific reason from an allowed source is reported for the CRCL, ETHA or TSLA moves, and the Nvidia items below are not presented as the cause of its move.",
   "revisions": [],
   "market": {
    "driver": {
-    "text": "Bloomberg reported that artificial-intelligence stocks rose in U.S. overnight trading as speculation over Anthropic's next AI model and upbeat analyst commentary on chip demand lifted sentiment. WSJ reported that S&P 500, Dow and Nasdaq futures rose, partially reversing losses from the past two days. The Financial Times reported, citing Chinese state media, that the U.S. president offered to export more semiconductors to China and that China said the two leaders agreed to co-operate on chips.",
-    "sourceName": "Bloomberg",
-    "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-leads-ai-stock-rebound-as-chip-demand-fears-ease",
-    "pubTime": "Dec 16, 2026, 12:04 AM ET",
+    "text": "WSJ reported that U.S. stock futures rose, building on a tech-driven rebound after Beijing said the U.S. president told China's president he was willing to export more chips to China. South China Morning Post reported that Beijing's Ministry of Commerce said the two countries will push ahead with a further extension of their trade truce. Bloomberg reported that Treasuries extended losses as recovering risk appetite lifted stocks, while climbing oil prices rekindled inflation concerns.",
+    "sourceName": "WSJ",
+    "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-stock-futures-rise-putting-major-indexes-back-on-course-for-2026-gains-3ec3025c?mod=rss_markets_main",
+    "pubTime": "Dec 17, 2026, 4:41 AM ET",
     "sourceDepth": "headline"
    },
    "calendar": [
     {
-     "time": "Wed, Dec 16, 8:30 AM ET",
-     "text": "Census Bureau advance monthly retail sales report for November 2026.",
-     "sourceName": "U.S. Census Bureau",
-     "sourceUrl": "https://census.gov/retail/release_schedule.html"
+     "time": "Thu, Dec 17, 8:30 AM ET",
+     "text": "Weekly initial jobless claims, import and export prices, new residential construction for November, and the Philadelphia Fed manufacturing survey.",
+     "sourceName": "Federal Reserve Bank of New York",
+     "sourceUrl": "https://www.newyorkfed.org/research/calendars/nationalecon_cal"
+    },
+    {
+     "time": "Thu, Dec 17",
+     "text": "Commerce Secretary Lutnick is expected to face questions at a congressional hearing about Nvidia's advanced chips.",
+     "sourceName": "Bloomberg",
+     "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-17/the-pulse-12-17-2026-video"
+    },
+    {
+     "time": "Thu, Dec 17, after the close",
+     "text": "Micron Technology (not a holding) reports quarterly results.",
+     "sourceName": "Bloomberg",
+     "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-17/micron-s-stock-is-caught-between-hot-growth-and-ai-tug-of-war"
     }
    ]
   },
@@ -227,18 +239,9 @@
    {
     "ticker": "CRCL",
     "name": "Circle Internet Group, Inc.",
-    "status": "updated",
-    "items": [
-     {
-      "type": "news",
-      "headline": "The Block: Ark Invest buys Circle shares as stock hits fresh 52-week low",
-      "summary": "The Block reported that Cathie Wood-led Ark Invest bought $8.1 million in Circle shares through its ARKK ETF on Tuesday, along with $8.1 million in Coinbase shares, as both stocks hit fresh 52-week lows. Written from the headline and the publisher's summary only.",
-      "sourceName": "The Block",
-      "sourceUrl": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
-      "pubTime": "Dec 16, 2026, 1:34 AM ET",
-      "sourceDepth": "headline"
-     }
-    ]
+    "status": "clean",
+    "items": [],
+    "cleanNote": "No material company news in this window."
    },
    {
     "ticker": "ETHA",
@@ -261,29 +264,29 @@
     "items": [
      {
       "type": "news",
-      "headline": "WSJ: New York Attorney General probes Nvidia over Huang's affairs, Megaspeed dealings",
-      "summary": "WSJ reported that the state inquiry focuses on what Nvidia's board and leaders knew about the CEO's relationship with a former Megaspeed executive and dealings with her company. Written from the headline and the publisher's summary only.",
-      "sourceName": "WSJ",
-      "sourceUrl": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_Technology",
-      "pubTime": "Dec 15, 2026, 10:53 PM ET",
+      "headline": "Bloomberg: House Democrat presses FBI and Justice Department over Nvidia fallout",
+      "summary": "Bloomberg reported that a senior House Democrat accused the heads of the Justice Department and FBI of turning a \"blind eye\" to the national security risks of CEO Jensen Huang's affair with a suspected Chinese asset, and of later trying to protect him from the public fallout. Written from the headline and the publisher's summary only.",
+      "sourceName": "Bloomberg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-fallout-prompts-probe-of-fbi-doj-by-key-house-democrat",
+      "pubTime": "Dec 17, 2026, 4:45 AM ET",
       "sourceDepth": "headline"
      },
      {
       "type": "news",
-      "headline": "SCMP: Nvidia CEO Jensen Huang admits to more affairs with foreigners at US hearing",
-      "summary": "SCMP reported, citing sources familiar with his testimony, that Huang admitted to multiple affairs with foreign nationals during a classified congressional hearing last week, and that the disclosures are likely to intensify scrutiny of his suitability to lead Nvidia. Written from the headline and the publisher's summary only.",
-      "sourceName": "South China Morning Post",
-      "sourceUrl": "https://www.scmp.com/news/world/united-states-canada/article/3378237/nvidia-ceo-jensen-huang-admits-more-affairs-foreigners-us-hearing",
-      "pubTime": "Dec 15, 2026, 9:21 PM ET",
+      "headline": "Bloomberg: Hon Hai dismisses staff who allegedly sold Nvidia chips to China",
+      "summary": "Bloomberg reported that Hon Hai Precision Industry said it dismissed all employees at a subsidiary linked to the alleged sale of stolen Nvidia chips to China. Written from the headline and the publisher's summary only.",
+      "sourceName": "Bloomberg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china",
+      "pubTime": "Dec 17, 2026, 6:45 AM ET",
       "sourceDepth": "headline"
      },
      {
       "type": "news",
-      "headline": "WSJ: Chinese military has developed an appetite for Nvidia chips",
-      "summary": "WSJ reported that new research shows orders for U.S.-made hardware to control robots, track targets and train models despite export controls. Written from the headline and the publisher's summary only.",
-      "sourceName": "WSJ",
-      "sourceUrl": "https://www.wsj.com/world/china/china-military-nvidia-chips-80cb1c1d?mod=rss_Technology",
-      "pubTime": "Dec 15, 2026, 9:00 PM ET",
+      "headline": "MarketWatch: Lutnick's testimony matters for Huang's future at Nvidia",
+      "summary": "MarketWatch published a piece on why Commerce Secretary Lutnick's testimony matters, asking what Washington told Nvidia before it cut off a chip customer in Singapore. Written from the headline and the publisher's summary only.",
+      "sourceName": "MarketWatch",
+      "sourceUrl": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
+      "pubTime": "Dec 17, 2026, 7:15 AM ET",
       "sourceDepth": "headline"
      }
     ]
@@ -312,24 +315,21 @@
    {
     "ticker": "AVGO",
     "name": "Broadcom Inc.",
-    "status": "clean",
-    "items": [],
-    "cleanNote": "No material company news in this window."
+    "status": "updated",
+    "items": [
+     {
+      "type": "news",
+      "headline": "Broadcom files annual report (10-K)",
+      "summary": "Broadcom filed its annual report on Form 10-K with the SEC on Wednesday after the market close. Only the filing's form is reported here; its contents were not read.",
+      "sourceName": "SEC",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+      "pubTime": "Dec 16, 2026, 4:55 PM ET",
+      "sourceDepth": "headline"
+     }
+    ]
    }
   ],
   "droppedLinks": [
-   {
-    "source": "Invezz",
-    "headline": "Why Broadcom shares are rising in premarket trading on Wednesday?",
-    "url": "https://invezz.com/news/2026/12/16/why-broadcom-shares-are-rising-in-premarket-trading-on-wednesday/",
-    "reason": "Not an allowed source."
-   },
-   {
-    "source": "Yahoo Finance (Reuters story)",
-    "headline": "S&P 500, Nasdaq futures gain as AI trade picks up ahead of economic data",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-rise-ai-110731765.html",
-    "reason": "Yahoo Finance is allowed only for analyst data."
-   },
    {
     "source": "Nikkei Asia",
     "headline": "Chinese electronics chairman quits after US Nvidia chip indictment",
