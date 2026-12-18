@@ -1,0 +1,136 @@
+{
+ "label": "Morning Brief",
+ "populated": true,
+ "reportDate": "December 18, 2026",
+ "periodStart": "Thu, Dec 17, 2026, 4:00 PM ET (market close)",
+ "periodEnd": "Fri, Dec 18, 2026, 7:51 AM ET",
+ "lastUpdated": "Fri, Dec 18, 2026, 7:53 AM ET",
+ "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:51 AM ET); the CoinDesk feed failed. No new SEC filings and no new analyst actions were found for the holdings. CRCL and ETHA were moving 3% or more premarket at the time of the price snapshot; no company-specific reason from an allowed source is reported for either move.",
+ "revisions": [],
+ "droppedLinks": [
+  {
+   "source": "South China Morning Post",
+   "headline": "Alibaba's HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
+   "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasse",
+   "reason": "SCMP is owned by Alibaba and no second source was available."
+  }
+ ],
+ "market": {
+  "driver": {
+   "text": "WSJ reported that U.S. stock futures fell on Friday after Micron's cautious outlook sparked broader concerns that the AI-driven memory boom might be reaching a peak. Bloomberg reported that Micron slipped in postmarket trading after the largest U.S. memory-chip maker delivered an underwhelming sales forecast. WSJ reported that Treasury yields were little changed on Friday following Thursday's increases.",
+   "sourceName": "WSJ",
+   "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-de3ac9f1?mod=rss_markets_main",
+   "pubTime": "Dec 18, 2026, 4:45 AM ET",
+   "sourceDepth": "headline"
+  },
+  "calendar": [
+   {
+    "time": "Fri, Dec 18",
+    "text": "MarketWatch reported that Friday's quarterly \"triple witching\" options and futures expiration is a record $9 trillion.",
+    "sourceName": "MarketWatch",
+    "sourceUrl": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories"
+   }
+  ]
+ },
+ "tickers": [
+  {
+   "ticker": "BABA",
+   "name": "Alibaba Group Holding Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "CRCL",
+   "name": "Circle Internet Group, Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "ETHA",
+   "name": "iShares Ethereum Trust ETF",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "FUTU",
+   "name": "Futu Holdings Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "NVDA",
+   "name": "NVIDIA Corp",
+   "status": "updated",
+   "items": [
+    {
+     "type": "news",
+     "headline": "WSJ: Lutnick dodges blame in Senate showdown over Nvidia chips",
+     "summary": "WSJ reported on Commerce Secretary Lutnick's Senate appearance over Nvidia chips, under the headline \"Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips.\" Written from the headline and the publisher's summary only.",
+     "sourceName": "WSJ",
+     "sourceUrl": "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=pls_whats_news_us_business_f",
+     "pubTime": "Dec 17, 2026, 6:10 PM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "Bloomberg: Lutnick shifts blame on Nvidia chip smuggling",
+     "summary": "Bloomberg reported that the commerce secretary says Nvidia needed to do more to keep its chips from China. Written from the headline and the publisher's summary only.",
+     "sourceName": "Bloomberg",
+     "sourceUrl": "https://www.bloomberg.com/news/newsletters/2026-12-18/lutnick-shifts-blame-on-nvidia-chip-smuggling",
+     "pubTime": "Dec 18, 2026, 7:02 AM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "Bloomberg: Nvidia chip scandal reveals deepening rifts in Trump's cabinet",
+     "summary": "Bloomberg reported that Lutnick's implication of fellow administration officials in congressional testimony over how advanced Nvidia chips ended up in China deepened a rift in President Trump's cabinet over the policy. Written from the headline and the publisher's summary only.",
+     "sourceName": "Bloomberg",
+     "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-18/the-pulse-12-18-2026-video",
+     "pubTime": "Dec 18, 2026, 6:51 AM ET",
+     "sourceDepth": "headline"
+    },
+    {
+     "type": "news",
+     "headline": "WSJ: Members of Congress hold at least $14 million in Nvidia stock",
+     "summary": "WSJ reported that House and Senate lawmakers, including those on committees investigating the chip maker, disclosed at least $14 million in Nvidia stockholdings. Written from the headline and the publisher's summary only.",
+     "sourceName": "WSJ",
+     "sourceUrl": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
+     "pubTime": "Dec 17, 2026, 6:21 PM ET",
+     "sourceDepth": "headline"
+    }
+   ]
+  },
+  {
+   "ticker": "TIGR",
+   "name": "UP Fintech Holding Ltd",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "GOOG",
+   "name": "Alphabet Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom Inc.",
+   "status": "clean",
+   "items": [],
+   "cleanNote": "No material company news in this window."
+  }
+ ]
+}

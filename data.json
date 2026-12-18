@@ -185,38 +185,34 @@
  "morning": {
   "label": "Morning Brief",
   "populated": true,
-  "reportDate": "December 17, 2026",
-  "periodStart": "Wed, Dec 16, 2026, 4:00 PM ET (market close)",
-  "periodEnd": "Thu, Dec 17, 2026, 7:51 AM ET",
-  "lastUpdated": "Thu, Dec 17, 2026, 8:05 AM ET",
-  "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary, or for filings from the form type alone. Based on the final news and filings snapshot (7:51 AM ET); the CoinDesk feed failed. No new analyst actions were found for the holdings. CRCL, ETHA, NVDA and TSLA were moving 3% or more premarket at the time of the price snapshot; no company-specific reason from an allowed source is reported for the CRCL, ETHA or TSLA moves, and the Nvidia items below are not presented as the cause of its move.",
+  "reportDate": "December 18, 2026",
+  "periodStart": "Thu, Dec 17, 2026, 4:00 PM ET (market close)",
+  "periodEnd": "Fri, Dec 18, 2026, 7:51 AM ET",
+  "lastUpdated": "Fri, Dec 18, 2026, 7:53 AM ET",
+  "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:51 AM ET); the CoinDesk feed failed. No new SEC filings and no new analyst actions were found for the holdings. CRCL and ETHA were moving 3% or more premarket at the time of the price snapshot; no company-specific reason from an allowed source is reported for either move.",
   "revisions": [],
+  "droppedLinks": [
+   {
+    "source": "South China Morning Post",
+    "headline": "Alibaba's HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
+    "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasse",
+    "reason": "SCMP is owned by Alibaba and no second source was available."
+   }
+  ],
   "market": {
    "driver": {
-    "text": "WSJ reported that U.S. stock futures rose, building on a tech-driven rebound after Beijing said the U.S. president told China's president he was willing to export more chips to China. South China Morning Post reported that Beijing's Ministry of Commerce said the two countries will push ahead with a further extension of their trade truce. Bloomberg reported that Treasuries extended losses as recovering risk appetite lifted stocks, while climbing oil prices rekindled inflation concerns.",
+    "text": "WSJ reported that U.S. stock futures fell on Friday after Micron's cautious outlook sparked broader concerns that the AI-driven memory boom might be reaching a peak. Bloomberg reported that Micron slipped in postmarket trading after the largest U.S. memory-chip maker delivered an underwhelming sales forecast. WSJ reported that Treasury yields were little changed on Friday following Thursday's increases.",
     "sourceName": "WSJ",
-    "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-stock-futures-rise-putting-major-indexes-back-on-course-for-2026-gains-3ec3025c?mod=rss_markets_main",
-    "pubTime": "Dec 17, 2026, 4:41 AM ET",
+    "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-de3ac9f1?mod=rss_markets_main",
+    "pubTime": "Dec 18, 2026, 4:45 AM ET",
     "sourceDepth": "headline"
    },
    "calendar": [
     {
-     "time": "Thu, Dec 17, 8:30 AM ET",
-     "text": "Weekly initial jobless claims, import and export prices, new residential construction for November, and the Philadelphia Fed manufacturing survey.",
-     "sourceName": "Federal Reserve Bank of New York",
-     "sourceUrl": "https://www.newyorkfed.org/research/calendars/nationalecon_cal"
-    },
-    {
-     "time": "Thu, Dec 17",
-     "text": "Commerce Secretary Lutnick is expected to face questions at a congressional hearing about Nvidia's advanced chips.",
-     "sourceName": "Bloomberg",
-     "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-17/the-pulse-12-17-2026-video"
-    },
-    {
-     "time": "Thu, Dec 17, after the close",
-     "text": "Micron Technology (not a holding) reports quarterly results.",
-     "sourceName": "Bloomberg",
-     "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-17/micron-s-stock-is-caught-between-hot-growth-and-ai-tug-of-war"
+     "time": "Fri, Dec 18",
+     "text": "MarketWatch reported that Friday's quarterly \"triple witching\" options and futures expiration is a record $9 trillion.",
+     "sourceName": "MarketWatch",
+     "sourceUrl": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories"
     }
    ]
   },
@@ -256,29 +252,38 @@
     "items": [
      {
       "type": "news",
-      "headline": "Bloomberg: House Democrat presses FBI and Justice Department over Nvidia fallout",
-      "summary": "Bloomberg reported that a senior House Democrat accused the heads of the Justice Department and FBI of turning a \"blind eye\" to the national security risks of CEO Jensen Huang's affair with a suspected Chinese asset, and of later trying to protect him from the public fallout. Written from the headline and the publisher's summary only.",
-      "sourceName": "Bloomberg",
-      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-fallout-prompts-probe-of-fbi-doj-by-key-house-democrat",
-      "pubTime": "Dec 17, 2026, 4:45 AM ET",
+      "headline": "WSJ: Lutnick dodges blame in Senate showdown over Nvidia chips",
+      "summary": "WSJ reported on Commerce Secretary Lutnick's Senate appearance over Nvidia chips, under the headline \"Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips.\" Written from the headline and the publisher's summary only.",
+      "sourceName": "WSJ",
+      "sourceUrl": "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=pls_whats_news_us_business_f",
+      "pubTime": "Dec 17, 2026, 6:10 PM ET",
       "sourceDepth": "headline"
      },
      {
       "type": "news",
-      "headline": "Bloomberg: Hon Hai dismisses staff who allegedly sold Nvidia chips to China",
-      "summary": "Bloomberg reported that Hon Hai Precision Industry said it dismissed all employees at a subsidiary linked to the alleged sale of stolen Nvidia chips to China. Written from the headline and the publisher's summary only.",
+      "headline": "Bloomberg: Lutnick shifts blame on Nvidia chip smuggling",
+      "summary": "Bloomberg reported that the commerce secretary says Nvidia needed to do more to keep its chips from China. Written from the headline and the publisher's summary only.",
       "sourceName": "Bloomberg",
-      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china",
-      "pubTime": "Dec 17, 2026, 6:45 AM ET",
+      "sourceUrl": "https://www.bloomberg.com/news/newsletters/2026-12-18/lutnick-shifts-blame-on-nvidia-chip-smuggling",
+      "pubTime": "Dec 18, 2026, 7:02 AM ET",
       "sourceDepth": "headline"
      },
      {
       "type": "news",
-      "headline": "MarketWatch: Lutnick's testimony matters for Huang's future at Nvidia",
-      "summary": "MarketWatch published a piece on why Commerce Secretary Lutnick's testimony matters, asking what Washington told Nvidia before it cut off a chip customer in Singapore. Written from the headline and the publisher's summary only.",
-      "sourceName": "MarketWatch",
-      "sourceUrl": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
-      "pubTime": "Dec 17, 2026, 7:15 AM ET",
+      "headline": "Bloomberg: Nvidia chip scandal reveals deepening rifts in Trump's cabinet",
+      "summary": "Bloomberg reported that Lutnick's implication of fellow administration officials in congressional testimony over how advanced Nvidia chips ended up in China deepened a rift in President Trump's cabinet over the policy. Written from the headline and the publisher's summary only.",
+      "sourceName": "Bloomberg",
+      "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-18/the-pulse-12-18-2026-video",
+      "pubTime": "Dec 18, 2026, 6:51 AM ET",
+      "sourceDepth": "headline"
+     },
+     {
+      "type": "news",
+      "headline": "WSJ: Members of Congress hold at least $14 million in Nvidia stock",
+      "summary": "WSJ reported that House and Senate lawmakers, including those on committees investigating the chip maker, disclosed at least $14 million in Nvidia stockholdings. Written from the headline and the publisher's summary only.",
+      "sourceName": "WSJ",
+      "sourceUrl": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
+      "pubTime": "Dec 17, 2026, 6:21 PM ET",
       "sourceDepth": "headline"
      }
     ]
@@ -307,26 +312,9 @@
    {
     "ticker": "AVGO",
     "name": "Broadcom Inc.",
-    "status": "updated",
-    "items": [
-     {
-      "type": "news",
-      "headline": "Broadcom files annual report (10-K)",
-      "summary": "Broadcom filed its annual report on Form 10-K with the SEC on Wednesday after the market close. Only the filing's form is reported here; its contents were not read.",
-      "sourceName": "SEC",
-      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
-      "pubTime": "Dec 16, 2026, 4:55 PM ET",
-      "sourceDepth": "headline"
-     }
-    ]
-   }
-  ],
-  "droppedLinks": [
-   {
-    "source": "Nikkei Asia",
-    "headline": "Chinese electronics chairman quits after US Nvidia chip indictment",
-    "url": "https://asia.nikkei.com/business/tech/semiconductors/chinese-electronics-chairman-quits-after-us-nvidia-chip-indictment",
-    "reason": "No summary in the feed; the resignation was already reported in the Dec 15 brief."
+    "status": "clean",
+    "items": [],
+    "cleanNote": "No material company news in this window."
    }
   ]
  }
