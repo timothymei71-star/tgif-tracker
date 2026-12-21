@@ -1,321 +1,341 @@
 {
- "recap": {
-  "label": "Daily Recap",
-  "populated": true,
-  "reportDate": "December 18, 2026",
-  "periodStart": "Thu, Dec 17, 2026, 4:00 PM ET (market close)",
-  "periodEnd": "Fri, Dec 18, 2026, 4:00 PM ET (market close)",
-  "lastUpdated": "Fri, Dec 18, 2026, 6:10 PM ET",
-  "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (6:08 PM ET); the CoinDesk feed failed. No new SEC filings and no new analyst actions were found for the holdings. TSLA moved 3% or more (closed up 4.6%); no company-specific reason from an allowed source is reported for that move, and the Nvidia items are not presented as the cause of its move.",
-  "revisions": [],
-  "droppedLinks": [
-   {
-    "source": "South China Morning Post",
-    "headline": "Alibaba's HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
-    "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasse",
-    "reason": "SCMP is owned by Alibaba and no second source was available."
-   }
-  ],
-  "market": {
-   "driver": {
-    "text": "WSJ reported that U.S. stocks ended the week on a positive note, rallying on better consumer sentiment and renewed optimism around artificial intelligence, with Micron dipping after its cautious guidance. WSJ also reported that Treasury yields were little changed as investors anticipated calmer trade around the holiday season, and that crude futures ended Friday's session mixed but posted gains for the week after increased attacks on shipping in the Middle East.",
-    "sourceName": "WSJ",
-    "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b?mod=rss_markets_main",
-    "pubTime": "Dec 18, 2026, 4:49 PM ET",
-    "sourceDepth": "headline"
-   },
-   "calendar": []
+  "recap": {
+    "label": "Daily Recap",
+    "populated": true,
+    "reportDate": "December 18, 2026",
+    "periodStart": "Thu, Dec 17, 2026, 4:00 PM ET (market close)",
+    "periodEnd": "Fri, Dec 18, 2026, 4:00 PM ET (market close)",
+    "lastUpdated": "Fri, Dec 18, 2026, 6:10 PM ET",
+    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (6:08 PM ET); the CoinDesk feed failed. No new SEC filings and no new analyst actions were found for the holdings. TSLA moved 3% or more (closed up 4.6%); no company-specific reason from an allowed source is reported for that move, and the Nvidia items are not presented as the cause of its move.",
+    "revisions": [],
+    "droppedLinks": [
+      {
+        "source": "South China Morning Post",
+        "headline": "Alibaba's HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
+        "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasse",
+        "reason": "SCMP is owned by Alibaba and no second source was available."
+      }
+    ],
+    "market": {
+      "driver": {
+        "text": "WSJ reported that U.S. stocks ended the week on a positive note, rallying on better consumer sentiment and renewed optimism around artificial intelligence, with Micron dipping after its cautious guidance. WSJ also reported that Treasury yields were little changed as investors anticipated calmer trade around the holiday season, and that crude futures ended Friday's session mixed but posted gains for the week after increased attacks on shipping in the Middle East.",
+        "sourceName": "WSJ",
+        "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b?mod=rss_markets_main",
+        "pubTime": "Dec 18, 2026, 4:49 PM ET",
+        "sourceDepth": "headline"
+      },
+      "calendar": []
+    },
+    "tickers": [
+      {
+        "ticker": "BABA",
+        "name": "Alibaba Group Holding Ltd",
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
+      },
+      {
+        "ticker": "CRCL",
+        "name": "Circle Internet Group, Inc.",
+        "status": "updated",
+        "items": [
+          {
+            "type": "news",
+            "headline": "The Block: Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+            "summary": "The Block reported that Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals. Written from the headline and the publisher's summary only.",
+            "sourceName": "The Block",
+            "sourceUrl": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+            "pubTime": "Dec 18, 2026, 4:16 PM ET",
+            "sourceDepth": "headline"
+          }
+        ]
+      },
+      {
+        "ticker": "ETHA",
+        "name": "iShares Ethereum Trust ETF",
+        "status": "updated",
+        "items": [
+          {
+            "type": "news",
+            "headline": "The Block: Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+            "summary": "The Block reported that Ethereum developers dropped 20 Hegotá proposals to prioritize the network's post-quantum migration. Written from the headline and the publisher's summary only.",
+            "sourceName": "The Block",
+            "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+            "pubTime": "Dec 18, 2026, 11:53 AM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "The Block: JPMorgan says quantum fears turn bitcoin traders 'extremely bearish'; Justin Drake warns of a more serious cryptographic attack",
+            "summary": "The Block's daily newsletter reported that JPMorgan says bitcoin positioning has turned 'extremely bearish' amid quantum fears, and that Ethereum's Justin Drake warns of a more devastating cryptographic attack. Written from the headline and the publisher's summary only.",
+            "sourceName": "The Block",
+            "sourceUrl": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+            "pubTime": "Dec 18, 2026, 12:40 AM ET",
+            "sourceDepth": "headline"
+          }
+        ]
+      },
+      {
+        "ticker": "FUTU",
+        "name": "Futu Holdings Ltd",
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA Corp",
+        "status": "updated",
+        "items": [
+          {
+            "type": "news",
+            "headline": "WSJ: Lutnick dodges blame in Senate showdown over Nvidia chips",
+            "summary": "WSJ reported on Commerce Secretary Lutnick's Senate appearance over Nvidia chips, under the headline \"Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips.\" Written from the headline and the publisher's summary only.",
+            "sourceName": "WSJ",
+            "sourceUrl": "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=pls_whats_news_us_business_f",
+            "pubTime": "Dec 17, 2026, 6:10 PM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "Bloomberg: Lutnick shifts blame on Nvidia chip smuggling",
+            "summary": "Bloomberg reported that the commerce secretary says Nvidia needed to do more to keep its chips from China. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/newsletters/2026-12-18/lutnick-shifts-blame-on-nvidia-chip-smuggling",
+            "pubTime": "Dec 18, 2026, 7:02 AM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "Bloomberg: Nvidia chip scandal reveals deepening rifts in Trump's cabinet",
+            "summary": "Bloomberg reported that Lutnick's implication of fellow administration officials in congressional testimony over how advanced Nvidia chips ended up in China deepened a rift in President Trump's cabinet over the policy. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-18/the-pulse-12-18-2026-video",
+            "pubTime": "Dec 18, 2026, 6:51 AM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "WSJ: Members of Congress hold at least $14 million in Nvidia stock",
+            "summary": "WSJ reported that House and Senate lawmakers, including those on committees investigating the chip maker, disclosed at least $14 million in Nvidia stockholdings. Written from the headline and the publisher's summary only.",
+            "sourceName": "WSJ",
+            "sourceUrl": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
+            "pubTime": "Dec 17, 2026, 6:21 PM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "Bloomberg: Nvidia eyes new cloud business model as scrutiny mounts",
+            "summary": "Bloomberg reported on Nvidia's proposal for a new business model overseas, owning the servers and taking a cut of cloud revenue, and that Commerce Secretary Lutnick said Nvidia faces big fines if the U.S. government finds it failed to properly vet customers. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-tech-12-18-2026-video",
+            "pubTime": "Dec 18, 2026, 2:11 PM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "SCMP: U.S. blacklists Megaspeed unit amid Nvidia chip scandal",
+            "summary": "SCMP reported that an Indonesian unit of Singaporean cloud firm Megaspeed was among dozens of companies added to a trade blacklist by the Trump administration on Friday, as it seeks to crack down on chip smuggling to China amid a scandal engulfing Nvidia. Written from the headline and the publisher's summary only.",
+            "sourceName": "South China Morning Post",
+            "sourceUrl": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
+            "pubTime": "Dec 18, 2026, 1:52 PM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "MarketWatch: How Nvidia's stock faded from the market's hottest AI trade to one of its biggest laggards",
+            "summary": "MarketWatch reported that Nvidia's stock performance ranks second-to-last in a major chip index for the year. Nvidia closed up 2.5% on Friday. Written from the headline and the publisher's summary only.",
+            "sourceName": "MarketWatch",
+            "sourceUrl": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+            "pubTime": "Dec 18, 2026, 4:47 PM ET",
+            "sourceDepth": "headline"
+          }
+        ]
+      },
+      {
+        "ticker": "TIGR",
+        "name": "UP Fintech Holding Ltd",
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla, Inc.",
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
+      },
+      {
+        "ticker": "GOOG",
+        "name": "Alphabet Inc.",
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
+      },
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom Inc.",
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
+      }
+    ]
   },
-  "tickers": [
-   {
-    "ticker": "BABA",
-    "name": "Alibaba Group Holding Ltd",
-    "status": "clean",
-    "items": [],
-    "cleanNote": "No material company news in this window."
-   },
-   {
-    "ticker": "CRCL",
-    "name": "Circle Internet Group, Inc.",
-    "status": "updated",
-    "items": [
-     {
-      "type": "news",
-      "headline": "The Block: Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
-      "summary": "The Block reported that Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals. Written from the headline and the publisher's summary only.",
-      "sourceName": "The Block",
-      "sourceUrl": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
-      "pubTime": "Dec 18, 2026, 4:16 PM ET",
-      "sourceDepth": "headline"
-     }
+  "morning": {
+    "label": "Morning Brief",
+    "populated": true,
+    "reportDate": "December 21, 2026",
+    "periodStart": "Fri, Dec 18, 2026, 4:00 PM ET (market close)",
+    "periodEnd": "Mon, Dec 21, 2026, 7:51 AM ET",
+    "lastUpdated": "Mon, Dec 21, 2026, 7:54 AM ET",
+    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:51 AM ET); the CoinDesk feed failed. No new SEC filings and no new analyst actions were found for the holdings. BABA and GOOG were moving 3% or more premarket at the time of the price snapshot; no company-specific reason from an allowed source is reported for either move. Monday window rolls up the weekend.",
+    "revisions": [],
+    "droppedLinks": [],
+    "market": {
+      "driver": {
+        "text": "WSJ reported that U.S. stock futures rose, led by the tech sector, after closing a volatile week higher on Friday. Bloomberg reported that US equity futures rose at the start of a holiday-shortened week, building on a recovery in stocks and fueling anticipation of a year-end rally. Bloomberg also reported that bond traders are looking to January inflation and jobs data to determine whether 10-year yields remain anchored around 5%.",
+        "sourceName": "WSJ",
+        "sourceUrl": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-ahead-of-holiday-shortened-week-02cbbc82?mod=rss_markets_main",
+        "pubTime": "Dec 21, 2026, 4:25 AM ET",
+        "sourceDepth": "headline"
+      },
+      "calendar": [
+        {
+          "time": "Wed, Dec 23",
+          "text": "WSJ reported that U.S. personal consumption expenditures (PCE) price data due on Wednesday could trigger big moves in Treasury yields and the dollar, according to VT Markets.",
+          "sourceName": "WSJ",
+          "sourceUrl": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main"
+        }
+      ]
+    },
+    "tickers": [
+      {
+        "ticker": "BABA",
+        "name": "Alibaba Group Holding Ltd",
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
+      },
+      {
+        "ticker": "CRCL",
+        "name": "Circle Internet Group, Inc.",
+        "status": "updated",
+        "items": [
+          {
+            "type": "news",
+            "headline": "The Block: Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+            "summary": "The Block reported that Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals. Written from the headline and the publisher's summary only.",
+            "sourceName": "The Block",
+            "sourceUrl": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
+            "pubTime": "Dec 18, 2026, 4:16 PM ET",
+            "sourceDepth": "headline"
+          }
+        ]
+      },
+      {
+        "ticker": "ETHA",
+        "name": "iShares Ethereum Trust ETF",
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
+      },
+      {
+        "ticker": "FUTU",
+        "name": "Futu Holdings Ltd",
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
+      },
+      {
+        "ticker": "NVDA",
+        "name": "NVIDIA Corp",
+        "status": "updated",
+        "items": [
+          {
+            "type": "news",
+            "headline": "WSJ: Nvidia struck gold in China with compliance shortcuts and workarounds",
+            "summary": "WSJ reported that the Southeast Asia market was just so-so until Nvidia supercharged sales to customers with barely concealed ties to China. Written from the headline and the publisher's summary only.",
+            "sourceName": "WSJ",
+            "sourceUrl": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?mod=rss_Technology",
+            "pubTime": "Dec 20, 2026, 9:00 PM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "WSJ: Nvidia supercharged Southeast Asia sales through firms tied to China",
+            "summary": "WSJ ran this headline in its Monday technology coverage. Written from the headline and the publisher's summary only.",
+            "sourceName": "WSJ",
+            "sourceUrl": "https://www.wsj.com/articles/nvidia-supercharged-southeast-asia-sales-through-firms-tied-to-china-aa926436?mod=rss_Technology",
+            "pubTime": "Dec 21, 2026, 5:51 AM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "Bloomberg: Singapore opens new probe into Megaspeed",
+            "summary": "Bloomberg reported that Singapore is launching a new investigation into Megaspeed International Pte., ramping up pressure on a company alleged to be at the heart of a network that diverted restricted Nvidia Corp. chips to China. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-21/singapore-tightens-pressure-on-megaspeed-with-new-investigation",
+            "pubTime": "Dec 20, 2026, 9:00 PM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "Bloomberg: US Senate passes export control legislation on advanced AI chips",
+            "summary": "Bloomberg's The Pulse reported that the US Senate passed new export control legislation on advanced AI chips and equipment, aimed at limiting China's access to the technology following the controversy surrounding Nvidia Chief Executive Jensen Huang. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-21/the-pulse-12-21-2026-video",
+            "pubTime": "Dec 21, 2026, 6:47 AM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "SCMP: Bernstein says Nvidia could earn more renting AI chips, but a full cloud pivot is unlikely",
+            "summary": "SCMP reported on a Bernstein research note, after CEO Jensen Huang signalled the company might lease advanced chips such as Vera Rubin, saying a rental model could offer substantially higher profits than outright sales. Written from the headline and the publisher's summary only.",
+            "sourceName": "South China Morning Post",
+            "sourceUrl": "https://www.scmp.com/tech/big-tech/article/3378818/nvidia-could-reap-higher-profits-renting-ai-chips-full-cloud-pivot-unlikely-bernstein",
+            "pubTime": "Dec 21, 2026, 12:47 AM ET",
+            "sourceDepth": "headline"
+          }
+        ]
+      },
+      {
+        "ticker": "TIGR",
+        "name": "UP Fintech Holding Ltd",
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
+      },
+      {
+        "ticker": "TSLA",
+        "name": "Tesla, Inc.",
+        "status": "updated",
+        "items": [
+          {
+            "type": "news",
+            "headline": "WSJ: Meet Tesla's first Cybercab buyers",
+            "summary": "WSJ reported that a small group of buyers were invited to own the electric-vehicle company's steering-wheel-free coupe, priced at $29,990, with some restrictions. Written from the headline and the publisher's summary only.",
+            "sourceName": "WSJ",
+            "sourceUrl": "https://www.wsj.com/business/autos/tesla-cybercab-first-buyers-ed1119ff?mod=pls_whats_news_us_business_f",
+            "pubTime": "Dec 19, 2026, 5:30 AM ET",
+            "sourceDepth": "headline"
+          }
+        ]
+      },
+      {
+        "ticker": "GOOG",
+        "name": "Alphabet Inc.",
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
+      },
+      {
+        "ticker": "AVGO",
+        "name": "Broadcom Inc.",
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
+      }
     ]
-   },
-   {
-    "ticker": "ETHA",
-    "name": "iShares Ethereum Trust ETF",
-    "status": "updated",
-    "items": [
-     {
-      "type": "news",
-      "headline": "The Block: Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
-      "summary": "The Block reported that Ethereum developers dropped 20 Hegotá proposals to prioritize the network's post-quantum migration. Written from the headline and the publisher's summary only.",
-      "sourceName": "The Block",
-      "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
-      "pubTime": "Dec 18, 2026, 11:53 AM ET",
-      "sourceDepth": "headline"
-     },
-     {
-      "type": "news",
-      "headline": "The Block: JPMorgan says quantum fears turn bitcoin traders 'extremely bearish'; Justin Drake warns of a more serious cryptographic attack",
-      "summary": "The Block's daily newsletter reported that JPMorgan says bitcoin positioning has turned 'extremely bearish' amid quantum fears, and that Ethereum's Justin Drake warns of a more devastating cryptographic attack. Written from the headline and the publisher's summary only.",
-      "sourceName": "The Block",
-      "sourceUrl": "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
-      "pubTime": "Dec 18, 2026, 12:40 AM ET",
-      "sourceDepth": "headline"
-     }
-    ]
-   },
-   {
-    "ticker": "FUTU",
-    "name": "Futu Holdings Ltd",
-    "status": "clean",
-    "items": [],
-    "cleanNote": "No material company news in this window."
-   },
-   {
-    "ticker": "NVDA",
-    "name": "NVIDIA Corp",
-    "status": "updated",
-    "items": [
-     {
-      "type": "news",
-      "headline": "WSJ: Lutnick dodges blame in Senate showdown over Nvidia chips",
-      "summary": "WSJ reported on Commerce Secretary Lutnick's Senate appearance over Nvidia chips, under the headline \"Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips.\" Written from the headline and the publisher's summary only.",
-      "sourceName": "WSJ",
-      "sourceUrl": "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=pls_whats_news_us_business_f",
-      "pubTime": "Dec 17, 2026, 6:10 PM ET",
-      "sourceDepth": "headline"
-     },
-     {
-      "type": "news",
-      "headline": "Bloomberg: Lutnick shifts blame on Nvidia chip smuggling",
-      "summary": "Bloomberg reported that the commerce secretary says Nvidia needed to do more to keep its chips from China. Written from the headline and the publisher's summary only.",
-      "sourceName": "Bloomberg",
-      "sourceUrl": "https://www.bloomberg.com/news/newsletters/2026-12-18/lutnick-shifts-blame-on-nvidia-chip-smuggling",
-      "pubTime": "Dec 18, 2026, 7:02 AM ET",
-      "sourceDepth": "headline"
-     },
-     {
-      "type": "news",
-      "headline": "Bloomberg: Nvidia chip scandal reveals deepening rifts in Trump's cabinet",
-      "summary": "Bloomberg reported that Lutnick's implication of fellow administration officials in congressional testimony over how advanced Nvidia chips ended up in China deepened a rift in President Trump's cabinet over the policy. Written from the headline and the publisher's summary only.",
-      "sourceName": "Bloomberg",
-      "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-18/the-pulse-12-18-2026-video",
-      "pubTime": "Dec 18, 2026, 6:51 AM ET",
-      "sourceDepth": "headline"
-     },
-     {
-      "type": "news",
-      "headline": "WSJ: Members of Congress hold at least $14 million in Nvidia stock",
-      "summary": "WSJ reported that House and Senate lawmakers, including those on committees investigating the chip maker, disclosed at least $14 million in Nvidia stockholdings. Written from the headline and the publisher's summary only.",
-      "sourceName": "WSJ",
-      "sourceUrl": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
-      "pubTime": "Dec 17, 2026, 6:21 PM ET",
-      "sourceDepth": "headline"
-     },
-     {
-      "type": "news",
-      "headline": "Bloomberg: Nvidia eyes new cloud business model as scrutiny mounts",
-      "summary": "Bloomberg reported on Nvidia's proposal for a new business model overseas, owning the servers and taking a cut of cloud revenue, and that Commerce Secretary Lutnick said Nvidia faces big fines if the U.S. government finds it failed to properly vet customers. Written from the headline and the publisher's summary only.",
-      "sourceName": "Bloomberg",
-      "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-tech-12-18-2026-video",
-      "pubTime": "Dec 18, 2026, 2:11 PM ET",
-      "sourceDepth": "headline"
-     },
-     {
-      "type": "news",
-      "headline": "SCMP: U.S. blacklists Megaspeed unit amid Nvidia chip scandal",
-      "summary": "SCMP reported that an Indonesian unit of Singaporean cloud firm Megaspeed was among dozens of companies added to a trade blacklist by the Trump administration on Friday, as it seeks to crack down on chip smuggling to China amid a scandal engulfing Nvidia. Written from the headline and the publisher's summary only.",
-      "sourceName": "South China Morning Post",
-      "sourceUrl": "https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
-      "pubTime": "Dec 18, 2026, 1:52 PM ET",
-      "sourceDepth": "headline"
-     },
-     {
-      "type": "news",
-      "headline": "MarketWatch: How Nvidia's stock faded from the market's hottest AI trade to one of its biggest laggards",
-      "summary": "MarketWatch reported that Nvidia's stock performance ranks second-to-last in a major chip index for the year. Nvidia closed up 2.5% on Friday. Written from the headline and the publisher's summary only.",
-      "sourceName": "MarketWatch",
-      "sourceUrl": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-      "pubTime": "Dec 18, 2026, 4:47 PM ET",
-      "sourceDepth": "headline"
-     }
-    ]
-   },
-   {
-    "ticker": "TIGR",
-    "name": "UP Fintech Holding Ltd",
-    "status": "clean",
-    "items": [],
-    "cleanNote": "No material company news in this window."
-   },
-   {
-    "ticker": "TSLA",
-    "name": "Tesla, Inc.",
-    "status": "clean",
-    "items": [],
-    "cleanNote": "No material company news in this window."
-   },
-   {
-    "ticker": "GOOG",
-    "name": "Alphabet Inc.",
-    "status": "clean",
-    "items": [],
-    "cleanNote": "No material company news in this window."
-   },
-   {
-    "ticker": "AVGO",
-    "name": "Broadcom Inc.",
-    "status": "clean",
-    "items": [],
-    "cleanNote": "No material company news in this window."
-   }
-  ]
- },
- "morning": {
-  "label": "Morning Brief",
-  "populated": true,
-  "reportDate": "December 18, 2026",
-  "periodStart": "Thu, Dec 17, 2026, 4:00 PM ET (market close)",
-  "periodEnd": "Fri, Dec 18, 2026, 7:51 AM ET",
-  "lastUpdated": "Fri, Dec 18, 2026, 7:53 AM ET",
-  "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:51 AM ET); the CoinDesk feed failed. No new SEC filings and no new analyst actions were found for the holdings. CRCL and ETHA were moving 3% or more premarket at the time of the price snapshot; no company-specific reason from an allowed source is reported for either move.",
-  "revisions": [],
-  "droppedLinks": [
-   {
-    "source": "South China Morning Post",
-    "headline": "Alibaba's HappyWan model powers AI revenue as Chinese tech giant surpasses growth target",
-    "url": "https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasse",
-    "reason": "SCMP is owned by Alibaba and no second source was available."
-   }
-  ],
-  "market": {
-   "driver": {
-    "text": "WSJ reported that U.S. stock futures fell on Friday after Micron's cautious outlook sparked broader concerns that the AI-driven memory boom might be reaching a peak. Bloomberg reported that Micron slipped in postmarket trading after the largest U.S. memory-chip maker delivered an underwhelming sales forecast. WSJ reported that Treasury yields were little changed on Friday following Thursday's increases.",
-    "sourceName": "WSJ",
-    "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-de3ac9f1?mod=rss_markets_main",
-    "pubTime": "Dec 18, 2026, 4:45 AM ET",
-    "sourceDepth": "headline"
-   },
-   "calendar": [
-    {
-     "time": "Fri, Dec 18",
-     "text": "MarketWatch reported that Friday's quarterly \"triple witching\" options and futures expiration is a record $9 trillion.",
-     "sourceName": "MarketWatch",
-     "sourceUrl": "https://www.marketwatch.com/story/how-fridays-record-9-trillion-triple-witching-could-clear-a-path-for-a-monster-year-end-rally-f0c316ae?mod=mw_rss_topstories"
-    }
-   ]
-  },
-  "tickers": [
-   {
-    "ticker": "BABA",
-    "name": "Alibaba Group Holding Ltd",
-    "status": "clean",
-    "items": [],
-    "cleanNote": "No material company news in this window."
-   },
-   {
-    "ticker": "CRCL",
-    "name": "Circle Internet Group, Inc.",
-    "status": "clean",
-    "items": [],
-    "cleanNote": "No material company news in this window."
-   },
-   {
-    "ticker": "ETHA",
-    "name": "iShares Ethereum Trust ETF",
-    "status": "clean",
-    "items": [],
-    "cleanNote": "No material company news in this window."
-   },
-   {
-    "ticker": "FUTU",
-    "name": "Futu Holdings Ltd",
-    "status": "clean",
-    "items": [],
-    "cleanNote": "No material company news in this window."
-   },
-   {
-    "ticker": "NVDA",
-    "name": "NVIDIA Corp",
-    "status": "updated",
-    "items": [
-     {
-      "type": "news",
-      "headline": "WSJ: Lutnick dodges blame in Senate showdown over Nvidia chips",
-      "summary": "WSJ reported on Commerce Secretary Lutnick's Senate appearance over Nvidia chips, under the headline \"Defiant Lutnick Dodges Blame in Senate Showdown over Nvidia Chips.\" Written from the headline and the publisher's summary only.",
-      "sourceName": "WSJ",
-      "sourceUrl": "https://www.wsj.com/politics/policy/defiant-lutnick-dodges-blame-in-senate-showdown-over-nvidia-chips-34a5e424?mod=pls_whats_news_us_business_f",
-      "pubTime": "Dec 17, 2026, 6:10 PM ET",
-      "sourceDepth": "headline"
-     },
-     {
-      "type": "news",
-      "headline": "Bloomberg: Lutnick shifts blame on Nvidia chip smuggling",
-      "summary": "Bloomberg reported that the commerce secretary says Nvidia needed to do more to keep its chips from China. Written from the headline and the publisher's summary only.",
-      "sourceName": "Bloomberg",
-      "sourceUrl": "https://www.bloomberg.com/news/newsletters/2026-12-18/lutnick-shifts-blame-on-nvidia-chip-smuggling",
-      "pubTime": "Dec 18, 2026, 7:02 AM ET",
-      "sourceDepth": "headline"
-     },
-     {
-      "type": "news",
-      "headline": "Bloomberg: Nvidia chip scandal reveals deepening rifts in Trump's cabinet",
-      "summary": "Bloomberg reported that Lutnick's implication of fellow administration officials in congressional testimony over how advanced Nvidia chips ended up in China deepened a rift in President Trump's cabinet over the policy. Written from the headline and the publisher's summary only.",
-      "sourceName": "Bloomberg",
-      "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-18/the-pulse-12-18-2026-video",
-      "pubTime": "Dec 18, 2026, 6:51 AM ET",
-      "sourceDepth": "headline"
-     },
-     {
-      "type": "news",
-      "headline": "WSJ: Members of Congress hold at least $14 million in Nvidia stock",
-      "summary": "WSJ reported that House and Senate lawmakers, including those on committees investigating the chip maker, disclosed at least $14 million in Nvidia stockholdings. Written from the headline and the publisher's summary only.",
-      "sourceName": "WSJ",
-      "sourceUrl": "https://www.wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_markets_main",
-      "pubTime": "Dec 17, 2026, 6:21 PM ET",
-      "sourceDepth": "headline"
-     }
-    ]
-   },
-   {
-    "ticker": "TIGR",
-    "name": "UP Fintech Holding Ltd",
-    "status": "clean",
-    "items": [],
-    "cleanNote": "No material company news in this window."
-   },
-   {
-    "ticker": "TSLA",
-    "name": "Tesla, Inc.",
-    "status": "clean",
-    "items": [],
-    "cleanNote": "No material company news in this window."
-   },
-   {
-    "ticker": "GOOG",
-    "name": "Alphabet Inc.",
-    "status": "clean",
-    "items": [],
-    "cleanNote": "No material company news in this window."
-   },
-   {
-    "ticker": "AVGO",
-    "name": "Broadcom Inc.",
-    "status": "clean",
-    "items": [],
-    "cleanNote": "No material company news in this window."
-   }
-  ]
- }
+  }
 }
