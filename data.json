@@ -2,22 +2,27 @@
   "recap": {
     "label": "Daily Recap",
     "populated": true,
-    "reportDate": "December 21, 2026",
-    "periodStart": "Fri, Dec 18, 2026, 4:00 PM ET (market close)",
-    "periodEnd": "Mon, Dec 21, 2026, 4:00 PM ET (market close)",
-    "lastUpdated": "Mon, Dec 21, 2026, 6:11 PM ET",
-    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (6:08 PM ET); the CoinDesk feed failed. No new SEC filings and no new analyst actions were found for the holdings. No holding moved 3% or more at the close. Monday window rolls up the weekend.",
+    "reportDate": "December 22, 2026",
+    "periodStart": "Mon, Dec 21, 2026, 4:00 PM ET (market close)",
+    "periodEnd": "Tue, Dec 22, 2026, 4:00 PM ET (market close)",
+    "lastUpdated": "Tue, Dec 22, 2026, 6:11 PM ET",
+    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (6:08 PM ET); the CoinDesk feed failed. No analyst actions were found for the holdings. NVDA (-4.60%) and ETHA (+3.73%) moved 3% or more at the close; NVDA's move coincides with the chip export legislation and the S&P rating cut covered below. No company-specific reason from an allowed source is reported for ETHA's move or for AVGO's decline (-2.71%).",
     "revisions": [],
     "droppedLinks": [],
     "market": {
       "driver": {
-        "text": "WSJ reported that U.S. stocks rose on Monday, extending a rally from the second half of last week, though the gains were relatively modest and AI jitters persisted; WSJ later reported that AI bets added to last week's gains ahead of inflation data. Bloomberg reported that the S&P 500 notched its best four-day rally since April 2025 on gains in megacap technology companies in thin trading at the start of a holiday-shortened week. WSJ also reported that U.S. Treasury yields were higher than Friday's settle, with BMO's rates strategy team saying the start of 2027 will likely be defined by typical bearish seasonals.",
+        "text": "WSJ reported that U.S. stocks fell as the return of artificial-intelligence and Strait of Hormuz jitters moderated recent gains. Bloomberg reported that the Nasdaq 100 snapped a four-day rally, led by steep declines in Nvidia and other big semiconductor companies, as Congress moved to restrict China's ability to access artificial-intelligence chips. WSJ reported that stocks declined further after S&P Global Ratings downgraded Nvidia's debt by one notch, and that oil futures settled higher as increased attacks on infrastructure and shipping in the Middle East raised concerns about oil flows from the region.",
         "sourceName": "WSJ",
-        "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-stocks-up-as-ai-rebound-resumes-74a41b7a?mod=rss_markets_main",
-        "pubTime": "Dec 21, 2026, 5:27 PM ET",
+        "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-as-ai-war-worries-return-fe9a0384?mod=rss_markets_main",
+        "pubTime": "Dec 22, 2026, 4:39 PM ET",
         "sourceDepth": "headline"
       },
-      "calendar": []
+      "calendar": [],
+      "cryptoDriver": {
+        "text": "Bloomberg reported that Bitcoin rallied after Anthropic published research on GitHub examining how digital wallets could withstand the threat of quantum computing.",
+        "sourceName": "Bloomberg",
+        "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github"
+      }
     },
     "tickers": [
       {
@@ -34,37 +39,37 @@
         "items": [
           {
             "type": "news",
-            "headline": "The Block: Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
-            "summary": "The Block reported that Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals. CRCL closed up 1.32%. Written from the headline and the publisher's summary only.",
-            "sourceName": "The Block",
-            "sourceUrl": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
-            "pubTime": "Dec 18, 2026, 4:16 PM ET",
-            "sourceDepth": "headline"
+            "headline": "Circle commits $300 million to Variational partnership to bring derivatives trading to Arc",
+            "summary": "In an 8-K (Items 3.02, 7.01, 8.01, 9.01) and press release, Circle and Variational Research announced a strategic partnership to bring retail and institutional derivatives trading to Circle's Arc blockchain. Variational's Omni retail trading platform will become Arc's flagship retail venue and is expected to bring more than $200 million in USDC deposits and liquidity to the network. Circle's $300 million commitment consists of $100 million cash for Variational Research's Series B preferred stock and a $200 million capital contribution to a joint venture to develop an institutional trading platform, payable in Circle Class A common stock or, at Circle's option, cash. The transactions are subject to customary closing conditions; the filing notes possible dilution from the issuance of Class A common stock, and that Omni is not offered to U.S. persons. CRCL closed up 0.89%.",
+            "sourceName": "SEC filing (Circle 8-K)",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000331/crcl-20261222.htm",
+            "pubTime": "Dec 22, 2026, 8:02 AM ET",
+            "sourceDepth": "full"
           }
         ]
       },
       {
         "ticker": "ETHA",
         "name": "iShares Ethereum Trust ETF",
-        "status": "updated",
-        "items": [
-          {
-            "type": "news",
-            "headline": "The Block: Tom Lee's Bitmine reaches 5% of Ethereum supply goal after 17 months of buying",
-            "summary": "The Block reported that Bitmine's Ethereum buying campaign has reached its stated limit, with staking operations accounting for most of its ether holdings. ETHA closed down 1.83%. Written from the headline and the publisher's summary only.",
-            "sourceName": "The Block",
-            "sourceUrl": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310",
-            "pubTime": "Dec 21, 2026, 9:40 AM ET",
-            "sourceDepth": "headline"
-          }
-        ]
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
       },
       {
         "ticker": "FUTU",
         "name": "Futu Holdings Ltd",
-        "status": "clean",
-        "items": [],
-        "cleanNote": "No material company news in this window."
+        "status": "updated",
+        "items": [
+          {
+            "type": "news",
+            "headline": "Futu's U.S. clearing unit settles with FINRA for a US$10 million fine",
+            "summary": "In a 6-K, Futu said Futu Clearing Inc. settled with FINRA on December 21, 2026, resolving findings about alleged deficiencies in its surveillance over potentially manipulative trading and its regulatory compliance controls. Without admitting or denying the findings, the unit agreed to a US$10 million fine and an undertaking to continue to retain a third-party compliance consultant. Futu said the unit has appointed a new Chief Compliance Officer, established a dedicated trade surveillance team, enhanced procedures for investigating and escalating suspicious activity, tightened controls over higher-risk securities and expanded surveillance to cover extended-hours trading. The filing was accepted at 4:01 PM ET, after the close.",
+            "sourceName": "SEC filing (Futu 6-K)",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1754581/000110465926140066/tm2632438d1_6k.htm",
+            "pubTime": "Dec 22, 2026, 4:01 PM ET",
+            "sourceDepth": "full"
+          }
+        ]
       },
       {
         "ticker": "NVDA",
@@ -73,8 +78,17 @@
         "items": [
           {
             "type": "news",
+            "headline": "S&P cuts Nvidia's credit rating by one notch",
+            "summary": "Bloomberg reported that S&P Global Ratings cut Nvidia Corp.'s credit rating by one notch on Tuesday, the latest fallout from a series of scandals tied to Chief Executive Officer Jensen Huang's infidelity and the company's alleged failure to prevent chip smuggling. WSJ reported that S&P pointed to investigations into internal controls at the chip maker. NVDA closed down 4.60%. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
+            "pubTime": "Dec 22, 2026, 12:29 PM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
             "headline": "WSJ: House votes 331-0 to restrict chip exports after Nvidia scandal",
-            "summary": "WSJ reported that the House voted 331-0 on a package it described as the most significant response yet to revelations that advanced U.S. semiconductors were smuggled into China. MarketWatch reported that the House approved the export-controls package after the Senate gave its approval over the weekend. NVDA closed up 0.16%. Written from the headline and the publisher's summary only.",
+            "summary": "WSJ reported that the House voted 331-0 on a package it described as the most significant response yet to revelations that advanced U.S. semiconductors were smuggled into China. MarketWatch reported that Nvidia and other chip stocks slid after the Match Act passed and that China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, according to analysts. WSJ reported that China, Japan and the Netherlands said the act would hurt the industry and violate countries' sovereignty. Written from the headline and the publisher's summary only.",
             "sourceName": "WSJ",
             "sourceUrl": "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=rss_Technology",
             "pubTime": "Dec 21, 2026, 5:44 PM ET",
@@ -82,56 +96,20 @@
           },
           {
             "type": "news",
-            "headline": "MarketWatch: Washington moves to curb foreign access to AI chips; what it means for Nvidia",
-            "summary": "MarketWatch reported that the House approved an export-controls package after the Senate gave its OK over the weekend, and examined what it means for Nvidia and the U.S.-China trade truce. Written from the headline and the publisher's summary only.",
-            "sourceName": "MarketWatch",
-            "sourceUrl": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-            "pubTime": "Dec 21, 2026, 5:07 PM ET",
-            "sourceDepth": "headline"
-          },
-          {
-            "type": "news",
-            "headline": "WSJ: Nvidia supercharged Southeast Asia sales through firms tied to China",
-            "summary": "WSJ reported that the Southeast Asia market was just so-so until Nvidia supercharged sales to customers with barely concealed ties to China, and that its China boom relied on compliance shortcuts and lax oversight. Written from the headline and the publisher's summary only.",
+            "headline": "Jensen Huang says he is '100% back' and Nvidia has a succession plan for emergencies",
+            "summary": "WSJ reported that the Nvidia CEO, in a podcast appearance, said the company will take on an \"elevated sense of responsibility\" after the scandal. Bloomberg reported that Huang said he recently worked with the board to establish a succession plan should the company once again find itself suddenly without a CEO, and MarketWatch reported that Nvidia is \"pressure testing\" its succession planning and creating an \"interim chief operating team.\" Written from the headline and the publisher's summary only.",
             "sourceName": "WSJ",
-            "sourceUrl": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?mod=rss_Technology",
-            "pubTime": "Dec 20, 2026, 9:00 PM ET",
+            "sourceUrl": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f?mod=pls_whats_news_us_business_f",
+            "pubTime": "Dec 22, 2026, 8:24 AM ET",
             "sourceDepth": "headline"
           },
           {
             "type": "news",
-            "headline": "Bloomberg: Singapore opens new probe into Megaspeed",
-            "summary": "Bloomberg reported that Singapore is launching a new investigation into Megaspeed International Pte., ramping up pressure on a company alleged to be at the heart of a network that diverted restricted Nvidia Corp. chips to China. Written from the headline and the publisher's summary only.",
-            "sourceName": "Bloomberg",
-            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-21/singapore-tightens-pressure-on-megaspeed-with-new-investigation",
-            "pubTime": "Dec 20, 2026, 9:00 PM ET",
-            "sourceDepth": "headline"
-          },
-          {
-            "type": "news",
-            "headline": "WSJ: EU officials set to review Nvidia's $13 billion Hugging Face deal",
-            "summary": "WSJ reported that Nvidia will need a sign-off from the European Commission to close the transaction, the EU's executive arm said Monday. Written from the headline and the publisher's summary only.",
-            "sourceName": "WSJ",
-            "sourceUrl": "https://www.wsj.com/business/eu-officials-set-to-review-nvidias-13-billion-hugging-face-deal-bb7b204c?mod=pls_whats_news_us_business_f",
-            "pubTime": "Dec 21, 2026, 8:36 AM ET",
-            "sourceDepth": "headline"
-          },
-          {
-            "type": "news",
-            "headline": "Bloomberg: Jensen Huang tries to boost morale at Nvidia, says he's 'All In'",
-            "summary": "Bloomberg reported that Nvidia CEO Jensen Huang apologized to staff for the weeks of drama that engulfed the company and tried to rally employees' morale for the year ahead. Written from the headline and the publisher's summary only.",
-            "sourceName": "Bloomberg",
-            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-21/jensen-huang-tries-to-boost-morale-at-nvidia-says-he-s-all-in",
-            "pubTime": "Dec 21, 2026, 1:41 PM ET",
-            "sourceDepth": "headline"
-          },
-          {
-            "type": "news",
-            "headline": "SCMP: Bernstein says Nvidia could earn more renting AI chips, but a full cloud pivot is unlikely",
-            "summary": "SCMP reported on a Bernstein research note, after CEO Jensen Huang signalled the company might lease advanced chips such as Vera Rubin, saying a rental model could offer substantially higher profits than outright sales. Written from the headline and the publisher's summary only.",
-            "sourceName": "South China Morning Post",
-            "sourceUrl": "https://www.scmp.com/tech/big-tech/article/3378818/nvidia-could-reap-higher-profits-renting-ai-chips-full-cloud-pivot-unlikely-bernstein",
-            "pubTime": "Dec 21, 2026, 12:47 AM ET",
+            "headline": "FT: What US chip export controls will mean for Nvidia and the world",
+            "summary": "The Financial Times reported that the package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea. Written from the headline and the publisher's summary only.",
+            "sourceName": "Financial Times",
+            "sourceUrl": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
+            "pubTime": "Dec 22, 2026, 3:14 AM ET",
             "sourceDepth": "headline"
           }
         ]
@@ -150,11 +128,11 @@
         "items": [
           {
             "type": "news",
-            "headline": "WSJ: Meet Tesla's first Cybercab buyers",
-            "summary": "WSJ reported that a small group of buyers were invited to own the electric-vehicle company's steering-wheel-free coupe, priced at $29,990, with some restrictions. TSLA closed down 0.46%. Written from the headline and the publisher's summary only.",
-            "sourceName": "WSJ",
-            "sourceUrl": "https://www.wsj.com/business/autos/tesla-cybercab-first-buyers-ed1119ff?mod=pls_whats_news_us_business_f",
-            "pubTime": "Dec 19, 2026, 5:30 AM ET",
+            "headline": "Bloomberg: Tesla faces new lawsuit over driver-assistance system after fatal Illinois crash",
+            "summary": "Bloomberg reported that in Illinois last year a driver died when his Tesla Model 3 struck a semi truck crossing the highway, with circumstances it described as strikingly similar to a fatal 2016 collision, and that the carmaker now faces a new lawsuit questioning the safety of its driver-assistance system. TSLA closed up 0.16%. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-22/tesla-crash-points-to-autopilot-danger-around-semis-video",
+            "pubTime": "Dec 22, 2026, 3:57 PM ET",
             "sourceDepth": "headline"
           }
         ]
@@ -166,20 +144,11 @@
         "items": [
           {
             "type": "news",
-            "headline": "MarketWatch: Alphabet's stock gets a much-needed jolt from rapid-fire AI launches",
-            "summary": "MarketWatch reported that the launch of Gemini Agent and new AI models is helping Google flip a sluggish 2026 narrative. GOOG closed up 2.61%. Written from the headline and the publisher's summary only.",
-            "sourceName": "MarketWatch",
-            "sourceUrl": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-            "pubTime": "Dec 21, 2026, 4:30 PM ET",
-            "sourceDepth": "headline"
-          },
-          {
-            "type": "news",
-            "headline": "Nikkei Asia: JCB and Google team on AI-powered shopping in Japan",
-            "summary": "Nikkei Asia reported that JCB and Google are teaming up on AI-powered shopping in Japan. Written from the headline and the publisher's summary only.",
-            "sourceName": "Nikkei Asia",
-            "sourceUrl": "https://asia.nikkei.com/business/technology/artificial-intelligence/jcb-and-google-team-on-ai-powered-shopping-in-japan",
-            "pubTime": "Dec 21, 2026",
+            "headline": "WSJ: Google's AI-powered answers are squeezing its cash-cow ad business",
+            "summary": "WSJ reported that the company is testing new ad products as it tries to monetize the AI overhaul of its core search function. GOOG closed up 0.05%. Written from the headline and the publisher's summary only.",
+            "sourceName": "WSJ",
+            "sourceUrl": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?mod=rss_Technology",
+            "pubTime": "Dec 21, 2026, 8:00 PM ET",
             "sourceDepth": "headline"
           }
         ]
