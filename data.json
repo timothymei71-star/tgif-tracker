@@ -196,27 +196,27 @@
   "morning": {
     "label": "Morning Brief",
     "populated": true,
-    "reportDate": "December 21, 2026",
-    "periodStart": "Fri, Dec 18, 2026, 4:00 PM ET (market close)",
-    "periodEnd": "Mon, Dec 21, 2026, 7:51 AM ET",
-    "lastUpdated": "Mon, Dec 21, 2026, 7:54 AM ET",
-    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:51 AM ET); the CoinDesk feed failed. No new SEC filings and no new analyst actions were found for the holdings. BABA and GOOG were moving 3% or more premarket at the time of the price snapshot; no company-specific reason from an allowed source is reported for either move. Monday window rolls up the weekend.",
+    "reportDate": "December 22, 2026",
+    "periodStart": "Mon, Dec 21, 2026, 4:00 PM ET (market close)",
+    "periodEnd": "Tue, Dec 22, 2026, 7:51 AM ET",
+    "lastUpdated": "Tue, Dec 22, 2026, 7:53 AM ET",
+    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:51 AM ET); the CoinDesk feed failed. No new SEC filings and no new analyst actions were found for the holdings. NVDA and AVGO were moving 3% or more premarket at the time of the price snapshot; NVDA's move coincides with the chip export legislation covered in the market driver, and no company-specific reason from an allowed source is reported for AVGO.",
     "revisions": [],
     "droppedLinks": [],
     "market": {
       "driver": {
-        "text": "WSJ reported that U.S. stock futures rose, led by the tech sector, after closing a volatile week higher on Friday. Bloomberg reported that US equity futures rose at the start of a holiday-shortened week, building on a recovery in stocks and fueling anticipation of a year-end rally. Bloomberg also reported that bond traders are looking to January inflation and jobs data to determine whether 10-year yields remain anchored around 5%.",
-        "sourceName": "WSJ",
-        "sourceUrl": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-ahead-of-holiday-shortened-week-02cbbc82?mod=rss_markets_main",
-        "pubTime": "Dec 21, 2026, 4:25 AM ET",
+        "text": "Bloomberg reported that US equity futures pointed to a weaker open after a four-day rally, as Congress moved to restrict China's ability to access artificial intelligence chips, risking reprisal by Beijing. WSJ reported that Nasdaq futures fell after Congress voted to pass measures restricting the export of computing chips and manufacturing equipment. Bloomberg also reported that China slammed the new curbs and threatened to retaliate.",
+        "sourceName": "Bloomberg",
+        "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
+        "pubTime": "Dec 22, 2026, 4:39 AM ET",
         "sourceDepth": "headline"
       },
       "calendar": [
         {
-          "time": "Wed, Dec 23",
-          "text": "WSJ reported that U.S. personal consumption expenditures (PCE) price data due on Wednesday could trigger big moves in Treasury yields and the dollar, according to VT Markets.",
+          "time": "Tue, Dec 22",
+          "text": "WSJ reported that the dollar was little changed as investors awaited U.S. economic data for signals on the outlook for the Fed's policy path.",
           "sourceName": "WSJ",
-          "sourceUrl": "https://www.wsj.com/finance/jgb-futures-consolidate-but-may-be-weighed-by-prospects-of-further-boj-rate-hikes-cd1e1999?mod=rss_markets_main"
+          "sourceUrl": "https://www.wsj.com/finance/currencies/yen-may-weaken-vs-some-currencies-amid-risk-appetite-43112eea?mod=rss_markets_main"
         }
       ]
     },
@@ -231,18 +231,9 @@
       {
         "ticker": "CRCL",
         "name": "Circle Internet Group, Inc.",
-        "status": "updated",
-        "items": [
-          {
-            "type": "news",
-            "headline": "The Block: Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
-            "summary": "The Block reported that Binance is expanding on its Circle partnership with four new USDC-settled traditional asset perpetuals. Written from the headline and the publisher's summary only.",
-            "sourceName": "The Block",
-            "sourceUrl": "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186",
-            "pubTime": "Dec 18, 2026, 4:16 PM ET",
-            "sourceDepth": "headline"
-          }
-        ]
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
       },
       {
         "ticker": "ETHA",
@@ -265,47 +256,38 @@
         "items": [
           {
             "type": "news",
-            "headline": "WSJ: Nvidia struck gold in China with compliance shortcuts and workarounds",
-            "summary": "WSJ reported that the Southeast Asia market was just so-so until Nvidia supercharged sales to customers with barely concealed ties to China. Written from the headline and the publisher's summary only.",
+            "headline": "WSJ: House votes 331-0 to restrict chip exports after Nvidia scandal",
+            "summary": "WSJ reported that the House voted 331-0 on a package it described as the most significant response yet to revelations that advanced U.S. semiconductors were smuggled into China. Written from the headline and the publisher's summary only.",
             "sourceName": "WSJ",
-            "sourceUrl": "https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?mod=rss_Technology",
-            "pubTime": "Dec 20, 2026, 9:00 PM ET",
+            "sourceUrl": "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=rss_Technology",
+            "pubTime": "Dec 21, 2026, 5:44 PM ET",
             "sourceDepth": "headline"
           },
           {
             "type": "news",
-            "headline": "WSJ: Nvidia supercharged Southeast Asia sales through firms tied to China",
-            "summary": "WSJ ran this headline in its Monday technology coverage. Written from the headline and the publisher's summary only.",
+            "headline": "MarketWatch: Nvidia and ASML stocks fall after Congress passes the Match Act",
+            "summary": "MarketWatch reported that semiconductor stocks were slumping in premarket trade after the House followed the Senate in passing export-restriction laws, and that analysts say China may wait before retaliating. Written from the headline and the publisher's summary only.",
+            "sourceName": "MarketWatch",
+            "sourceUrl": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+            "pubTime": "Dec 22, 2026, 5:57 AM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "FT: What US chip export controls will mean for Nvidia and the world",
+            "summary": "The Financial Times reported that the package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea. Written from the headline and the publisher's summary only.",
+            "sourceName": "Financial Times",
+            "sourceUrl": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
+            "pubTime": "Dec 22, 2026, 3:14 AM ET",
+            "sourceDepth": "headline"
+          },
+          {
+            "type": "news",
+            "headline": "WSJ: Jensen Huang says he's '100% back,' commits to prevent chip smuggling",
+            "summary": "WSJ reported that the Nvidia CEO, in a podcast appearance, said the company will take on an \"elevated sense of responsibility\" after the scandal. Written from the headline and the publisher's summary only.",
             "sourceName": "WSJ",
-            "sourceUrl": "https://www.wsj.com/articles/nvidia-supercharged-southeast-asia-sales-through-firms-tied-to-china-aa926436?mod=rss_Technology",
-            "pubTime": "Dec 21, 2026, 5:51 AM ET",
-            "sourceDepth": "headline"
-          },
-          {
-            "type": "news",
-            "headline": "Bloomberg: Singapore opens new probe into Megaspeed",
-            "summary": "Bloomberg reported that Singapore is launching a new investigation into Megaspeed International Pte., ramping up pressure on a company alleged to be at the heart of a network that diverted restricted Nvidia Corp. chips to China. Written from the headline and the publisher's summary only.",
-            "sourceName": "Bloomberg",
-            "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-21/singapore-tightens-pressure-on-megaspeed-with-new-investigation",
-            "pubTime": "Dec 20, 2026, 9:00 PM ET",
-            "sourceDepth": "headline"
-          },
-          {
-            "type": "news",
-            "headline": "Bloomberg: US Senate passes export control legislation on advanced AI chips",
-            "summary": "Bloomberg's The Pulse reported that the US Senate passed new export control legislation on advanced AI chips and equipment, aimed at limiting China's access to the technology following the controversy surrounding Nvidia Chief Executive Jensen Huang. Written from the headline and the publisher's summary only.",
-            "sourceName": "Bloomberg",
-            "sourceUrl": "https://www.bloomberg.com/news/videos/2026-12-21/the-pulse-12-21-2026-video",
-            "pubTime": "Dec 21, 2026, 6:47 AM ET",
-            "sourceDepth": "headline"
-          },
-          {
-            "type": "news",
-            "headline": "SCMP: Bernstein says Nvidia could earn more renting AI chips, but a full cloud pivot is unlikely",
-            "summary": "SCMP reported on a Bernstein research note, after CEO Jensen Huang signalled the company might lease advanced chips such as Vera Rubin, saying a rental model could offer substantially higher profits than outright sales. Written from the headline and the publisher's summary only.",
-            "sourceName": "South China Morning Post",
-            "sourceUrl": "https://www.scmp.com/tech/big-tech/article/3378818/nvidia-could-reap-higher-profits-renting-ai-chips-full-cloud-pivot-unlikely-bernstein",
-            "pubTime": "Dec 21, 2026, 12:47 AM ET",
+            "sourceUrl": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f?mod=pls_whats_news_us_business_f",
+            "pubTime": "Dec 22, 2026, 7:04 AM ET",
             "sourceDepth": "headline"
           }
         ]
@@ -320,25 +302,25 @@
       {
         "ticker": "TSLA",
         "name": "Tesla, Inc.",
-        "status": "updated",
-        "items": [
-          {
-            "type": "news",
-            "headline": "WSJ: Meet Tesla's first Cybercab buyers",
-            "summary": "WSJ reported that a small group of buyers were invited to own the electric-vehicle company's steering-wheel-free coupe, priced at $29,990, with some restrictions. Written from the headline and the publisher's summary only.",
-            "sourceName": "WSJ",
-            "sourceUrl": "https://www.wsj.com/business/autos/tesla-cybercab-first-buyers-ed1119ff?mod=pls_whats_news_us_business_f",
-            "pubTime": "Dec 19, 2026, 5:30 AM ET",
-            "sourceDepth": "headline"
-          }
-        ]
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
       },
       {
         "ticker": "GOOG",
         "name": "Alphabet Inc.",
-        "status": "clean",
-        "items": [],
-        "cleanNote": "No material company news in this window."
+        "status": "updated",
+        "items": [
+          {
+            "type": "news",
+            "headline": "WSJ: Google's AI-powered answers are squeezing its cash-cow ad business",
+            "summary": "WSJ reported that the company is testing new ad products as it tries to monetize the AI overhaul of its core search function. Written from the headline and the publisher's summary only.",
+            "sourceName": "WSJ",
+            "sourceUrl": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?mod=rss_Technology",
+            "pubTime": "Dec 21, 2026, 8:00 PM ET",
+            "sourceDepth": "headline"
+          }
+        ]
       },
       {
         "ticker": "AVGO",

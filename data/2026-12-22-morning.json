@@ -1,0 +1,138 @@
+{
+  "label": "Morning Brief",
+  "populated": true,
+  "reportDate": "December 22, 2026",
+  "periodStart": "Mon, Dec 21, 2026, 4:00 PM ET (market close)",
+  "periodEnd": "Tue, Dec 22, 2026, 7:51 AM ET",
+  "lastUpdated": "Tue, Dec 22, 2026, 7:53 AM ET",
+  "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:51 AM ET); the CoinDesk feed failed. No new SEC filings and no new analyst actions were found for the holdings. NVDA and AVGO were moving 3% or more premarket at the time of the price snapshot; NVDA's move coincides with the chip export legislation covered in the market driver, and no company-specific reason from an allowed source is reported for AVGO.",
+  "revisions": [],
+  "droppedLinks": [],
+  "market": {
+    "driver": {
+      "text": "Bloomberg reported that US equity futures pointed to a weaker open after a four-day rally, as Congress moved to restrict China's ability to access artificial intelligence chips, risking reprisal by Beijing. WSJ reported that Nasdaq futures fell after Congress voted to pass measures restricting the export of computing chips and manufacturing equipment. Bloomberg also reported that China slammed the new curbs and threatened to retaliate.",
+      "sourceName": "Bloomberg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
+      "pubTime": "Dec 22, 2026, 4:39 AM ET",
+      "sourceDepth": "headline"
+    },
+    "calendar": [
+      {
+        "time": "Tue, Dec 22",
+        "text": "WSJ reported that the dollar was little changed as investors awaited U.S. economic data for signals on the outlook for the Fed's policy path.",
+        "sourceName": "WSJ",
+        "sourceUrl": "https://www.wsj.com/finance/currencies/yen-may-weaken-vs-some-currencies-amid-risk-appetite-43112eea?mod=rss_markets_main"
+      }
+    ]
+  },
+  "tickers": [
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "CRCL",
+      "name": "Circle Internet Group, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "ETHA",
+      "name": "iShares Ethereum Trust ETF",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "FUTU",
+      "name": "Futu Holdings Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "WSJ: House votes 331-0 to restrict chip exports after Nvidia scandal",
+          "summary": "WSJ reported that the House voted 331-0 on a package it described as the most significant response yet to revelations that advanced U.S. semiconductors were smuggled into China. Written from the headline and the publisher's summary only.",
+          "sourceName": "WSJ",
+          "sourceUrl": "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=rss_Technology",
+          "pubTime": "Dec 21, 2026, 5:44 PM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "MarketWatch: Nvidia and ASML stocks fall after Congress passes the Match Act",
+          "summary": "MarketWatch reported that semiconductor stocks were slumping in premarket trade after the House followed the Senate in passing export-restriction laws, and that analysts say China may wait before retaliating. Written from the headline and the publisher's summary only.",
+          "sourceName": "MarketWatch",
+          "sourceUrl": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+          "pubTime": "Dec 22, 2026, 5:57 AM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "FT: What US chip export controls will mean for Nvidia and the world",
+          "summary": "The Financial Times reported that the package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea. Written from the headline and the publisher's summary only.",
+          "sourceName": "Financial Times",
+          "sourceUrl": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
+          "pubTime": "Dec 22, 2026, 3:14 AM ET",
+          "sourceDepth": "headline"
+        },
+        {
+          "type": "news",
+          "headline": "WSJ: Jensen Huang says he's '100% back,' commits to prevent chip smuggling",
+          "summary": "WSJ reported that the Nvidia CEO, in a podcast appearance, said the company will take on an \"elevated sense of responsibility\" after the scandal. Written from the headline and the publisher's summary only.",
+          "sourceName": "WSJ",
+          "sourceUrl": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f?mod=pls_whats_news_us_business_f",
+          "pubTime": "Dec 22, 2026, 7:04 AM ET",
+          "sourceDepth": "headline"
+        }
+      ]
+    },
+    {
+      "ticker": "TIGR",
+      "name": "UP Fintech Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "WSJ: Google's AI-powered answers are squeezing its cash-cow ad business",
+          "summary": "WSJ reported that the company is testing new ad products as it tries to monetize the AI overhaul of its core search function. Written from the headline and the publisher's summary only.",
+          "sourceName": "WSJ",
+          "sourceUrl": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?mod=rss_Technology",
+          "pubTime": "Dec 21, 2026, 8:00 PM ET",
+          "sourceDepth": "headline"
+        }
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    }
+  ]
+}
