@@ -165,37 +165,51 @@
   "morning": {
     "label": "Morning Brief",
     "populated": true,
-    "reportDate": "December 22, 2026",
-    "periodStart": "Mon, Dec 21, 2026, 4:00 PM ET (market close)",
-    "periodEnd": "Tue, Dec 22, 2026, 7:51 AM ET",
-    "lastUpdated": "Tue, Dec 22, 2026, 7:53 AM ET",
-    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:51 AM ET); the CoinDesk feed failed. No new SEC filings and no new analyst actions were found for the holdings. NVDA and AVGO were moving 3% or more premarket at the time of the price snapshot; NVDA's move coincides with the chip export legislation covered in the market driver, and no company-specific reason from an allowed source is reported for AVGO.",
+    "reportDate": "December 23, 2026",
+    "periodStart": "Tue, Dec 22, 2026, 4:00 PM ET (market close)",
+    "periodEnd": "Wed, Dec 23, 2026, 7:51 AM ET",
+    "lastUpdated": "Wed, Dec 23, 2026, 7:53 AM ET",
     "revisions": [],
     "droppedLinks": [],
+    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:51 AM ET); the CoinDesk feed failed. No new SEC filings and no new analyst actions were found in this window; the CRCL and FUTU filings and the NVDA rating change were already covered in yesterday's recap. NVDA and AVGO were moving 3% or more premarket at the time of the price snapshot; NVDA's move coincides with the chip export legislation covered in the market driver, and no company-specific reason from an allowed source is reported for AVGO.",
     "market": {
       "driver": {
-        "text": "Bloomberg reported that US equity futures pointed to a weaker open after a four-day rally, as Congress moved to restrict China's ability to access artificial intelligence chips, risking reprisal by Beijing. WSJ reported that Nasdaq futures fell after Congress voted to pass measures restricting the export of computing chips and manufacturing equipment. Bloomberg also reported that China slammed the new curbs and threatened to retaliate.",
-        "sourceName": "Bloomberg",
-        "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
-        "pubTime": "Dec 22, 2026, 4:39 AM ET",
+        "text": "WSJ reported that US stock futures were muted after President Trump cast uncertainty over the chip-export bill passed by Congress, that oil dropped after he said no immediate Iran strikes are planned, and that investors awaited the Fed's preferred inflation gauge. Bloomberg, citing Reuters, reported that Beijing is considering broad new rare earth export curbs in response to the US legislation limiting Chinese access to advanced AI chips.",
+        "sourceName": "WSJ",
+        "sourceUrl": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
+        "pubTime": "Dec 23, 2026, 4:52 AM ET",
         "sourceDepth": "headline"
       },
       "calendar": [
         {
-          "time": "Tue, Dec 22",
-          "text": "WSJ reported that the dollar was little changed as investors awaited U.S. economic data for signals on the outlook for the Fed's policy path.",
-          "sourceName": "WSJ",
-          "sourceUrl": "https://www.wsj.com/finance/currencies/yen-may-weaken-vs-some-currencies-amid-risk-appetite-43112eea?mod=rss_markets_main"
+          "time": "Wed, Dec 23",
+          "text": "Bloomberg reported that Treasuries were steady as traders awaited the release of the PCE inflation data, the Federal Reserve's preferred inflation gauge.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data"
         }
-      ]
+      ],
+      "cryptoDriver": {
+        "text": "The Block reported that Zcash and bitcoin rose after Anthropic published post-quantum research notes.",
+        "sourceName": "The Block",
+        "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611"
+      }
     },
     "tickers": [
       {
         "ticker": "BABA",
         "name": "Alibaba Group Holding Ltd",
-        "status": "clean",
-        "items": [],
-        "cleanNote": "No material company news in this window."
+        "status": "updated",
+        "items": [
+          {
+            "type": "news",
+            "headline": "WSJ: The accidental detective who discovered banned Nvidia chips inside China",
+            "summary": "WSJ reported that a San Francisco startup founder stumbled upon files indicating that Alibaba has cutting-edge hardware. Written from the headline and the publisher's summary only.",
+            "sourceName": "WSJ",
+            "sourceUrl": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312?mod=rss_Technology",
+            "pubTime": "Dec 22, 2026, 7:00 PM ET",
+            "sourceDepth": "headline"
+          }
+        ]
       },
       {
         "ticker": "CRCL",
@@ -225,38 +239,20 @@
         "items": [
           {
             "type": "news",
-            "headline": "WSJ: House votes 331-0 to restrict chip exports after Nvidia scandal",
-            "summary": "WSJ reported that the House voted 331-0 on a package it described as the most significant response yet to revelations that advanced U.S. semiconductors were smuggled into China. Written from the headline and the publisher's summary only.",
-            "sourceName": "WSJ",
-            "sourceUrl": "https://www.wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=rss_Technology",
-            "pubTime": "Dec 21, 2026, 5:44 PM ET",
+            "headline": "Bloomberg: Nvidia CEO Jensen Huang scandal and the legal fallout",
+            "summary": "Bloomberg reported that the scandal that erupted around Nvidia and its CEO in late October triggered an array of legal threats, including investor lawsuits and governmental investigations, that risk bogging down the chipmaker for years. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/features/2026-12-23/nvidia-ceo-jensen-huang-scandal-and-the-legal-fallout-what-to-know",
+            "pubTime": "Dec 23, 2026, 12:01 AM ET",
             "sourceDepth": "headline"
           },
           {
             "type": "news",
-            "headline": "MarketWatch: Nvidia and ASML stocks fall after Congress passes the Match Act",
-            "summary": "MarketWatch reported that semiconductor stocks were slumping in premarket trade after the House followed the Senate in passing export-restriction laws, and that analysts say China may wait before retaliating. Written from the headline and the publisher's summary only.",
+            "headline": "MarketWatch: Elon Musk's SpaceX is reportedly buying $250 billion of Nvidia chips",
+            "summary": "MarketWatch reported that, with exports of Nvidia's chips to Asia under the spotlight, reshoring a significant portion of revenue to the U.S. is good news for the chip designer, and that Wall Street is not celebrating yet. Written from the headline and the publisher's summary only.",
             "sourceName": "MarketWatch",
-            "sourceUrl": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-            "pubTime": "Dec 22, 2026, 5:57 AM ET",
-            "sourceDepth": "headline"
-          },
-          {
-            "type": "news",
-            "headline": "FT: What US chip export controls will mean for Nvidia and the world",
-            "summary": "The Financial Times reported that the package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea. Written from the headline and the publisher's summary only.",
-            "sourceName": "Financial Times",
-            "sourceUrl": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
-            "pubTime": "Dec 22, 2026, 3:14 AM ET",
-            "sourceDepth": "headline"
-          },
-          {
-            "type": "news",
-            "headline": "WSJ: Jensen Huang says he's '100% back,' commits to prevent chip smuggling",
-            "summary": "WSJ reported that the Nvidia CEO, in a podcast appearance, said the company will take on an \"elevated sense of responsibility\" after the scandal. Written from the headline and the publisher's summary only.",
-            "sourceName": "WSJ",
-            "sourceUrl": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f?mod=pls_whats_news_us_business_f",
-            "pubTime": "Dec 22, 2026, 7:04 AM ET",
+            "sourceUrl": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
+            "pubTime": "Dec 23, 2026, 7:20 AM ET",
             "sourceDepth": "headline"
           }
         ]
@@ -282,11 +278,11 @@
         "items": [
           {
             "type": "news",
-            "headline": "WSJ: Google's AI-powered answers are squeezing its cash-cow ad business",
-            "summary": "WSJ reported that the company is testing new ad products as it tries to monetize the AI overhaul of its core search function. Written from the headline and the publisher's summary only.",
+            "headline": "WSJ: They ordered Google's pricey smartphones and got empty packages instead",
+            "summary": "WSJ reported that Google and FedEx have been investigating how shipments arrived without the devices. Written from the headline and the publisher's summary only.",
             "sourceName": "WSJ",
-            "sourceUrl": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?mod=rss_Technology",
-            "pubTime": "Dec 21, 2026, 8:00 PM ET",
+            "sourceUrl": "https://www.wsj.com/business/logistics/they-ordered-googles-pricey-smartphones-they-got-empty-packages-instead-dbb831b4?mod=rss_Technology",
+            "pubTime": "Dec 22, 2026, 8:00 PM ET",
             "sourceDepth": "headline"
           }
         ]
