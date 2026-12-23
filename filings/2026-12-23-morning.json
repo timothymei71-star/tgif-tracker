@@ -1,0 +1,66 @@
+{
+ "mode": "morning",
+ "reportDate": "2026-12-23",
+ "generatedAt": "2026-12-23T07:51:20-05:00",
+ "lookbackHours": 30,
+ "final": true,
+ "source": "SEC EDGAR",
+ "entities": {
+  "BABA": "Alibaba Group Holding Ltd",
+  "CRCL": "Circle Internet Group, Inc.",
+  "ETHA": "iShares Ethereum Trust ETF",
+  "FUTU": "Futu Holdings Ltd",
+  "NVDA": "NVIDIA CORP",
+  "TIGR": "UP Fintech Holding Ltd",
+  "TSLA": "Tesla, Inc.",
+  "GOOG": "Alphabet Inc.",
+  "AVGO": "Broadcom Inc."
+ },
+ "filings": {
+  "BABA": [],
+  "CRCL": [
+   {
+    "form": "8-K",
+    "filed": "2026-12-22",
+    "acceptedET": "2026-12-22 8:02 AM ET",
+    "items": "3.02,7.01,8.01,9.01",
+    "description": "8-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000331/crcl-20261222.htm",
+    "indexUrl": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000331/0001876042-26-000331-index.htm",
+    "exhibitUrls": [
+     "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000331/ex991-final_circlexvaria.htm",
+     "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000331/ex992-circlexvariational.htm"
+    ],
+    "textFiles": [
+     "filings/text/2026-12-23/CRCL-8-K-000187604226000331-0.txt",
+     "filings/text/2026-12-23/CRCL-8-K-000187604226000331-1.txt"
+    ],
+    "excerpt": "EX-99.1 2 ex991-final_circlexvaria.htm EX-99.1 ex991-final_circlexvaria Variational and Circle Announce Strategic Partnership to Bring Derivatives Trading to Arc \u200b A $300 million commitment from Circle backs a long-term partnership across retail and institutional derivatives trading December 22, 2026 || George Town, Cayman Islands - Variational Research is entering a strategic partnership with Circle (NYSE: CRCL) to bring retail and institutional derivatives trading to Arc, an open Layer 1 blockchain developed by Circle. The partnership also brings Variational Omni, an on-chain retail trading platform, to Arc. Omni will become Arc\u2019s flagship retail trading venue, and is expected to bring more than $200 million in USDC deposits and liquidity to the network. New accounts will begin settling trades on Arc in the coming weeks, followed later by a migration process that will help existing users move their positions and assets. Circle is committing $300 million to the partnership, including a $100 million investment in Variational Research\u2019s Series B, and the companies will build an institutional trading platform together, with more details to come in 2027. The transactions are subject to customary closing conditions. Since launching in early 2025, Variational Omni has processed more than $550 billion in trading volume and supports more than $1 billion in dual-sided open interest across 140k+ lifetime accounts, as of December 19, 2026. Omni, a USDC-based trading platform built on the Variational Protocol, offers leveraged trading on 600+ crypto and traditional markets. More than half of Omni\u2019s trading volume is on traditional markets like equities, commodities, and foreign exchange. Now live in public mainnet, Arc is an open Layer 1 blockchain designed to be an Economic Operating System (OS) for the internet by Circle, and is purpose-built for financial markets, real- time money movement, and agentic economic activity. Every trade on Omni already settles to USDC, which is natively integrated on Arc. Moving to Arc aligns Omni\u2019s settlement asset with its settlement layer, on an institutional-grade network built for traditional markets. \u201cOur goal has always been to build technology that gives traders access to global markets on- chain, settled in USDC. Circle has built USDC into one of the most widely used stablecoins, and Arc is a settlement layer built for exactly our use case,\u201d said Lucas Schuermann, founder and CEO at Variational Research. \u201cThis partnership brings our teams together for the long term to bring more trading activity on-chain.\u201d \u201cOn-chain trading is one of the clearest proving grounds for internet-scale finance, and Variational has built a platform that traders clearly want and use,\" said Jeremy Allaire, Co- founder, Chairman and CEO of Circle. \u201cBy bringing Omni to Arc, we\u2019re giving a high-volume trading application a home built for performance, with USDC at the center as collateral and settlement. We\u2019re excited to partner with the Variational team as they build the next generation of on-chain derivatives markets.\u201d Circle\u2019s investor presentation on the partnership is available at investor.circle.com. \u200b About Variational Variational Research is the company behind the Variational Protocol, which is a protocol for trading derivatives on-chain. The Variational Protocol powers Omni, a trading platform that charges no trading fees (other costs, such as spreads and funding, may apply) and aggregates liquidity from both on-chain and traditional markets. Omni has processed more than $550B in trading volume since launching in 2025. The Variational Protocol is built by a veteran team with decades of experience from firms like Google, Meta, Engineers Gate, IMC, and Jane Street, and backed by leading investors including Bain Capital Crypto, Dragonfly, HSG, Peak XV, 50T, and Coinbase Ventures. FT Partners is serving as the exclusive financial and strategic advisor to Variational. For more information, visit https://variational.io. T",
+    "textChars": 15134
+   }
+  ],
+  "ETHA": [],
+  "FUTU": [
+   {
+    "form": "6-K",
+    "filed": "2026-12-22",
+    "acceptedET": "2026-12-22 4:01 PM ET",
+    "items": "",
+    "description": "FORM 6-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1754581/000110465926140066/tm2632438d1_6k.htm",
+    "indexUrl": "https://www.sec.gov/Archives/edgar/data/1754581/000110465926140066/0001104659-26-140066-index.htm",
+    "textFiles": [
+     "filings/text/2026-12-23/FUTU-6-K-000110465926140066-0.txt"
+    ],
+    "excerpt": "6-K 1 tm2632438d1_6k.htm FORM 6-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 6-K REPORT OF FOREIGN PRIVATE ISSUER PURSUANT TO RULE 13a-16 OR 15d-16 UNDER THE SECURITIES EXCHANGE ACT OF 1934 For the month of December 2026 Commission File Number: 001-38820 Futu Holdings Limited 34/F, United Centre 95 Queensway, Admiralty Hong Kong S.A.R., People\u2019s Republic of China +852 2523-3588 (Address of principal executive offices) Indicate by check mark whether the registrant files or will file annual reports under cover of Form 20-F or Form 40-F. Form 20-F \u2327 Form 40-F o On December 21, 2026, Futu Clearing Inc. (\u201cFCI\u201d), a U.S. clearing subsidiary of Futu Holdings Limited (the \u201cCompany\u201d), entered into a settlement with Financial Industry Regulatory Authority (\u201cFINRA\u201d) to resolve FINRA\u2019s findings relating to alleged deficiencies in FCI\u2019s surveillance over potentially manipulative trading and its regulatory compliance controls. FCI, without admitting or denying FINRA\u2019s findings, has agreed to a US$10 million fine and an undertaking to continue to retain a third-party compliance consultant. FCI has taken substantial steps to address FINRA\u2019s findings and continue to strengthen its compliance framework. These steps include appointing a new Chief Compliance Officer, establishing a dedicated trade surveillance team, enhancing procedures for investigating and escalating suspicious activity, tightening controls over higher-risk securities, and expanding surveillance to cover extended-hours trading. FCI also retained a third-party compliance consultant in October 2026 to review its trade surveillance systems and regulatory compliance program and recommend further improvements. The Company and its subsidiaries take their regulatory responsibilities seriously and are committed to continually strengthening their compliance capabilities consistent with applicable rules and regulations in the jurisdictions in which the relevant entities operate. FCI will continue to work with the consultant and implement improvements as necessary. SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized. FUTU HOLDINGS LIMITED By : /s/ Leaf Hua Li Name : Leaf Hua Li Title : Chairman of the Board of Directors and Chief Executive Officer Date: December 22, 2026",
+    "textChars": 2424
+   }
+  ],
+  "NVDA": [],
+  "TIGR": [],
+  "TSLA": [],
+  "GOOG": [],
+  "AVGO": []
+ },
+ "errors": []
+}
