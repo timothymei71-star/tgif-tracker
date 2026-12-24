@@ -2,44 +2,60 @@
   "recap": {
     "label": "Daily Recap",
     "populated": true,
-    "reportDate": "December 23, 2026",
-    "periodStart": "Tue, Dec 22, 2026, 4:00 PM ET (market close)",
-    "periodEnd": "Wed, Dec 23, 2026, 4:00 PM ET (market close)",
-    "lastUpdated": "Wed, Dec 23, 2026, 6:10 PM ET",
+    "reportDate": "December 24, 2026",
+    "periodStart": "Wed, Dec 23, 2026, 4:00 PM ET (market close)",
+    "periodEnd": "Thu, Dec 24, 2026, 4:00 PM ET (market closed early, at 1:00 PM ET)",
+    "lastUpdated": "Thu, Dec 24, 2026, 6:12 PM ET",
     "revisions": [],
-    "droppedLinks": [],
-    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (6:08 PM ET); the CoinDesk feed failed. No new SEC filings of note and no analyst actions were found in this window. ETHA (+3.58%) and TIGR (-8.44%) moved 3% or more at the close; no company-specific reason from an allowed source is reported for either move.",
+    "droppedLinks": [
+      {
+        "source": "Reuters via MarketScreener",
+        "headline": "PRESS DIGEST-New York Times business news - December 24",
+        "url": "https://www.marketscreener.com/news/press-digest-new-york-times-business-news-december-24-ce7959dbd989f725",
+        "reason": "Paywalled; only the headline and a truncated summary were visible."
+      },
+      {
+        "source": "Reuters via US News",
+        "headline": "Trump to Sign Chip Export Controls Into Law 'Soon,' NBC News Reports",
+        "url": "https://www.usnews.com/news/top-news/articles/2026-12-24/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports",
+        "reason": "The site does not allow automated reading. The same Reuters story was read at a licensed outlet instead."
+      },
+      {
+        "source": "Reuters via US News",
+        "headline": "Tesla Delivers First Cybercab to Private Customer Amid US Scrutiny",
+        "url": "https://www.usnews.com/news/top-news/articles/2026-12-23/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny",
+        "reason": "The site does not allow automated reading. The same Reuters story was read at a licensed outlet instead."
+      },
+      {
+        "source": "Bloomberg",
+        "headline": "Key-Man Risk Returns to Nvidia After Reports of More Jensen Huang Affairs",
+        "url": "https://www.bloomberg.com/news/videos/2026-12-24/key-man-risk-returns-to-nvidia-after-reports-of-more-jensen-huang-affairs",
+        "reason": "Video page; the publisher's summary only describes the TV program and gives no facts about the story."
+      }
+    ],
+    "timezoneNote": "All times shown in ET (America/New_York). US stocks closed early, at 1:00 PM ET, for Christmas Eve. Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (6:09 PM ET); the CoinDesk feed failed. No new SEC filings and no analyst actions were found in this window. ETHA (+3.34%) moved 3% or more at the close; no company-specific reason from an allowed source is reported for the move.",
     "market": {
       "driver": {
-        "text": "WSJ reported that chip stocks swung on a question from President Trump over the chip-export bill passed by Congress, that Treasurys shrugged off inflation data, and that PCE inflation came in slightly higher than expected. The BEA reported that real GDP grew at a 4.3% annual rate in the third quarter (third estimate) and that November personal consumption expenditures rose 0.4%. Bloomberg reported that the US and China agreed to extend their trade truce to July 2027.",
-        "sourceName": "WSJ",
-        "sourceUrl": "https://www.wsj.com/finance/stocks/chip-stocks-swing-on-trump-question-dcbce004?mod=rss_markets_main",
-        "pubTime": "Dec 23, 2026, 4:26 PM ET",
-        "sourceDepth": "headline"
+        "text": "Reuters reported that US stocks ended the shortened Christmas Eve session higher after the US and China agreed to extend their trade truce by six months. Communication services led the S&P 500 sectors, with Meta and Alphabet gaining, and trading volume was thin. President Trump told NBC News he will sign a bill that overhauls US export controls on AI chips and chipmaking equipment; China's commerce ministry criticized the bill, and Beijing has threatened retaliation (Reuters via WHTC).",
+        "sourceName": "Reuters via The Spokesman-Review",
+        "sourceUrl": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/",
+        "pubTime": "Dec 24, 2026, 2:57 PM ET",
+        "sourceDepth": "full"
       },
       "calendar": [],
       "cryptoDriver": {
-        "text": "The Block reported that Zcash and bitcoin rose after Anthropic published post-quantum research notes.",
-        "sourceName": "The Block",
-        "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611"
+        "text": "Bloomberg reported that bitcoin advanced as a retreat in oil prices and a rebound in technology shares lifted risk appetite, extending a modest recovery from a selloff sparked by fears over the cryptocurrency's long-term security.",
+        "sourceName": "Bloomberg",
+        "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-24/bitcoin-climbs-above-48-000-as-oil-drops-quantum-concerns-ease"
       }
     },
     "tickers": [
       {
         "ticker": "BABA",
         "name": "Alibaba Group Holding Ltd",
-        "status": "updated",
-        "items": [
-          {
-            "type": "news",
-            "headline": "WSJ: The accidental detective who discovered banned Nvidia chips inside China",
-            "summary": "WSJ reported that a San Francisco startup founder stumbled upon files indicating that Alibaba has cutting-edge hardware. Alibaba shares closed up 0.47%. Written from the headline and the publisher's summary only.",
-            "sourceName": "WSJ",
-            "sourceUrl": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312?mod=rss_Technology",
-            "pubTime": "Dec 22, 2026, 7:00 PM ET",
-            "sourceDepth": "headline"
-          }
-        ]
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
       },
       {
         "ticker": "CRCL",
@@ -69,20 +85,20 @@
         "items": [
           {
             "type": "news",
-            "headline": "Bloomberg: Nvidia CEO Jensen Huang scandal and the legal fallout",
-            "summary": "Bloomberg reported that the scandal that erupted around Nvidia and its CEO in late October triggered an array of legal threats, including investor lawsuits and governmental investigations, that risk bogging down the chipmaker for years. Nvidia shares closed down 0.45%. Written from the headline and the publisher's summary only.",
-            "sourceName": "Bloomberg",
-            "sourceUrl": "https://www.bloomberg.com/news/features/2026-12-23/nvidia-ceo-jensen-huang-scandal-and-the-legal-fallout-what-to-know",
-            "pubTime": "Dec 23, 2026, 12:01 AM ET",
-            "sourceDepth": "headline"
+            "headline": "Reuters: Singapore to charge Megaspeed, cloud firm at center of Nvidia chip-smuggling scandal",
+            "summary": "Reuters reported, citing court records, that Singapore will charge cloud-computing firm Megaspeed on Monday with two offences linked to the handling of criminal proceeds. The maximum fine is S$1 million or twice the value of the criminal proceeds, whichever is higher. US authorities have been investigating Megaspeed since 2024 over possible export-control violations involving AI chips; it has not been charged in the US and has denied violating US export controls. Nvidia shares closed up 0.72%.",
+            "sourceName": "Reuters via WHBL",
+            "sourceUrl": "https://whbl.com/2026/12/23/megaspeed-international-to-be-charged-in-singapore-court-on-monday/",
+            "pubTime": "Dec 23, 2026",
+            "sourceDepth": "full"
           },
           {
             "type": "news",
-            "headline": "MarketWatch: Elon Musk's SpaceX is reportedly buying $250 billion of Nvidia chips",
-            "summary": "MarketWatch reported that, with exports of Nvidia's chips to Asia under the spotlight, reshoring a significant portion of revenue to the U.S. is good news for the chip designer, and that Wall Street is not celebrating yet. Written from the headline and the publisher's summary only.",
-            "sourceName": "MarketWatch",
-            "sourceUrl": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
-            "pubTime": "Dec 23, 2026, 7:20 AM ET",
+            "headline": "FT: Is this the end for Nvidia in China?",
+            "summary": "The Financial Times reported that new US export controls on AI chips make the outlook for Nvidia in China even dimmer. Written from the headline and the publisher's summary only.",
+            "sourceName": "Financial Times",
+            "sourceUrl": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+            "pubTime": "Dec 23, 2026, 8:04 PM ET",
             "sourceDepth": "headline"
           }
         ]
@@ -97,9 +113,18 @@
       {
         "ticker": "TSLA",
         "name": "Tesla, Inc.",
-        "status": "clean",
-        "items": [],
-        "cleanNote": "No material company news in this window."
+        "status": "updated",
+        "items": [
+          {
+            "type": "news",
+            "headline": "Reuters: Tesla delivers first Cybercab to private customer amid US scrutiny",
+            "summary": "Reuters reported that Tesla delivered its first Cybercab to an external customer, according to a post by CEO Elon Musk on Wednesday, Dec 23. It is the first private sale of the two-seat robotaxi, which has no steering wheel or pedals. The US auto safety regulator (NHTSA) opened an investigation in September into Tesla's certification of the Cybercab as compliant with federal standards; the probe covers an estimated 1,000 vehicles and is not a finding of a violation. Tesla shares closed down 0.13% on Thursday.",
+            "sourceName": "Reuters via The Star",
+            "sourceUrl": "https://www.thestar.com.my/tech/tech-news/2026/12/24/tesla-delivers-first-cybercab-to-private-customer-amid-us-scrutiny",
+            "pubTime": "Dec 23, 2026, 6:18 PM ET",
+            "sourceDepth": "full"
+          }
+        ]
       },
       {
         "ticker": "GOOG",
@@ -108,11 +133,11 @@
         "items": [
           {
             "type": "news",
-            "headline": "WSJ: They ordered Google's pricey smartphones and got empty packages instead",
-            "summary": "WSJ reported that Google and FedEx have been investigating how shipments arrived without the devices. Alphabet (GOOG) closed down 0.13%. Written from the headline and the publisher's summary only.",
-            "sourceName": "WSJ",
-            "sourceUrl": "https://www.wsj.com/business/logistics/they-ordered-googles-pricey-smartphones-they-got-empty-packages-instead-dbb831b4?mod=rss_Technology",
-            "pubTime": "Dec 22, 2026, 8:00 PM ET",
+            "headline": "Bloomberg: Google bets on AI chips with search revenue under pressure",
+            "summary": "Bloomberg reported that the Alphabet company is looking for sales growth while AI threatens its advertising business. Alphabet (GOOG) closed up 1.3%. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure",
+            "pubTime": "Dec 24, 2026, 7:02 AM ET",
             "sourceDepth": "headline"
           }
         ]
