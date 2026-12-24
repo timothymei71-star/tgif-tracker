@@ -1,0 +1,76 @@
+{
+  "mode": "morning",
+  "reportDate": "2026-12-24",
+  "generatedAt": "2026-12-24 07:51 ET",
+  "tickers": {
+    "BABA": {
+      "prevClose": 85.12
+    },
+    "CRCL": {
+      "prevClose": 46.82
+    },
+    "ETHA": {
+      "prevClose": 34.41
+    },
+    "FUTU": {
+      "prevClose": 91.63
+    },
+    "NVDA": {
+      "prevClose": 140.81
+    },
+    "TIGR": {
+      "prevClose": 4.12
+    },
+    "TSLA": {
+      "prevClose": 394.02
+    },
+    "GOOG": {
+      "prevClose": 285.5
+    },
+    "AVGO": {
+      "prevClose": 399.65
+    }
+  },
+  "indices": [
+    {
+      "name": "Golden Dragon (China)",
+      "value": "5,490.88",
+      "changePct": -0.02
+    },
+    {
+      "name": "S&P 500",
+      "value": "7,378.44",
+      "changePct": 0.82
+    },
+    {
+      "name": "Nasdaq Composite",
+      "value": "25,028.96",
+      "changePct": 1.14
+    },
+    {
+      "name": "SOX (semis)",
+      "value": "9,831.27",
+      "changePct": 1.75
+    }
+  ],
+  "tenYear": {
+    "value": "5.03%",
+    "changeBp": 1,
+    "asOfDate": "2026-12-23",
+    "source": "US Treasury daily par yield curve"
+  },
+  "crypto": [
+    {
+      "name": "Bitcoin (BTC)",
+      "price": "$48,398.49",
+      "changePct": 2.56
+    },
+    {
+      "name": "Ethereum (ETH)",
+      "price": "$1,566.27",
+      "changePct": 3.02
+    }
+  ],
+  "cryptoTime": "8:00 AM ET prices (Coinbase)",
+  "errors": []
+}
