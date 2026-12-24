@@ -129,51 +129,49 @@
   "morning": {
     "label": "Morning Brief",
     "populated": true,
-    "reportDate": "December 23, 2026",
-    "periodStart": "Tue, Dec 22, 2026, 4:00 PM ET (market close)",
-    "periodEnd": "Wed, Dec 23, 2026, 7:51 AM ET",
-    "lastUpdated": "Wed, Dec 23, 2026, 7:53 AM ET",
+    "reportDate": "December 24, 2026",
+    "periodStart": "Wed, Dec 23, 2026, 4:00 PM ET (market close)",
+    "periodEnd": "Thu, Dec 24, 2026, 7:54 AM ET",
+    "lastUpdated": "Thu, Dec 24, 2026, 7:57 AM ET",
     "revisions": [],
-    "droppedLinks": [],
-    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:51 AM ET); the CoinDesk feed failed. No new SEC filings and no new analyst actions were found in this window; the CRCL and FUTU filings and the NVDA rating change were already covered in yesterday's recap. NVDA and AVGO were moving 3% or more premarket at the time of the price snapshot; NVDA's move coincides with the chip export legislation covered in the market driver, and no company-specific reason from an allowed source is reported for AVGO.",
+    "droppedLinks": [
+      {
+        "source": "Reuters via MarketScreener",
+        "headline": "PRESS DIGEST-New York Times business news - December 24",
+        "url": "https://www.marketscreener.com/news/press-digest-new-york-times-business-news-december-24-ce7959dbd989f725",
+        "reason": "Paywalled; only the headline and a truncated summary were visible."
+      }
+    ],
+    "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:54 AM ET); the CoinDesk feed failed. Premarket prices are missing for all nine holdings: the price data was requested twice and came back without them, so premarket moves could not be checked. No new SEC filings and no new analyst actions were found in this window.",
     "market": {
       "driver": {
-        "text": "WSJ reported that US stock futures were muted after President Trump cast uncertainty over the chip-export bill passed by Congress, that oil dropped after he said no immediate Iran strikes are planned, and that investors awaited the Fed's preferred inflation gauge. Bloomberg, citing Reuters, reported that Beijing is considering broad new rare earth export curbs in response to the US legislation limiting Chinese access to advanced AI chips.",
+        "text": "WSJ reported that US stock futures rose as investors digested Wednesday's hotter-than-expected inflation data and the extension of the US-China trade truce ahead of the holiday break. Bloomberg reported that China agreed to extend the truce while issuing stern warnings over chip controls, and that oil dropped for a second day as the US refrained from fresh attacks against Iran.",
         "sourceName": "WSJ",
-        "sourceUrl": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-23-2026?mod=rss_markets_main",
-        "pubTime": "Dec 23, 2026, 4:52 AM ET",
+        "sourceUrl": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main",
+        "pubTime": "Dec 24, 2026, 7:21 AM ET",
         "sourceDepth": "headline"
       },
       "calendar": [
         {
-          "time": "Wed, Dec 23",
-          "text": "Bloomberg reported that Treasuries were steady as traders awaited the release of the PCE inflation data, the Federal Reserve's preferred inflation gauge.",
-          "sourceName": "Bloomberg",
-          "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data"
+          "time": "Thu, Dec 24, 1:00 PM ET",
+          "text": "The US stock market closes early for Christmas Eve and stays closed Friday for Christmas Day.",
+          "sourceName": "MarketWatch",
+          "sourceUrl": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories"
         }
       ],
       "cryptoDriver": {
-        "text": "The Block reported that Zcash and bitcoin rose after Anthropic published post-quantum research notes.",
-        "sourceName": "The Block",
-        "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611"
+        "text": "Bloomberg reported that bitcoin advanced as a retreat in oil prices and a rebound in technology shares lifted risk appetite, extending a modest recovery from a selloff sparked by fears over the cryptocurrency's long-term security.",
+        "sourceName": "Bloomberg",
+        "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-24/bitcoin-climbs-above-48-000-as-oil-drops-quantum-concerns-ease"
       }
     },
     "tickers": [
       {
         "ticker": "BABA",
         "name": "Alibaba Group Holding Ltd",
-        "status": "updated",
-        "items": [
-          {
-            "type": "news",
-            "headline": "WSJ: The accidental detective who discovered banned Nvidia chips inside China",
-            "summary": "WSJ reported that a San Francisco startup founder stumbled upon files indicating that Alibaba has cutting-edge hardware. Written from the headline and the publisher's summary only.",
-            "sourceName": "WSJ",
-            "sourceUrl": "https://www.wsj.com/tech/the-accidental-detective-who-discovered-banned-nvidia-chips-inside-china-e2f11312?mod=rss_Technology",
-            "pubTime": "Dec 22, 2026, 7:00 PM ET",
-            "sourceDepth": "headline"
-          }
-        ]
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
       },
       {
         "ticker": "CRCL",
@@ -203,21 +201,12 @@
         "items": [
           {
             "type": "news",
-            "headline": "Bloomberg: Nvidia CEO Jensen Huang scandal and the legal fallout",
-            "summary": "Bloomberg reported that the scandal that erupted around Nvidia and its CEO in late October triggered an array of legal threats, including investor lawsuits and governmental investigations, that risk bogging down the chipmaker for years. Written from the headline and the publisher's summary only.",
-            "sourceName": "Bloomberg",
-            "sourceUrl": "https://www.bloomberg.com/news/features/2026-12-23/nvidia-ceo-jensen-huang-scandal-and-the-legal-fallout-what-to-know",
-            "pubTime": "Dec 23, 2026, 12:01 AM ET",
-            "sourceDepth": "headline"
-          },
-          {
-            "type": "news",
-            "headline": "MarketWatch: Elon Musk's SpaceX is reportedly buying $250 billion of Nvidia chips",
-            "summary": "MarketWatch reported that, with exports of Nvidia's chips to Asia under the spotlight, reshoring a significant portion of revenue to the U.S. is good news for the chip designer, and that Wall Street is not celebrating yet. Written from the headline and the publisher's summary only.",
-            "sourceName": "MarketWatch",
-            "sourceUrl": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
-            "pubTime": "Dec 23, 2026, 7:20 AM ET",
-            "sourceDepth": "headline"
+            "headline": "Reuters: Singapore to charge Megaspeed, cloud firm at center of Nvidia chip-smuggling scandal",
+            "summary": "Reuters reported, citing court records, that Singapore will charge cloud-computing firm Megaspeed on Monday with two offences linked to the handling of criminal proceeds. The company is accused of helping smuggle advanced Nvidia chips to China. The maximum fine is S$1 million or twice the value of the criminal proceeds, whichever is higher. Megaspeed denies violating US export controls.",
+            "sourceName": "Reuters via WHBL",
+            "sourceUrl": "https://whbl.com/2026/12/23/megaspeed-international-to-be-charged-in-singapore-court-on-monday/",
+            "pubTime": "Dec 24, 2026",
+            "sourceDepth": "full"
           }
         ]
       },
@@ -242,11 +231,11 @@
         "items": [
           {
             "type": "news",
-            "headline": "WSJ: They ordered Google's pricey smartphones and got empty packages instead",
-            "summary": "WSJ reported that Google and FedEx have been investigating how shipments arrived without the devices. Written from the headline and the publisher's summary only.",
-            "sourceName": "WSJ",
-            "sourceUrl": "https://www.wsj.com/business/logistics/they-ordered-googles-pricey-smartphones-they-got-empty-packages-instead-dbb831b4?mod=rss_Technology",
-            "pubTime": "Dec 22, 2026, 8:00 PM ET",
+            "headline": "Bloomberg: Google bets on AI chips with search revenue under pressure",
+            "summary": "Bloomberg reported that the Alphabet company is looking for sales growth while AI threatens its advertising business. Written from the headline and the publisher's summary only.",
+            "sourceName": "Bloomberg",
+            "sourceUrl": "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure",
+            "pubTime": "Dec 24, 2026, 7:02 AM ET",
             "sourceDepth": "headline"
           }
         ]

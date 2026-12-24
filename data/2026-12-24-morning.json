@@ -1,0 +1,123 @@
+{
+  "label": "Morning Brief",
+  "populated": true,
+  "reportDate": "December 24, 2026",
+  "periodStart": "Wed, Dec 23, 2026, 4:00 PM ET (market close)",
+  "periodEnd": "Thu, Dec 24, 2026, 7:54 AM ET",
+  "lastUpdated": "Thu, Dec 24, 2026, 7:57 AM ET",
+  "revisions": [],
+  "droppedLinks": [
+    {
+      "source": "Reuters via MarketScreener",
+      "headline": "PRESS DIGEST-New York Times business news - December 24",
+      "url": "https://www.marketscreener.com/news/press-digest-new-york-times-business-news-december-24-ce7959dbd989f725",
+      "reason": "Paywalled; only the headline and a truncated summary were visible."
+    }
+  ],
+  "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:54 AM ET); the CoinDesk feed failed. Premarket prices are missing for all nine holdings: the price data was requested twice and came back without them, so premarket moves could not be checked. No new SEC filings and no new analyst actions were found in this window.",
+  "market": {
+    "driver": {
+      "text": "WSJ reported that US stock futures rose as investors digested Wednesday's hotter-than-expected inflation data and the extension of the US-China trade truce ahead of the holiday break. Bloomberg reported that China agreed to extend the truce while issuing stern warnings over chip controls, and that oil dropped for a second day as the US refrained from fresh attacks against Iran.",
+      "sourceName": "WSJ",
+      "sourceUrl": "https://www.wsj.com/finance/stocks/stock-futures-edge-higher-after-u-s-china-extend-trade-truce-4728ffc4?mod=rss_markets_main",
+      "pubTime": "Dec 24, 2026, 7:21 AM ET",
+      "sourceDepth": "headline"
+    },
+    "calendar": [
+      {
+        "time": "Thu, Dec 24, 1:00 PM ET",
+        "text": "The US stock market closes early for Christmas Eve and stays closed Friday for Christmas Day.",
+        "sourceName": "MarketWatch",
+        "sourceUrl": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories"
+      }
+    ],
+    "cryptoDriver": {
+      "text": "Bloomberg reported that bitcoin advanced as a retreat in oil prices and a rebound in technology shares lifted risk appetite, extending a modest recovery from a selloff sparked by fears over the cryptocurrency's long-term security.",
+      "sourceName": "Bloomberg",
+      "sourceUrl": "https://www.bloomberg.com/news/articles/2026-12-24/bitcoin-climbs-above-48-000-as-oil-drops-quantum-concerns-ease"
+    }
+  },
+  "tickers": [
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "CRCL",
+      "name": "Circle Internet Group, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "ETHA",
+      "name": "iShares Ethereum Trust ETF",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "FUTU",
+      "name": "Futu Holdings Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Reuters: Singapore to charge Megaspeed, cloud firm at center of Nvidia chip-smuggling scandal",
+          "summary": "Reuters reported, citing court records, that Singapore will charge cloud-computing firm Megaspeed on Monday with two offences linked to the handling of criminal proceeds. The company is accused of helping smuggle advanced Nvidia chips to China. The maximum fine is S$1 million or twice the value of the criminal proceeds, whichever is higher. Megaspeed denies violating US export controls.",
+          "sourceName": "Reuters via WHBL",
+          "sourceUrl": "https://whbl.com/2026/12/23/megaspeed-international-to-be-charged-in-singapore-court-on-monday/",
+          "pubTime": "Dec 24, 2026",
+          "sourceDepth": "full"
+        }
+      ]
+    },
+    {
+      "ticker": "TIGR",
+      "name": "UP Fintech Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Bloomberg: Google bets on AI chips with search revenue under pressure",
+          "summary": "Bloomberg reported that the Alphabet company is looking for sales growth while AI threatens its advertising business. Written from the headline and the publisher's summary only.",
+          "sourceName": "Bloomberg",
+          "sourceUrl": "https://www.bloomberg.com/news/newsletters/2026-12-24/google-bets-on-ai-chips-with-search-revenue-under-pressure",
+          "pubTime": "Dec 24, 2026, 7:02 AM ET",
+          "sourceDepth": "headline"
+        }
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    }
+  ]
+}
