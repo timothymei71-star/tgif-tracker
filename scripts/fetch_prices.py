@@ -9,7 +9,7 @@ Only numbers come from here. Nothing is estimated: if a value can't be fetched i
 left out and an entry is added to "errors".
 Usage: python scripts/fetch_prices.py recap|morning [--only-if-et-hour N] [--force]
 """
-import argparse, csv, io, json, re, sys, warnings, datetime as dt
+import argparse, csv, io, json, re, sys, time, warnings, datetime as dt
 from pathlib import Path
 from zoneinfo import ZoneInfo
 import requests
@@ -95,18 +95,57 @@ def nasdaq_index_rows(code, today):
     return rows
 
 
+def premarket_bars(sym, today, cutoff):
+    """Today's 1-minute bars up to `cutoff`, or None if Yahoo has none.
+
+    Yahoo sometimes answers the usual two-day request without any of today's bars (Dec 24, 2026: all
+    nine holdings, no error raised), so ask for today alone before giving up.
+    """
+    tomorrow = today + dt.timedelta(days=1)
+    for query in ({"period": "2d"}, {"start": today.isoformat(), "end": tomorrow.isoformat()}):
+        h = yf.Ticker(sym).history(interval="1m", prepost=True, auto_adjust=False, **query)
+        last = h.index[-1] if len(h) else None
+        if len(h):
+            h = h[(h.index.date == today) & (h.index <= cutoff)]
+            h = h[h["Close"].notna()]
+        if len(h):
+            return h
+        print(f"{sym}: no premarket bars from Yahoo for {query} (last bar returned: {last})")
+    return None
+
+
 def premarket(sym, today, cutoff):
     prev = [b for b in daily(sym) if b[0] < today]
     if not prev:
         raise ValueError("no previous close")
-    h = yf.Ticker(sym).history(period="2d", interval="1m", prepost=True, auto_adjust=False)
-    h = h[(h.index.date == today) & (h.index <= cutoff)]
+    h = premarket_bars(sym, today, cutoff)
     out = {"prevClose": round(prev[-1][1], 2)}
-    if len(h):
+    if h is not None:
         p = float(h["Close"].iloc[-1])
         out.update({"premarket": round(p, 2), "premarketChangePct": pct(p, prev[-1][1]),
                     "premarketAsOf": h.index[-1].astimezone(ET).strftime("%-I:%M %p ET")})
     return out
+
+
+def fill_missing_premarket(tick, today, cutoff, waits=(30, 60)):
+    """Retry holdings that have no premarket price; return an error line for each one still missing.
+
+    A thinly traded name can really have no premarket trades yet, so only wait and ask again when
+    most holdings are missing, which means Yahoo's data is late or incomplete.
+    """
+    def missing():
+        return [s for s, q in tick.items() if "premarket" not in q]
+    for wait in waits:
+        if len(missing()) * 2 <= len(tick):
+            break
+        print(f"{len(missing())}/{len(tick)} holdings have no premarket price; retrying in {wait}s")
+        time.sleep(wait)
+        for s in missing():
+            try:
+                tick[s] = premarket(s, today, cutoff)
+            except Exception as e:
+                print(f"{s}: retry failed: {e}")
+    return [f"{s}: no premarket price (Yahoo returned no trades for today)" for s in missing()]
 
 
 def coinbase_price(product, at_et):
@@ -197,6 +236,8 @@ def main():
             tick[s] = quote_close(s, today) if a.mode == "recap" else premarket(s, today, cutoff)
         except Exception as e:
             errors.append(f"{s}: {e}")
+    if a.mode == "morning":
+        errors += fill_missing_premarket(tick, today, cutoff)
     out["tickers"] = tick
 
     def index_quote(sym):
