@@ -1,34 +1,61 @@
 {
   "mode": "morning",
   "reportDate": "2026-12-24",
-  "generatedAt": "2026-12-24 07:54 ET",
+  "generatedAt": "2026-12-24 14:22 ET",
   "tickers": {
     "BABA": {
-      "prevClose": 85.12
+      "prevClose": 85.12,
+      "premarket": 85.6,
+      "premarketChangePct": 0.56,
+      "premarketAsOf": "8:00 AM ET"
     },
     "CRCL": {
-      "prevClose": 46.82
+      "prevClose": 46.82,
+      "premarket": 48.5,
+      "premarketChangePct": 3.59,
+      "premarketAsOf": "8:00 AM ET"
     },
     "ETHA": {
-      "prevClose": 34.41
+      "prevClose": 34.41,
+      "premarket": 35.51,
+      "premarketChangePct": 3.2,
+      "premarketAsOf": "8:00 AM ET"
     },
     "FUTU": {
-      "prevClose": 91.63
+      "prevClose": 91.63,
+      "premarket": 92.08,
+      "premarketChangePct": 0.49,
+      "premarketAsOf": "6:22 AM ET"
     },
     "NVDA": {
-      "prevClose": 140.81
+      "prevClose": 140.81,
+      "premarket": 140.31,
+      "premarketChangePct": -0.36,
+      "premarketAsOf": "8:00 AM ET"
     },
     "TIGR": {
-      "prevClose": 4.12
+      "prevClose": 4.12,
+      "premarket": 4.15,
+      "premarketChangePct": 0.73,
+      "premarketAsOf": "7:52 AM ET"
     },
     "TSLA": {
-      "prevClose": 394.02
+      "prevClose": 394.02,
+      "premarket": 396.98,
+      "premarketChangePct": 0.75,
+      "premarketAsOf": "8:00 AM ET"
     },
     "GOOG": {
-      "prevClose": 285.5
+      "prevClose": 285.5,
+      "premarket": 287.3,
+      "premarketChangePct": 0.63,
+      "premarketAsOf": "8:00 AM ET"
     },
     "AVGO": {
-      "prevClose": 399.65
+      "prevClose": 399.65,
+      "premarket": 399.89,
+      "premarketChangePct": 0.06,
+      "premarketAsOf": "8:00 AM ET"
     }
   },
   "indices": [
@@ -62,13 +89,13 @@
   "crypto": [
     {
       "name": "Bitcoin (BTC)",
-      "price": "$48,388.56",
-      "changePct": 2.54
+      "price": "$48,453.69",
+      "changePct": 2.67
     },
     {
       "name": "Ethereum (ETH)",
-      "price": "$1,565.21",
-      "changePct": 2.95
+      "price": "$1,567.88",
+      "changePct": 3.12
     }
   ],
   "cryptoTime": "8:00 AM ET prices (Coinbase)",
