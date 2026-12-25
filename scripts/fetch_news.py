@@ -31,7 +31,6 @@ NEWS_FEEDS = [
     ("Nikkei Asia", 2, "https://asia.nikkei.com/rss/feed/nar"),
     ("South China Morning Post (Business)", 2, "https://www.scmp.com/rss/92/feed"),
     ("South China Morning Post (China economy)", 2, "https://www.scmp.com/rss/91/feed"),
-    ("CoinDesk", 2, "https://www.coindesk.com/arc/outboundfeeds/rss/"),
     ("The Block", 2, "https://www.theblock.co/rss.xml"),
 ]
 # Tier 1 government feeds.

@@ -15,7 +15,7 @@ Never try to open sec.gov, finance.yahoo.com or the feed sites yourself: they bl
 
 1. filings/<today>-<mode>.json: each holding's new SEC filings (8-K, 6-K, 10-Q, 10-K, 20-F and similar) with form, items, acceptedET, url. For 8-K and 6-K the full text of the press-release exhibits is saved in the repo at the paths in `textFiles`; read those files. Quote the key reported figures from them (revenue, earnings per share, guidance, and so on) for earnings and results, and cite the filing `url` as the source with sourceDepth "full". If `textErrors` or `exhibitNote` is present for a filing, say only what the filing's form and items tell you. Ignore routine filings (prospectus supplements, proxy materials, routine ownership forms) unless they matter to the price. Never write from memory about what a filing says.
 2. news/<today>-<mode>.json:
-   - `news`: headline plus the publisher's own short summary from Bloomberg, WSJ, MarketWatch, FT, Nikkei Asia, SCMP, CoinDesk and The Block (Tier 2). Each item has `tickers` and `marketWide`. Headline and summary only; the article body was not read.
+   - `news`: headline plus the publisher's own short summary from Bloomberg, WSJ, MarketWatch, FT, Nikkei Asia, SCMP and The Block (Tier 2). Each item has `tickers` and `marketWide`. Headline and summary only; the article body was not read.
    - `official`: Federal Reserve, BLS, BEA and (for BABA) HKEX releases (Tier 1). Use them for market.driver, the calendar and market.dataRelease.
    - `analysts`: per ticker, `actions` and `digest`. See "Analyst actions".
    - `errors`: feeds that failed. An empty list for a holding means nothing was found, not necessarily that nothing happened.
