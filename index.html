@@ -1,167 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Daily Holdings Brief</title>
+<meta name="description" content="Morning brief and daily recap for the holdings TGIF-I tracks, with every item linked to its source.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Daily Holdings Brief">
+<meta property="og:description" content="Morning brief and daily recap for the holdings TGIF-I tracks, with every item linked to its source.">
+<meta property="og:image" content="https://tgif-tracker.vercel.app/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f5f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1311" media="(prefers-color-scheme: dark)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
 <style>
-  /* Layout: meta bar + market context + summary strip, then a list of per-ticker report cards (native <details> for expand) */
+  /* Layout: masthead + day picker, a tab bar that stays in view, then one panel each for
+     the report details, market context, counts, and the list of tickers (native <details>).
+     Rules: every neutral shares the accent's green hue; panels use --r and controls --r-sm;
+     every panel's text starts on the same left edge (--pad); no text is smaller than 12px. */
   :root{
-    --bg:#f6f4ef; --paper:#ffffff; --ink:#1c2420; --ink-soft:#5b6460;
-    --rule:#dcd7cb; --accent:#1f4d3f; --accent-soft:#e4ece7;
-    --amber:#9a6b1f; --amber-soft:#f6ecd9;
+    --bg:#f3f5f4; --paper:#ffffff; --ink:#18211d; --ink-soft:#56615c;
+    --rule:#dbe1de; --accent:#1f4d3f; --accent-soft:#e2ece7;
+    --amber:#8a5d14; --amber-soft:#f6ecd9;
     --blue:#2a4d78; --blue-soft:#e6ecf4;
-    --neg:#a3342c; --neg-soft:#f6e4e2;
-    --mono-bg:#eef0ea;
-    --font-display:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
-    --font-body:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
-    --font-mono:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    --neg:#a3342c;
+    --well:#eef2f0; --track:#e4e9e6; --thumb:#ffffff;
+    --shadow:0 1px 2px rgb(24 50 40 / .14);
+    --r:12px; --r-sm:8px; --pad:18px;
+    --ease:cubic-bezier(.22,.8,.3,1);
+    --font:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+    color-scheme: light;
   }
   @media (prefers-color-scheme: dark){
     :root:not([data-theme="light"]){
-      --bg:#12120f; --paper:#1a1c18; --ink:#e9e7df; --ink-soft:#a3a89c;
-      --rule:#33352e; --accent:#7fb89c; --accent-soft:#1e2b24;
+      --bg:#0f1311; --paper:#171c19; --ink:#e6ebe8; --ink-soft:#9ca8a2;
+      --rule:#2b332f; --accent:#7fb89c; --accent-soft:#1c2b24;
       --amber:#d9a84e; --amber-soft:#2c2416;
       --blue:#8fb4dd; --blue-soft:#1b2430;
-      --neg:#e2766d; --neg-soft:#2c1a18;
-      --mono-bg:#20221d;
+      --neg:#e2766d;
+      --well:#1f2622; --track:#1c2320; --thumb:#323c37;
+      --shadow:0 1px 2px rgb(0 0 0 / .4);
       color-scheme: dark;
     }
   }
   :root[data-theme="dark"]{
-    --bg:#12120f; --paper:#1a1c18; --ink:#e9e7df; --ink-soft:#a3a89c;
-    --rule:#33352e; --accent:#7fb89c; --accent-soft:#1e2b24;
+    --bg:#0f1311; --paper:#171c19; --ink:#e6ebe8; --ink-soft:#9ca8a2;
+    --rule:#2b332f; --accent:#7fb89c; --accent-soft:#1c2b24;
     --amber:#d9a84e; --amber-soft:#2c2416;
     --blue:#8fb4dd; --blue-soft:#1b2430;
-    --neg:#e2766d; --neg-soft:#2c1a18;
-    --mono-bg:#20221d;
+    --neg:#e2766d;
+    --well:#1f2622; --track:#1c2320; --thumb:#323c37;
+    --shadow:0 1px 2px rgb(0 0 0 / .4);
     color-scheme: dark;
   }
 
   *{box-sizing:border-box}
-  body{background:var(--bg); color:var(--ink); font-family:var(--font-body); font-feature-settings:'tnum' 1; padding-inline:16px; padding-block:28px; max-width:980px; margin:0 auto;}
-  h1,h2,h3{font-family:var(--font-display); font-weight:800; letter-spacing:-.01em; text-wrap:balance; margin:0;}
-  a{color:var(--accent)}
-  .ticker-mono{font-family:var(--font-mono); font-variant-numeric:tabular-nums;}
+  [hidden]{display:none !important}
+  body{background:var(--bg); color:var(--ink); font-family:var(--font); font-variant-numeric:tabular-nums; line-height:1.45; padding:32px 16px; max-width:980px; margin:0 auto; overflow-wrap:break-word;}
+  h1,h2{font-weight:800; letter-spacing:-.015em; text-wrap:balance; margin:0;}
+  a{color:var(--accent); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:3px;}
+  a:hover{text-decoration-thickness:2px;}
+  :focus-visible{outline:2px solid var(--accent); outline-offset:2px;}
   .chg.pos{color:var(--accent)} .chg.neg{color:var(--neg)} .chg.flat{color:var(--ink-soft)}
 
-  header.masthead{display:flex; flex-direction:column; gap:4px; padding-bottom:18px; border-bottom:2px solid var(--ink);}
-  header.masthead .eyebrow{font-family:var(--font-mono); font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-soft);}
-  header.masthead h1{font-size:28px;}
+  header.masthead .eyebrow{font-size:13px; font-weight:500; color:var(--ink-soft);}
+  header.masthead h1{font-size:32px; line-height:1.15; margin-top:2px;}
 
-  .meta-bar{display:flex; flex-wrap:wrap; gap:10px 28px; margin-top:16px; padding:14px 18px; background:var(--paper); border:1px solid var(--rule); border-radius:4px;}
-  .meta-item{display:flex; flex-direction:column; gap:2px; min-width:0;}
-  .meta-item .label{font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--ink-soft);}
-  .meta-item .value{font-size:14px; font-family:var(--font-mono);}
+  .day-nav{display:flex; flex-wrap:wrap; align-items:center; gap:8px; min-height:38px; margin-top:20px;}
+  .day-nav select,.day-nav button{font:inherit; font-size:14px; min-height:38px; color:var(--ink); background:var(--paper); border:1px solid var(--rule); border-radius:var(--r-sm); padding:0 12px; cursor:pointer; white-space:nowrap; transition:border-color .15s, transform .15s var(--ease);}
+  .day-nav select{min-width:190px; font-weight:600;}
+  .day-nav button:disabled{color:var(--ink-soft); background:none; cursor:default; opacity:.6;}
+  .day-nav button:not(:disabled):hover,.day-nav select:hover{border-color:var(--ink-soft);}
+  .day-nav button:not(:disabled):active{transform:scale(.97);}
+  .day-nav .spacer{flex:1}
+  .day-nav .count{font-size:13px; color:var(--ink-soft);}
 
-  .market-section{margin-top:12px; padding:14px 18px; background:var(--paper); border:1px solid var(--rule); border-radius:4px; display:flex; flex-direction:column; gap:10px;}
-  .market-section h2{font-size:11px; text-transform:uppercase; letter-spacing:.07em; color:var(--ink-soft); font-family:var(--font-mono); font-weight:700;}
-  .market-indices{display:flex; flex-wrap:wrap; gap:12px 26px;}
-  .market-index{display:flex; flex-direction:column; gap:2px; min-width:80px;}
-  .market-index .ilabel{font-size:10.5px; text-transform:uppercase; letter-spacing:.04em; color:var(--ink-soft);}
-  .market-index .ival{font-family:var(--font-mono); font-size:14px;}
-  .market-index .ival .chg{margin-left:6px; font-size:12px;}
-  .market-driver{font-size:13px; line-height:1.55; color:var(--ink); padding-top:10px; border-top:1px solid var(--rule);}
-  .market-driver a{text-decoration:none; border-bottom:1px solid currentColor; white-space:nowrap;}
-  .market-driver .cpi{display:inline-block; margin-left:4px; font-family:var(--font-mono); font-size:12px; color:var(--ink-soft);}
-  .market-crypto{display:flex; flex-wrap:wrap; gap:8px 20px; padding-top:10px; border-top:1px solid var(--rule); font-size:13px; align-items:baseline;}
-  .market-crypto .citem{font-family:var(--font-mono);}
-  .market-crypto .cnote{font-size:11.5px; color:var(--ink-soft); font-family:var(--font-body); flex-basis:100%; line-height:1.4;}
+  /* The big title scrolls away; this bar stays and picks the title and day up */
+  .tabbar{position:sticky; top:0; z-index:5; display:flex; align-items:center; gap:16px; margin-top:12px; padding-block:8px; background:var(--bg); box-shadow:0 0 0 100vmax var(--bg); clip-path:inset(0 -100vmax);}
+  .tabbar::after{content:''; position:absolute; inset:auto 0 0; height:1px; border-image:conic-gradient(var(--rule) 0 0) fill 0/0/0 100vmax; opacity:0; transition:opacity .2s;}
+  .tabbar.stuck::after{opacity:1;}
+  .bar-title{margin-left:auto; min-width:0; font-size:13px; color:var(--ink-soft); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; opacity:0; transform:translateY(6px); transition:opacity .2s, transform .25s var(--ease);}
+  .bar-title strong{color:var(--ink); font-weight:700;}
+  .tabbar.stuck .bar-title{opacity:1; transform:none;}
+  .tabs{position:relative; display:flex; flex-shrink:0; padding:3px; background:var(--track); border-radius:999px;}
+  .tabs:empty{width:240px; height:40px;}
+  .tab-pill{position:absolute; top:3px; bottom:3px; left:var(--l,3px); right:var(--r-edge,50%); background:var(--thumb); border-radius:999px; box-shadow:var(--shadow);}
+  /* the leading edge moves first and the trailing edge catches up */
+  .tabs.ready .tab-pill{transition:left .42s var(--ease), right .24s var(--ease);}
+  .tabs.ready.to-left .tab-pill{transition:left .24s var(--ease), right .42s var(--ease);}
+  .tab-btn{position:relative; font:inherit; font-weight:700; font-size:14px; min-height:34px; color:var(--ink-soft); background:none; border:0; border-radius:999px; padding:0 16px; cursor:pointer; white-space:nowrap; transition:color .2s;}
+  .tab-btn.active,.tab-btn:hover{color:var(--ink);}
+  .tab-btn .na{font-weight:500;}
 
-  .summary-strip{display:flex; flex-wrap:wrap; gap:10px; margin-top:16px;}
-  .stat{flex:1 1 140px; background:var(--paper); border:1px solid var(--rule); border-radius:4px; padding:12px 14px; min-width:0;}
-  .stat .n{font-family:var(--font-display); font-weight:800; font-size:26px; font-variant-numeric:tabular-nums; line-height:1;}
-  .stat .label{font-size:12px; color:var(--ink-soft); margin-top:4px;}
+  .panel{background:var(--paper); border:1px solid var(--rule); border-radius:var(--r);}
+  .meta-bar{display:flex; flex-wrap:wrap; gap:12px 32px; margin-top:8px; padding:16px var(--pad);}
+  .meta-item{display:flex; flex-direction:column; min-width:0;}
+  .meta-item .label,.market-index .ilabel{font-size:12px; font-weight:500; color:var(--ink-soft);}
+  .meta-item .value{font-size:14px;}
 
-  .legend{display:flex; flex-wrap:wrap; gap:14px; margin-top:14px; font-size:12px; color:var(--ink-soft);}
-  .legend .dot{display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:6px; vertical-align:middle;}
+  .market-section{margin-top:12px; padding:16px var(--pad); display:flex; flex-direction:column; gap:14px;}
+  .market-section h2{font-size:16px;}
+  .market-indices{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:14px 16px;}
+  .market-index{display:flex; flex-direction:column; min-width:0;}
+  .market-index .ival{margin-top:auto; font-size:16px; font-weight:600;}
+  .market-index .ival .chg{margin-left:4px; font-size:13px;}
+  .market-driver{font-size:14px; line-height:1.6; padding-top:14px; border-top:1px solid var(--rule);}
+  .market-driver .cpi{font-size:13px; color:var(--ink-soft);}
+  .market-crypto{display:flex; flex-wrap:wrap; gap:6px 24px; padding-top:14px; border-top:1px solid var(--rule); font-size:14px; align-items:baseline;}
+  .market-crypto .cnote{font-size:13px; color:var(--ink-soft); flex-basis:100%; line-height:1.5;}
 
-  .board{display:flex; flex-direction:column; gap:10px; margin-top:22px;}
-  .ticker-card{background:var(--paper); border:1px solid var(--rule); border-radius:6px; overflow:hidden;}
-  .ticker-card > summary{list-style:none; cursor:pointer; padding:14px 16px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;}
+  .summary-strip{display:grid; grid-template-columns:repeat(5,1fr); margin-top:12px; padding-block:16px;}
+  .stat{padding-inline:var(--pad); min-width:0;}
+  .stat + .stat{border-left:1px solid var(--rule);}
+  .stat .n{font-weight:800; font-size:26px; letter-spacing:-.02em; line-height:1.1;}
+  .stat .label{font-size:13px; line-height:1.35; color:var(--ink-soft); margin-top:4px;}
+  .stat .dot{display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:6px;}
+
+  .board{margin-top:12px; overflow:hidden;}
+  .ticker-card + .ticker-card{border-top:1px solid var(--rule);}
+  .ticker-card > summary{list-style:none; cursor:pointer; padding:14px var(--pad); display:grid; grid-template-columns:52px minmax(0,1fr) auto 150px 12px; align-items:center; column-gap:14px; transition:background .15s;}
   .ticker-card > summary::-webkit-details-marker{display:none}
-  .ticker-card .idblock{display:flex; align-items:baseline; gap:10px; min-width:0; flex:1 1 160px;}
-  .ticker-card .ticker{font-family:var(--font-mono); font-weight:700; font-size:16px;}
-  .ticker-card .name{font-size:12.5px; color:var(--ink-soft); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
-  .priceblock{display:flex; align-items:baseline; gap:8px; font-family:var(--font-mono); flex-shrink:0;}
-  .priceblock .px{font-size:14px; font-weight:700;}
-  .priceblock .chg{font-size:12.5px;}
-  .priceblock .ptag{font-size:11px; color:var(--ink-soft);}
-  .badge{font-family:var(--font-mono); font-size:10.5px; letter-spacing:.03em; text-transform:uppercase; padding:3px 8px; border-radius:20px; white-space:nowrap; flex-shrink:0;}
+  .ticker-card > summary:hover{background:var(--well);}
+  .ticker-card > summary:focus-visible{outline-offset:-3px; border-radius:var(--r);}
+  .ticker-card .ticker{font-weight:800; font-size:15px;}
+  .ticker-card .name{font-size:14px; color:var(--ink-soft); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+  .priceblock{display:flex; align-items:baseline; justify-content:flex-end; gap:8px; white-space:nowrap;}
+  .priceblock .px{font-size:15px; font-weight:700;}
+  .priceblock .chg{font-size:14px; font-weight:500; min-width:58px; text-align:right;}
+  .priceblock .ptag{font-size:12px; color:var(--ink-soft);}
+  .badge{justify-self:start; font-size:12px; font-weight:600; padding:3px 10px; border-radius:999px; white-space:nowrap;}
   .badge.updated{background:var(--blue-soft); color:var(--blue);}
   .badge.clean{background:var(--accent-soft); color:var(--accent);}
   .badge.unchecked{background:var(--amber-soft); color:var(--amber);}
-  .chev{color:var(--ink-soft); font-size:12px; transition:transform .15s ease; flex-shrink:0;}
+  .chev{color:var(--ink-soft); font-size:12px; line-height:1; text-align:center; transition:transform .25s var(--ease);}
   .ticker-card[open] .chev{transform:rotate(90deg);}
-  .rightblock{display:flex; align-items:center; gap:10px;}
 
-  .card-body{padding:0 16px 16px; border-top:1px solid var(--rule); display:flex; flex-direction:column; gap:14px; padding-top:14px;}
-  .item{padding-left:12px; border-left:3px solid var(--rule);}
-  .item.news{border-left-color:var(--blue);}
-  .item.analyst{border-left-color:var(--accent);}
-  .item.regulatory{border-left-color:var(--amber);}
-
-  .day-nav{display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-top:18px;}
-  .day-nav select,.day-nav button{font-family:var(--font-body); font-size:13.5px; color:var(--ink); background:var(--paper); border:1px solid var(--rule); border-radius:4px; padding:7px 10px; cursor:pointer;}
-  .day-nav select{min-width:190px; font-weight:600;}
-  .day-nav button:disabled{opacity:.4; cursor:default;}
-  .day-nav button:not(:disabled):hover,.day-nav select:hover{border-color:var(--ink-soft);}
-  .day-nav .spacer{flex:1}
-  .day-nav .count{font-size:12px; color:var(--ink-soft);}
-  .tabs{display:flex; gap:6px; margin-top:18px; border-bottom:1px solid var(--rule);}
-  .tab-btn{font-family:var(--font-display); font-weight:700; font-size:14px; color:var(--ink-soft); background:none; border:none; padding:10px 4px; cursor:pointer; position:relative; top:1px;}
-  .tab-btn.active{color:var(--ink); border-bottom:2px solid var(--accent);}
-  .tab-btn:not(.active):hover{color:var(--ink);}
-  .empty-state{margin-top:22px; padding:34px 20px; background:var(--paper); border:1px dashed var(--rule); border-radius:6px; text-align:center; color:var(--ink-soft); font-size:14px;}
-  .item .item-head{font-weight:600; font-size:14px; margin-bottom:4px;}
-  .item .item-summary{font-size:13.5px; color:var(--ink); line-height:1.5; margin-bottom:6px;}
-  .item .item-meta{display:flex; flex-wrap:wrap; gap:8px 16px; font-size:12px; color:var(--ink-soft); align-items:center;}
-  .item .item-meta a{text-decoration:none; border-bottom:1px solid currentColor;}
-  .analyst-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(110px,1fr)); gap:8px; margin:8px 0; background:var(--mono-bg); border-radius:4px; padding:10px 12px;}
-  .analyst-grid .f{display:flex; flex-direction:column; gap:1px;}
-  .analyst-grid .f .k{font-size:10px; text-transform:uppercase; letter-spacing:.05em; color:var(--ink-soft);}
-  .analyst-grid .f .v{font-family:var(--font-mono); font-size:13px;}
-  .analyst-grid .f .v.change{color:var(--accent); font-weight:600;}
-  .analyst-list{display:flex; flex-direction:column; gap:4px; margin:8px 0; background:var(--mono-bg); border-radius:4px; padding:8px 12px;}
-  .analyst-row{display:grid; grid-template-columns:minmax(120px,1.4fr) minmax(90px,1fr) minmax(110px,1fr); gap:10px; font-size:13px; font-variant-numeric:tabular-nums;}
+  .card-body{padding:2px var(--pad) 20px; display:flex; flex-direction:column; gap:16px;}
+  .item + .item,.item + .corp-action{border-top:1px solid var(--rule); padding-top:16px;}
+  .item-head{font-weight:700; font-size:15px; line-height:1.4; text-wrap:pretty;}
+  .item-summary{font-size:14px; line-height:1.6; max-width:76ch;}
+  .item .item-summary{margin-top:4px;}
+  .item-meta{display:flex; flex-wrap:wrap; gap:4px 14px; margin-top:8px; font-size:13px; color:var(--ink-soft); align-items:baseline;}
+  .item-kind{font-weight:600; color:var(--ink);}
+  .analyst-grid,.analyst-list{margin-top:10px; background:var(--well); border-radius:var(--r-sm); padding:10px 14px;}
+  .analyst-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:8px 16px;}
+  .analyst-grid .k{font-size:12px; color:var(--ink-soft);}
+  .analyst-grid .v{font-size:14px;}
+  .analyst-list{display:flex; flex-direction:column; gap:6px;}
+  .analyst-row{display:grid; grid-template-columns:minmax(120px,1.4fr) minmax(90px,1fr) minmax(110px,1fr); gap:10px; font-size:14px;}
   .analyst-row .firm{font-weight:600;}
-  .analyst-row .target.change{color:var(--accent); font-weight:600;}
-  @media (max-width:560px){.analyst-row{grid-template-columns:1fr 1fr;}}
-  .clean-note{font-size:13px; color:var(--ink-soft); padding:4px 0;}
-  .corp-action{margin-top:4px; padding:10px 12px; background:var(--amber-soft); border-radius:4px; font-size:12.5px; color:var(--ink);}
-  .corp-action a{color:var(--amber)}
+  .analyst-grid .v.change,.analyst-row .target.change{color:var(--accent); font-weight:600;}
+  .clean-note{font-size:14px; color:var(--ink-soft);}
+  .corp-action{font-size:14px; line-height:1.6;}
+  .corp-action strong{color:var(--amber);}
 
-  footer{margin-top:30px; padding-top:16px; border-top:1px solid var(--rule); font-size:12px; color:var(--ink-soft); display:flex; flex-direction:column; gap:6px;}
+  .empty-state{margin-top:12px; padding:40px 20px; text-align:center; color:var(--ink-soft); font-size:14px;}
+  .empty-state strong{color:var(--ink);}
+  footer{margin-top:28px; padding-inline:calc(var(--pad) + 1px); font-size:13px; line-height:1.55; color:var(--ink-soft); display:flex; flex-direction:column; gap:8px;}
+  footer > div{max-width:90ch;}
 
-  @media (max-width:480px){
-    header.masthead h1{font-size:22px;}
-    .meta-bar{flex-direction:column; gap:10px;}
+  /* First load: grey placeholder, then one sweep uncovers the report */
+  .stage{position:relative;}
+  .skeleton{display:flex; flex-direction:column; gap:12px; padding-top:8px;}
+  .skeleton i{display:block; background:var(--track); border-radius:var(--r); height:76px;}
+  .skeleton i:nth-child(2){height:250px;} .skeleton i:nth-child(4){height:420px;}
+  .stage.reveal .skeleton{position:absolute; inset:0; overflow:hidden; pointer-events:none; -webkit-mask:linear-gradient(100deg,transparent 45%,#000 55%) 100% 0/220% 100%; mask:linear-gradient(100deg,transparent 45%,#000 55%) 100% 0/220% 100%; animation:sweep .7s var(--ease) both;}
+  .stage.reveal .report{-webkit-mask:linear-gradient(100deg,#000 45%,transparent 55%) 0 0/220% 100%; mask:linear-gradient(100deg,#000 45%,transparent 55%) 0 0/220% 100%; animation:sweep .7s var(--ease) both;}
+  @keyframes sweep{from{-webkit-mask-position:100% 0; mask-position:100% 0;} to{-webkit-mask-position:0 0; mask-position:0 0;}}
+
+  /* Rows open smoothly where the browser supports it; elsewhere they open at once */
+  @supports (interpolate-size:allow-keywords){
+    .ticker-card{interpolate-size:allow-keywords;}
+    .ticker-card::details-content{height:0; overflow:clip; transition:height .28s var(--ease), content-visibility .28s allow-discrete;}
+    .ticker-card[open]::details-content{height:auto;}
+  }
+
+  @media (max-width:640px){
+    body{padding-block:24px;}
+    header.masthead h1{font-size:27px;}
+    .day-nav select{order:-1; flex:1 0 100%; font-size:16px; min-height:44px;}
+    .day-nav{min-height:96px;}
+    .day-nav button{min-height:44px; padding-inline:11px;}
+    .day-nav .spacer{display:none;} .day-nav .count{margin-left:auto;}
+    .tabbar{gap:12px;}
+    .tabbar:has(.na) .bar-title{display:none;}
+    .tabs:empty{height:44px;}
+    .tab-btn{min-height:38px; padding-inline:14px;}
+    .bar-title strong,.bar-title .sep{display:none;}
+    .market-indices{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .summary-strip{grid-template-columns:1fr; padding-block:8px;}
+    .stat{display:flex; align-items:baseline; gap:12px; padding-block:6px;}
+    .stat + .stat{border-left:0;}
+    .stat .n{font-size:18px; min-width:26px;}
+    .stat .label{margin:0; font-size:14px;}
+    .ticker-card > summary{grid-template-columns:auto minmax(0,1fr) auto 12px; gap:4px 10px;}
+    .ticker-card .ticker{grid-area:1/1;}
+    .priceblock{grid-area:1/2/2/4;}
+    .ticker-card .name{grid-area:2/1/3/3;}
+    .badge{grid-area:2/3; justify-self:end;}
+    .chev{grid-area:1/4/3/5;}
+    .analyst-row{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:370px){.tab-btn .na{display:block; font-size:12px; line-height:1.2;}}
+  @media (prefers-reduced-motion: reduce){
+    *,*::before,*::after,::details-content{animation:none !important; transition:none !important;}
   }
 </style>
-
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+</head>
+<body>
 
 <header class="masthead">
   <div class="eyebrow">TGIF-I &middot; Portfolio Monitoring</div>
   <h1>Daily Holdings Brief</h1>
 </header>
 
-<div class="day-nav" id="dayNav" hidden></div>
+<div class="day-nav" id="dayNav"></div>
 
-<div class="tabs" id="tabs"></div>
-
-<div class="meta-bar" id="metaBar"></div>
-
-<div class="market-section" id="marketSection"></div>
-
-<div class="summary-strip" id="summaryStrip"></div>
-
-<div class="legend" id="legend">
-  <span><span class="dot" style="background:var(--blue)"></span>Has updates</span>
-  <span><span class="dot" style="background:var(--accent)"></span>Checked &mdash; no material news</span>
-  <span><span class="dot" style="background:var(--amber)"></span>Not yet checked</span>
+<div id="barSentinel"></div>
+<div class="tabbar" id="tabbar">
+  <div class="tabs" id="tabs" role="group" aria-label="Report"></div>
+  <div class="bar-title" id="barTitle" aria-hidden="true"></div>
 </div>
 
-<div class="empty-state" id="emptyState" hidden></div>
-
-<div class="board" id="board"></div>
+<main class="stage" id="stage">
+  <div class="skeleton" id="skeleton" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="report" id="report" hidden>
+    <div class="meta-bar panel" id="metaBar"></div>
+    <div class="market-section panel" id="marketSection"></div>
+    <div class="summary-strip panel" id="summaryStrip"></div>
+    <div class="empty-state panel" id="emptyState" hidden></div>
+    <div class="board panel" id="board"></div>
+  </div>
+</main>
 
 <footer id="footer"></footer>
 
@@ -170,6 +244,7 @@
 // (see data.json in this artifact's files; this script only renders it)
 let REPORTS = null;
 let activeTab = 'recap';
+const TAB_ORDER = ['recap','morning'];
 
 function el(tag, cls, html){ const e=document.createElement(tag); if(cls) e.className=cls; if(html!==undefined) e.innerHTML=html; return e; }
 
@@ -185,16 +260,50 @@ function fmtPct(pct){
   return sign+pct.toFixed(2)+'%';
 }
 
+// The buttons are built once and then updated, so the pill can glide and keyboard focus is kept
 function renderTabs(){
   const wrap = document.getElementById('tabs');
-  wrap.innerHTML = '';
-  ['recap','morning'].forEach(key=>{
-    const r = REPORTS[key];
-    const btn = el('button','tab-btn'+(activeTab===key?' active':''), LABELS[key] + ((r && r.populated) ? '' : ' <span style="opacity:.55">— Not available</span>'));
-    btn.type = 'button';
-    btn.addEventListener('click', ()=>{ activeTab = key; syncHash(); renderAll(); });
-    wrap.appendChild(btn);
+  if(!wrap.childElementCount){
+    wrap.appendChild(el('span','tab-pill'));
+    TAB_ORDER.forEach(key=>{
+      const btn = el('button','tab-btn');
+      btn.type = 'button';
+      btn.dataset.key = key;
+      btn.addEventListener('click', ()=>{
+        if(activeTab===key) return;
+        activeTab = key; syncHash(); renderAll();
+        // switching from far down the page starts the other report at its top
+        if(document.getElementById('tabbar').classList.contains('stuck')) document.getElementById('barSentinel').scrollIntoView();
+      });
+      wrap.appendChild(btn);
+    });
+  }
+  wrap.querySelectorAll('.tab-btn').forEach(btn=>{
+    const r = REPORTS[btn.dataset.key], on = btn.dataset.key===activeTab;
+    btn.innerHTML = LABELS[btn.dataset.key] + ((r && r.populated) ? '' : ' <span class="na">— Not available</span>');
+    btn.classList.toggle('active', on);
+    btn.setAttribute('aria-pressed', on);
   });
+  wrap.classList.toggle('to-left', activeTab===TAB_ORDER[0]);
+  placePill();
+}
+
+function placePill(){
+  const wrap = document.getElementById('tabs'), btn = wrap.querySelector('.tab-btn.active');
+  if(!btn) return;
+  wrap.style.setProperty('--l', btn.offsetLeft+'px');
+  wrap.style.setProperty('--r-edge', (wrap.clientWidth-btn.offsetLeft-btn.offsetWidth)+'px');
+  if(!wrap.classList.contains('ready')) requestAnimationFrame(()=>requestAnimationFrame(()=>wrap.classList.add('ready')));
+}
+
+// Uncover the first report with one sweep over the placeholder
+function revealReport(){
+  const report = document.getElementById('report'), skeleton = document.getElementById('skeleton');
+  if(!report.hidden) return;
+  const stage = document.getElementById('stage');
+  report.hidden = false;
+  stage.classList.add('reveal');
+  setTimeout(()=>{ skeleton.remove(); stage.classList.remove('reveal'); }, matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 700);
 }
 
 function renderMeta(report){
@@ -236,7 +345,7 @@ function renderMarket(report){
     const drv = el('div','market-driver');
     let html = m.driver.text;
     if(m.dataRelease && m.dataRelease.name && m.dataRelease.actual) html += ' <span class="cpi">['+m.dataRelease.name+': '+m.dataRelease.actual+' actual vs '+m.dataRelease.expected+' expected]</span>';
-    html += ' — <a href="'+m.driver.sourceUrl+'" target="_blank" rel="noopener">'+m.driver.sourceName+' ↗</a>';
+    html += ' — <a href="'+m.driver.sourceUrl+'" target="_blank" rel="noopener">'+m.driver.sourceName+'\u00a0↗</a>';
     drv.innerHTML = html;
     sec.appendChild(drv);
   }
@@ -246,21 +355,21 @@ function renderMarket(report){
       cr.appendChild(el('span','citem', c.name+': '+c.price+' <span class="chg '+pctClass(c.changePct)+'">'+fmtPct(c.changePct)+'</span>'));
     });
     if(m.cryptoTime) cr.insertBefore(el('span','cnote', m.cryptoTime), cr.firstChild);
-    if(m.cryptoDriver) cr.appendChild(el('div','cnote', m.cryptoDriver.text+' — <a href="'+m.cryptoDriver.sourceUrl+'" target="_blank" rel="noopener">'+m.cryptoDriver.sourceName+' ↗</a>'));
+    if(m.cryptoDriver) cr.appendChild(el('div','cnote', m.cryptoDriver.text+' — <a href="'+m.cryptoDriver.sourceUrl+'" target="_blank" rel="noopener">'+m.cryptoDriver.sourceName+'\u00a0↗</a>'));
     sec.appendChild(cr);
   }
   if(m.calendar && m.calendar.length){
     const cal = el('div','market-driver');
     cal.appendChild(el('strong','','Today’s calendar'));
     m.calendar.forEach(c=>{
-      cal.appendChild(el('div','', c.time+': '+c.text+' — <a href="'+c.sourceUrl+'" target="_blank" rel="noopener">'+c.sourceName+' ↗</a>'));
+      cal.appendChild(el('div','', c.time+': '+c.text+' — <a href="'+c.sourceUrl+'" target="_blank" rel="noopener">'+c.sourceName+'\u00a0↗</a>'));
     });
     sec.appendChild(cal);
   }
   if(report.revisions && report.revisions.length){
     const rv = el('div','market-driver');
     rv.appendChild(el('strong','','Revisions'));
-    report.revisions.forEach(r=> rv.appendChild(el('div','', r.text + (r.sourceUrl ? ' — <a href="'+r.sourceUrl+'" target="_blank" rel="noopener">'+r.sourceName+' ↗</a>' : ''))));
+    report.revisions.forEach(r=> rv.appendChild(el('div','', r.text + (r.sourceUrl ? ' — <a href="'+r.sourceUrl+'" target="_blank" rel="noopener">'+r.sourceName+'\u00a0↗</a>' : ''))));
     sec.appendChild(rv);
   }
 }
@@ -275,15 +384,15 @@ function renderSummary(report){
   const itemCount = report.tickers.reduce((n,t)=>n+t.items.length,0);
   const stats = [
     [total, 'Holdings tracked'],
-    [updated, 'Names with updates'],
-    [clean, 'Checked — no material news'],
-    [unchecked, 'Not yet checked'],
+    [updated, 'Names with updates', 'blue'],
+    [clean, 'Checked — no material news', 'accent'],
+    [unchecked, 'Not yet checked', 'amber'],
     [itemCount, 'Verified items this report']
   ];
-  stats.forEach(([n,label])=>{
+  stats.forEach(([n,label,color])=>{
     const s = el('div','stat');
     s.appendChild(el('div','n',n));
-    s.appendChild(el('div','label',label));
+    s.appendChild(el('div','label',(color ? '<span class="dot" style="background:var(--'+color+')"></span>' : '')+label));
     strip.appendChild(s);
   });
 }
@@ -328,7 +437,8 @@ function renderItem(item){
     wrap.appendChild(grid);
   }
   const meta = el('div','item-meta');
-  meta.innerHTML = '<a href="'+item.sourceUrl+'" target="_blank" rel="noopener">'+item.sourceName+' ↗</a><span>'+item.pubTime+'</span>';
+  const kind = item.type ? item.type.charAt(0).toUpperCase()+item.type.slice(1) : 'News';
+  meta.innerHTML = '<span class="item-kind">'+kind+'</span><a href="'+item.sourceUrl+'" target="_blank" rel="noopener">'+item.sourceName+'\u00a0↗</a><span>'+item.pubTime+'</span>';
   wrap.appendChild(meta);
   return wrap;
 }
@@ -340,10 +450,8 @@ function renderBoard(report){
     const card = el('details','ticker-card');
     if(t.status==='updated') card.open = true;
     const summary = el('summary');
-    const idblock = el('div','idblock');
-    idblock.appendChild(el('span','ticker',t.ticker));
-    idblock.appendChild(el('span','name',t.name));
-    summary.appendChild(idblock);
+    summary.appendChild(el('span','ticker',t.ticker));
+    summary.appendChild(el('span','name',t.name));
 
     const priceblock = el('div','priceblock');
     if(t.priceMode === 'morning'){
@@ -361,11 +469,10 @@ function renderBoard(report){
     }
     summary.appendChild(priceblock);
 
-    const right = el('div','rightblock');
     const [badgeCls,badgeLabel] = badgeFor(t.status);
-    right.appendChild(el('span','badge '+badgeCls, badgeLabel + (t.items.length? ' · '+t.items.length : '')));
-    right.appendChild(el('span','chev','▸'));
-    summary.appendChild(right);
+    summary.appendChild(el('span','badge '+badgeCls, badgeLabel + (t.items.length? ' · '+t.items.length : '')));
+    const chev = el('span','chev','▸'); chev.setAttribute('aria-hidden','true');
+    summary.appendChild(chev);
     card.appendChild(summary);
 
     const body = el('div','card-body');
@@ -380,7 +487,7 @@ function renderBoard(report){
     t.items.forEach(item=> body.appendChild(renderItem(item)));
     if(t.corporateAction){
       const ca = el('div','corp-action');
-      ca.innerHTML = '<strong>Corporate action:</strong> '+t.corporateAction.text+' &mdash; <a href="'+t.corporateAction.sourceUrl+'" target="_blank" rel="noopener">'+t.corporateAction.sourceName+' ↗</a>';
+      ca.innerHTML = '<strong>Corporate action:</strong> '+t.corporateAction.text+' &mdash; <a href="'+t.corporateAction.sourceUrl+'" target="_blank" rel="noopener">'+t.corporateAction.sourceName+'\u00a0↗</a>';
       body.appendChild(ca);
     }
     card.appendChild(body);
@@ -401,23 +508,22 @@ function renderAll(){
   renderDayNav();
   const report = REPORTS[activeTab] || {label: LABELS[activeTab], populated:false, tickers:[]};
   renderTabs();
-  const legend = document.getElementById('legend');
+  document.getElementById('barTitle').innerHTML = '<strong>Daily Holdings Brief</strong>' + (activeDate ? '<span class="sep"> &middot; </span>' + fmtDay(activeDate) : '');
   const emptyState = document.getElementById('emptyState');
   const summaryStrip = document.getElementById('summaryStrip');
   const board = document.getElementById('board');
   const marketSection = document.getElementById('marketSection');
   renderMeta(report);
   if(!report.populated){
-    legend.hidden = true;
     summaryStrip.hidden = true;
     board.hidden = true;
     marketSection.hidden = true;
     emptyState.hidden = false;
     emptyState.innerHTML = '<strong>' + report.label + ' not available' + (activeDate ? ' for ' + fmtDay(activeDate) : '') + '.</strong><br>No report of this type was produced for this day.';
     renderFooter(report);
+    revealReport();
     return;
   }
-  legend.hidden = false;
   summaryStrip.hidden = false;
   board.hidden = false;
   emptyState.hidden = true;
@@ -425,6 +531,7 @@ function renderAll(){
   renderSummary(report);
   renderBoard(report);
   renderFooter(report);
+  revealReport();
 }
 
 // ---- History: every run is saved as data/<date>-<mode>.json and listed in data/index.json ----
@@ -532,6 +639,7 @@ function renderDayNav(){
   const nav = document.getElementById('dayNav');
   if(!INDEX.length){ nav.hidden = true; return; }
   nav.hidden = false;
+  const focused = [...nav.children].indexOf(document.activeElement); // rebuilt below; keep the keyboard's place
   nav.innerHTML = '';
   const i = INDEX.findIndex(d => d.date === activeDate);
   const older = el('button', '', '◂ Older'); older.type = 'button'; older.disabled = i >= INDEX.length - 1;
@@ -549,6 +657,7 @@ function renderDayNav(){
   const latest = el('button', '', 'Latest'); latest.type = 'button'; latest.disabled = i === 0;
   latest.addEventListener('click', () => showDay(INDEX[0].date));
   nav.append(older, sel, newer, latest, el('span', 'spacer'), el('span', 'count', INDEX.length + ' days of history'));
+  if(focused >= 0) (nav.children[focused].disabled ? sel : nav.children[focused]).focus({preventScroll:true});
 }
 
 async function init(){
@@ -567,7 +676,12 @@ async function init(){
       activeTab = REPORTS.recap.populated ? 'recap' : 'morning';
       renderAll();
     }catch(err){
-      document.getElementById('board').innerHTML = '<div class="empty-state">Could not load report data — '+err+'</div>';
+      document.getElementById('skeleton').remove();
+      ['metaBar','marketSection','summaryStrip','board'].forEach(id => document.getElementById(id).hidden = true);
+      const box = document.getElementById('emptyState');
+      box.textContent = 'Could not load report data — ' + err;
+      box.hidden = false;
+      document.getElementById('report').hidden = false;
     }
   }
 }
@@ -575,5 +689,10 @@ window.addEventListener('hashchange', () => {
   const m = location.hash.match(/^#(\d{4}-\d{2}-\d{2})(?:\/(recap|morning))?$/);
   if(m && INDEX.length && (m[1] !== activeDate || (m[2] && m[2] !== activeTab))) showDay(m[1], m[2]);
 });
+new IntersectionObserver(([e]) => document.getElementById('tabbar').classList.toggle('stuck', !e.isIntersecting && e.boundingClientRect.top < 0))
+  .observe(document.getElementById('barSentinel'));
+new ResizeObserver(placePill).observe(document.getElementById('tabs'));
 init();
 </script>
+</body>
+</html>
