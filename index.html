@@ -168,9 +168,15 @@
   .skeleton{display:flex; flex-direction:column; gap:12px; padding-top:8px;}
   .skeleton i{display:block; background:var(--track); border-radius:var(--r); height:76px;}
   .skeleton i:nth-child(2){height:250px;} .skeleton i:nth-child(4){height:420px;}
-  .stage.reveal .skeleton{position:absolute; inset:0; overflow:hidden; pointer-events:none; -webkit-mask:linear-gradient(100deg,transparent 45%,#000 55%) 100% 0/220% 100%; mask:linear-gradient(100deg,transparent 45%,#000 55%) 100% 0/220% 100%; animation:sweep .7s var(--ease) both;}
-  .stage.reveal .report{-webkit-mask:linear-gradient(100deg,#000 45%,transparent 55%) 0 0/220% 100%; mask:linear-gradient(100deg,#000 45%,transparent 55%) 0 0/220% 100%; animation:sweep .7s var(--ease) both;}
+  .stage.reveal .skeleton{position:absolute; inset:0; overflow:hidden; pointer-events:none; -webkit-mask:linear-gradient(100deg,transparent 42%,rgb(0 0 0/.1) 46%,rgb(0 0 0/.5) 50%,rgb(0 0 0/.9) 54%,#000 58%) 100% 0/220% 100%; mask:linear-gradient(100deg,transparent 42%,rgb(0 0 0/.1) 46%,rgb(0 0 0/.5) 50%,rgb(0 0 0/.9) 54%,#000 58%) 100% 0/220% 100%; animation:sweep .7s var(--ease) both;}
+  .stage.reveal .report{-webkit-mask:linear-gradient(100deg,#000 42%,rgb(0 0 0/.9) 46%,rgb(0 0 0/.5) 50%,rgb(0 0 0/.1) 54%,transparent 58%) 0 0/220% 100%; mask:linear-gradient(100deg,#000 42%,rgb(0 0 0/.9) 46%,rgb(0 0 0/.5) 50%,rgb(0 0 0/.1) 54%,transparent 58%) 0 0/220% 100%; animation:sweep .7s var(--ease) both;}
   @keyframes sweep{from{-webkit-mask-position:100% 0; mask-position:100% 0;} to{-webkit-mask-position:0 0; mask-position:0 0;}}
+
+  /* Changing report nudges the new one in from the side its tab is on */
+  .report.from-right{animation:nudge .28s var(--ease);}
+  .report.from-left{--from:-18px; animation:nudge .28s var(--ease);}
+  @keyframes nudge{from{opacity:.4; transform:translateX(var(--from,18px));}}
+  .stage{overflow-x:clip;}
 
   /* Rows open smoothly where the browser supports it; elsewhere they open at once */
   @supports (interpolate-size:allow-keywords){
@@ -205,7 +211,7 @@
     .chev{grid-area:1/4/3/5;}
     .analyst-row{grid-template-columns:1fr 1fr;}
   }
-  @media (max-width:370px){.tab-btn .na{display:block; font-size:12px; line-height:1.2;}}
+  @media (max-width:370px){.tabs:has(.na) .tab-btn{font-size:12.5px; letter-spacing:-.01em; padding-inline:8px;}}
   @media (prefers-reduced-motion: reduce){
     *,*::before,*::after,::details-content{animation:none !important; transition:none !important;}
   }
@@ -269,12 +275,7 @@ function renderTabs(){
       const btn = el('button','tab-btn');
       btn.type = 'button';
       btn.dataset.key = key;
-      btn.addEventListener('click', ()=>{
-        if(activeTab===key) return;
-        activeTab = key; syncHash(); renderAll();
-        // switching from far down the page starts the other report at its top
-        if(document.getElementById('tabbar').classList.contains('stuck')) document.getElementById('barSentinel').scrollIntoView();
-      });
+      btn.addEventListener('click', ()=> switchTab(key));
       wrap.appendChild(btn);
     });
   }
@@ -286,6 +287,39 @@ function renderTabs(){
   });
   wrap.classList.toggle('to-left', activeTab===TAB_ORDER[0]);
   placePill();
+}
+
+function switchTab(key){
+  if(activeTab===key) return;
+  activeTab = key; syncHash(); renderAll();
+  const report = document.getElementById('report');
+  report.classList.remove('from-left','from-right');
+  void report.offsetWidth; // restart the animation
+  report.classList.add(key===TAB_ORDER[0] ? 'from-left' : 'from-right');
+  // switching from far down the page starts the other report at its top
+  if(document.getElementById('tabbar').classList.contains('stuck')) document.getElementById('barSentinel').scrollIntoView();
+}
+
+// On touch screens a sideways swipe over the report changes tab. Swipes that start at the
+// screen edge are left to the browser (back), and so are slow, diagonal or zoomed ones.
+function enableSwipe(){
+  const stage = document.getElementById('stage');
+  let start = null;
+  stage.addEventListener('touchstart', e=>{
+    const t = e.touches[0];
+    const edge = t.clientX < 32 || t.clientX > innerWidth-32;
+    const zoomed = window.visualViewport && visualViewport.scale > 1.01;
+    start = (e.touches.length===1 && !edge && !zoomed) ? {x:t.clientX, y:t.clientY, at:e.timeStamp} : null;
+  }, {passive:true});
+  stage.addEventListener('touchcancel', ()=>{ start = null; }, {passive:true});
+  stage.addEventListener('touchend', e=>{
+    if(!start || !REPORTS) return;
+    const t = e.changedTouches[0], dx = t.clientX-start.x, dy = t.clientY-start.y, quick = e.timeStamp-start.at < 600;
+    start = null;
+    if(!quick || Math.abs(dx) < 60 || Math.abs(dx) < 2.5*Math.abs(dy) || !getSelection().isCollapsed) return;
+    const next = TAB_ORDER[TAB_ORDER.indexOf(activeTab) + (dx<0 ? 1 : -1)];
+    if(next && REPORTS[next] && REPORTS[next].populated) switchTab(next);
+  }, {passive:true});
 }
 
 function placePill(){
@@ -692,6 +726,7 @@ window.addEventListener('hashchange', () => {
 new IntersectionObserver(([e]) => document.getElementById('tabbar').classList.toggle('stuck', !e.isIntersecting && e.boundingClientRect.top < 0))
   .observe(document.getElementById('barSentinel'));
 new ResizeObserver(placePill).observe(document.getElementById('tabs'));
+enableSwipe();
 init();
 </script>
 </body>
