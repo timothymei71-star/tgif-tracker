@@ -1,0 +1,152 @@
+{
+  "label": "Daily Recap",
+  "populated": true,
+  "reportDate": "December 28, 2026",
+  "periodStart": "Thu, Dec 24, 2026, 1:00 PM ET (early market close)",
+  "periodEnd": "Mon, Dec 28, 2026, 4:00 PM ET (market close)",
+  "lastUpdated": "Mon, Dec 28, 2026, 6:11 PM ET",
+  "revisions": [],
+  "droppedLinks": [
+    {
+      "source": "Associated Press via U.S. News",
+      "headline": "Asian Shares and US Futures Slip, While Oil Prices Rise as a Tumultuous Year Winds Down",
+      "url": "https://www.usnews.com/news/us/articles/2026-12-28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down",
+      "reason": "The site does not allow automated reading. A Reuters market report was used instead."
+    },
+    {
+      "source": "Reuters via New Straits Times",
+      "headline": "Stocks hit as US chip bill to become law, Trump announces Cuba strikes",
+      "url": "https://www.nst.com.my/business/corporate/2026/12/1607806/stocks-hit-us-chip-bill-become-law-trump-announces-cuba-strikes",
+      "reason": "The page could not be opened. A Reuters market report at another licensed outlet was used instead."
+    },
+    {
+      "source": "Nikkei Asia",
+      "headline": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
+      "reason": "The feed gave only a headline, with no summary or publication date."
+    },
+    {
+      "source": "Federal Reserve Bank of Dallas",
+      "headline": "Texas manufacturing activity accelerates despite weakening perceptions of general business activity",
+      "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612",
+      "reason": "The page could not be opened, so the December survey figures are not reported."
+    }
+  ],
+  "timezoneNote": "All times shown in ET (America/New_York). Covers the Christmas holiday weekend, from Thursday's early close, through Monday's close. Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (6:09 PM ET). No analyst actions were found in this window. CRCL (-3.4%) and FUTU (-3.27%) moved 3% or more at the close; no company-specific reason from an allowed source is reported for either move.",
+  "market": {
+    "driver": {
+      "text": "AP reported that US stocks slipped after US strikes on Cuba, which President Trump said were meant to eliminate the country's drone and missile program. Cuba cut its remaining diplomatic ties with the US. A law tightening China's access to advanced US chips and chipmaking equipment is set to take effect on Friday; AP said it could limit revenue growth for US chipmakers and prompt Chinese retaliation. Trump said on Sunday he will let the bill become law without his signature (Reuters via WHTC). Stocks pared their morning losses and ended modestly lower (WSJ headlines and summaries).",
+      "sourceName": "AP via WPTF",
+      "sourceUrl": "https://www.wptf.com/2026/12/28/the-closing-bell-7/",
+      "pubTime": "Dec 28, 2026, 4:24 PM ET",
+      "sourceDepth": "full"
+    },
+    "calendar": [],
+    "cryptoDriver": {
+      "text": "The Block reported that Mt. Gox moved $1.66 billion worth of bitcoin to fresh wallets after a six-month pause, and that the receiving wallets have since forwarded it to other new addresses. Separately, Coinbase's chief security officer said a bug allowed hackers to siphon corporate cash from the exchange on Christmas Day, with the loss estimated at $86 million (WSJ headline and summary).",
+      "sourceName": "The Block",
+      "sourceUrl": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"
+    }
+  },
+  "tickers": [
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "CRCL",
+      "name": "Circle Internet Group, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "ETHA",
+      "name": "iShares Ethereum Trust ETF",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "FUTU",
+      "name": "Futu Holdings Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Reuters: Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+          "summary": "Reuters reported that Singapore charged cloud-computing company Megaspeed on Monday with two counts under its laws on handling criminal proceeds, over the alleged illegal transfer of more than $160 million of servers containing Nvidia chips. Police said five individuals and seven companies, including Megaspeed, were charged. Megaspeed's lawyer declined to comment, and the case was adjourned until February 22. Nvidia shares closed up 0.01%.",
+          "sourceName": "Reuters via TimesLIVE",
+          "sourceUrl": "https://www.timeslive.co.za/news/world/2026-12-28-singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips/",
+          "pubTime": "Dec 28, 2026",
+          "sourceDepth": "full"
+        }
+      ]
+    },
+    {
+      "ticker": "TIGR",
+      "name": "UP Fintech Holding Ltd",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "UP Fintech receives final penalty decision from China's securities regulator, with reduced amounts",
+          "summary": "UP Fintech said in a 6-K that certain subsidiaries received the final administrative penalty decision from the China Securities Regulatory Commission's Beijing Bureau on December 26. The regulator confiscated illegal income of about RMB94.9 million (reduced from about RMB103.1 million) and imposed fines of about RMB283.8 million (reduced from about RMB308.1 million). The filing says the decision concluded the matter, which the company first announced on May 22, 2026, and that the company accepts the decision. UP Fintech shares closed down 4.32%.",
+          "sourceName": "SEC filing (6-K)",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1756699/000119312526509101/tigr-6-k_csrc_penalty_de.htm",
+          "pubTime": "Dec 28, 2026, 6:00 AM ET",
+          "sourceDepth": "full"
+        }
+      ]
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Reuters: Google rolls out Gemini safeguards to curb cryptography risks",
+          "summary": "Reuters reported that Google DeepMind said on Sunday it has begun rolling out safeguards on its latest Gemini models, Carbon and Neon, to stop people from using them to break widely used cryptographic schemes. It will also update its prohibited use policy to make clear that using its models to weaken widely used encryption software is not allowed. Cybersecurity defenders can still use Gemini to move code to post-quantum cryptography. Alphabet (GOOG) closed down 1.19%.",
+          "sourceName": "Reuters via WHTC",
+          "sourceUrl": "https://whtc.com/2026/12/27/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks",
+          "pubTime": "Dec 27, 2026",
+          "sourceDepth": "full"
+        },
+        {
+          "type": "news",
+          "headline": "MarketWatch: Google just pulled off a surprising AI comeback",
+          "summary": "MarketWatch reported that, after missed deadlines and a selloff in Alphabet shares, Google's Gemini models are back in the AI race for now. Written from the headline and the publisher's summary only.",
+          "sourceName": "MarketWatch",
+          "sourceUrl": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
+          "pubTime": "Dec 28, 2026, 7:00 AM ET",
+          "sourceDepth": "headline"
+        }
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    }
+  ]
+}
