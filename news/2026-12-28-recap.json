@@ -1,11 +1,11 @@
 {
  "mode": "recap",
  "reportDate": "2026-12-28",
- "generatedAt": "2026-12-28T17:18:52-05:00",
+ "generatedAt": "2026-12-28T18:09:08-05:00",
  "lookbackHours": 78,
  "note": "News items are feed headlines plus the publisher's own short summary only; article bodies were not read. Analyst data is from Yahoo Finance.",
  "complete": true,
- "final": false,
+ "final": true,
  "windowStart": "2026-12-25T16:00-05:00",
  "news": [
   {
@@ -352,6 +352,14 @@
    "tier": 2,
    "items": [
     {
+     "title": "Asian Stocks Set to Advance as Cuba Concerns Fade: Markets Wrap",
+     "summary": "Asian stocks were poised for broad gains on Tuesday as investors looked past the initial fallout from US strikes on Cuba, which sparked a haven-driven dollar rally and weighed on riskier assets and commodities.",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates",
+     "published": "2026-12-28 5:17 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
+    {
      "title": "Trump Says \u201cWe\u2019re Not Finished\u201d After US Strikes",
      "summary": "President Donald Trump launched airstrikes against Cuba on Monday and threatened further military action if talks with Havana fail to yield results, marking a major escalation in the administration\u2019s push to weaken \u2014 and potentially topple \u2014 the country\u2019s Communist government. Kate Sullivan has more. (Source: Bloomberg)",
      "url": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-we-re-not-finished-after-us-strikes-video",
@@ -532,14 +540,6 @@
      "published": "2026-12-28 12:00 AM ET",
      "tickers": [],
      "marketWide": true
-    },
-    {
-     "title": "Trump will not sign China export controls bill but says it will become law",
-     "summary": "President reverses pledge to sign legislation, saying it is \u2018bad and dangerous\u2019 for the US",
-     "url": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
-     "published": "2026-12-27 6:35 PM ET",
-     "tickers": [],
-     "marketWide": true
     }
    ]
   },
@@ -635,6 +635,14 @@
    "source": "South China Morning Post (Business)",
    "tier": 2,
    "items": [
+    {
+     "title": "Wu Qing\u2019s 2027 challenge: keeping China stocks afloat after state rescue",
+     "summary": "China\u2019s stock market chief confronts a tough year in 2027 as sustaining equities and restoring investor confidence emerge as key challenges against a backdrop of state-backed support and uneven economic growth. All eyes will be on Wu Qing, who took over as chairman of the China Securities Regulatory Commission (CSRC) nearly three years ago, as the world\u2019s second-largest stock market reaches a crit",
+     "url": "https://www.scmp.com/business/china-business/article/3378319/wu-qings-2027-challenge-keeping-china-stocks-afloat-after-state-rescue",
+     "published": "2026-12-28 6:00 PM ET",
+     "tickers": [],
+     "marketWide": true
+    },
     {
      "title": "From family businesses to AI start-ups, Hong Kong\u2019s women entrepreneurs forge new paths",
      "summary": "[The content of this article has been produced by our advertising partner.] From fourth-generation family businesses to innovative start-ups, 24 women entrepreneurs were honoured at the sixth Golden Bauhinia Women Entrepreneur Awards, a celebration that looked as much to the future as the present, with a focus on passing on hard-won business knowledge to the next generation of women founders. Orga",
