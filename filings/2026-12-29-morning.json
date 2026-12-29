@@ -1,0 +1,46 @@
+{
+ "mode": "morning",
+ "reportDate": "2026-12-29",
+ "generatedAt": "2026-12-29T07:51:42-05:00",
+ "lookbackHours": 30,
+ "final": true,
+ "source": "SEC EDGAR",
+ "entities": {
+  "BABA": "Alibaba Group Holding Ltd",
+  "CRCL": "Circle Internet Group, Inc.",
+  "ETHA": "iShares Ethereum Trust ETF",
+  "FUTU": "Futu Holdings Ltd",
+  "NVDA": "NVIDIA CORP",
+  "TIGR": "UP Fintech Holding Ltd",
+  "TSLA": "Tesla, Inc.",
+  "GOOG": "Alphabet Inc.",
+  "AVGO": "Broadcom Inc."
+ },
+ "filings": {
+  "BABA": [],
+  "CRCL": [],
+  "ETHA": [],
+  "FUTU": [],
+  "NVDA": [],
+  "TIGR": [
+   {
+    "form": "6-K",
+    "filed": "2026-12-28",
+    "acceptedET": "2026-12-28 6:00 AM ET",
+    "items": "",
+    "description": "6-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1756699/000119312526509101/tigr-6-k_csrc_penalty_de.htm",
+    "indexUrl": "https://www.sec.gov/Archives/edgar/data/1756699/000119312526509101/0001193125-26-509101-index.htm",
+    "textFiles": [
+     "filings/text/2026-12-29/TIGR-6-K-000119312526509101-0.txt"
+    ],
+    "excerpt": "6-K 1 tigr-6-k_csrc_penalty_de.htm 6-K 6-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 6-K REPORT OF FOREIGN PRIVATE ISSUER PURSUANT TO RULE 13a-16 OR 15d-16 UNDER THE SECURITIES EXCHANGE ACT OF 1934 For the month of December 2026 Commission File Number: 001-38833 UP Fintech Holding Limited 1 Raffles Place, #35-61 One Raffles Place Singapore (048616) (Address of principal executive office) Indicate by check mark whether the registrant files or will file annual reports under cover of Form 20-F or Form 40-F. Form 20-F \u2612 Form 40-F \u2610 Final Administrative Penalty Decision by the CSRC This current report on Form 6-K is being furnished to report that, on December 26, 2026, certain subsidiaries of UP Fintech Holding Limited (NASDAQ: TIGR) (the \u201cCompany\u201d ) received the final administrative penalty decision (the \u201cDecision\u201d ) issued by the China Securities Regulatory Commission Beijing Bureau (the \u201cCSRC Beijing Bureau\u201d ). The Decision was issued following the CSRC Beijing Bureau\u2019s investigation and preliminary penalty notices, which the Company had announced previously on May 22, 2026, and concluded the matter and amended the penalty amounts. After considering the subsidiaries\u2019 submissions, based on the previous findings, the CSRC Beijing Bureau reduced the penalty amounts imposed on the subsidiaries in its prior preliminary penalty notices. Pursuant to the Decision, the CSRC Beijing Bureau confiscated illegal income in the aggregate amount of approximately RMB94.9 million (reduced from approximately RMB103.1 million) and imposed fines in the aggregate amount of approximately RMB283.8 million (reduced from approximately RMB308.1 million). The Company sincerely accepts the Decision and will ensure our compliance with the Decision. The Company remains committed to fulfilling its obligations as an online brokerage firm and complying with applicable laws and regulations. Safe Harbor Statement This current report on Form 6-K contains forward-looking statements. These statements are made under the \u201csafe harbor\u201d provisions of the U.S. Private Securities Litigation Reform Act of 1995. These forward-looking statements can be identified by terminology such as \u201cmay,\u201d \u201cmight,\u201d \u201caim,\u201d \u201clikely to,\u201d \u201cwill,\u201d \u201cexpects,\u201d \u201canticipates,\u201d \u201cfuture,\u201d \u201cintends,\u201d \u201cplans,\u201d \u201cbelieves,\u201d \u201cestimates\u201d and similar statements or expressions. The Company may also make written or oral forward-looking statements in its other periodic reports to the U.S. Securities and Exchange Commission (\u201cSEC\u201d) on Forms 20-F and 6-K, in its annual report to shareholders, in press releases and other written materials and in oral statements made by its officers, directors or employees to third parties, including the earnings conference call. Statements that are not historical facts, including statements about the Company\u2019s beliefs and expectations, are forward-looking statements. Forward-looking statements involve inherent risks and uncertainties. A number of factors could cause actual results to differ materially from those contained in any forward-looking statement. Further information regarding these and other risks is included in the Company\u2019s filings with the SEC, including the Company\u2019s annual reports on Form 20-F filed with the SEC. All information provided herein is as of the date hereof, and the Company undertakes no obligation to update any forward-looking statement, except as required under applicable law. 2 SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the undersigned, thereunto duly authorized. UP Fintech Holding Limited By: /s/ JOHN FEI ZENG Name: John Fei Zeng Title: Chief Financial Officer Date: December 28, 2026 3",
+    "textChars": 3772
+   }
+  ],
+  "TSLA": [],
+  "GOOG": [],
+  "AVGO": []
+ },
+ "errors": []
+}
