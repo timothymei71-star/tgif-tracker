@@ -1,0 +1,127 @@
+{
+  "label": "Daily Recap",
+  "populated": true,
+  "reportDate": "December 29, 2026",
+  "periodStart": "Mon, Dec 28, 2026, 4:00 PM ET (market close)",
+  "periodEnd": "Tue, Dec 29, 2026, 4:00 PM ET (market close)",
+  "lastUpdated": "Tue, Dec 29, 2026, 6:11 PM ET",
+  "revisions": [],
+  "droppedLinks": [],
+  "timezoneNote": "All times shown in ET (America/New_York). Based on the final news and filings snapshot (6:09 PM ET). No analyst actions were found in this window. None of the holdings moved 3% or more at the close.",
+  "market": {
+    "driver": {
+      "text": "AP reported that US stocks closed lower as another pullback in big tech shares weighed on the market. Chip stocks also slipped ahead of Friday, when a US law further restricting China's access to advanced chips and chipmaking equipment takes effect. The 10-year Treasury yield rose, briefly touching its highest level in nearly four weeks. Bloomberg's headline and summary tied the drop to concern about a more aggressive US approach to reining in AI model developers amid cybersecurity risks, and WSJ's noted that trading was light in the final week of the year.",
+      "sourceName": "AP via BNN Bloomberg",
+      "sourceUrl": "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+      "pubTime": "Dec 29, 2026, 4:33 PM ET",
+      "sourceDepth": "full"
+    },
+    "calendar": [],
+    "cryptoDriver": {
+      "text": "The Block reported that a federal judge in New York stayed the CFTC's approvals for exchanges such as Kalshi, Coinbase and Bitnomial to offer perpetual futures tied to individual stocks. The judge found that the agency had not adequately explained its decision. The suit was brought by the Capital Markets Alliance, a group that includes Citadel Securities.",
+      "sourceName": "The Block",
+      "sourceUrl": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004"
+    }
+  },
+  "tickers": [
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "CRCL",
+      "name": "Circle Internet Group, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "ETHA",
+      "name": "iShares Ethereum Trust ETF",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "FUTU",
+      "name": "Futu Holdings Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Reuters: Nvidia's grip on AI market loosens as Huang's troubles persist",
+          "summary": "Reuters reported that Nvidia faces congressional probes that could last a year or more and a federal law enforcement probe over chip diversion to China, weeks after its board reinstated CEO Jensen Huang 11 days after he resigned. Customers are more willing to consider rival chips, and some distributors report more order cancellations. Two people familiar with Google's plans said it expects production volumes of its own AI chips to roughly match Nvidia's next year. Nvidia said demand exceeds supply and expects revenue to rise 75% in its coming fiscal year. Nvidia shares closed down 1.23%.",
+          "sourceName": "Reuters via BNN Bloomberg",
+          "sourceUrl": "https://bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist",
+          "pubTime": "Dec 29, 2026, 1:49 PM ET",
+          "sourceDepth": "full"
+        }
+      ]
+    },
+    {
+      "ticker": "TIGR",
+      "name": "UP Fintech Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Reuters: US regulator expands Tesla door handle probe to 3.7 million vehicles",
+          "summary": "Reuters reported that the US auto safety regulator, NHTSA, widened its investigation into Tesla's electronic exterior door handles to an estimated 3.7 million vehicles, covering the Model S, X, 3, Y and Cybertruck. NHTSA has received 34 complaints of inoperative handles, 29 of them alleging that occupants were trapped, and has logged one injury and no crashes, fires or deaths. The probe began in September 2025 with 2021 Model Y vehicles, and the new stage can lead to a recall request. Tesla shares closed down 0.41%.",
+          "sourceName": "Reuters via KELO",
+          "sourceUrl": "https://kelo.com/2026/12/29/us-regulator-expands-tesla-door-handle-probe-to-3-7-million-vehicles/",
+          "pubTime": "Dec 29, 2026",
+          "sourceDepth": "full"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Alphabet reports a material cybersecurity incident: code from two Gemini 4 models copied",
+          "summary": "Alphabet said in an 8-K, under the item for material cybersecurity incidents, that an attacker broke into a standalone Google cloud testing environment on December 24 and 25. The attacker exploited a vulnerability involving an employee credential and obtained copies of code from versions of two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google blocked the access and said there are no signs of model tampering, insider involvement or unauthorized access to customer, user or training data. It has seen no indication that other models, including unreleased ones, were accessed, and its products and operations continue to run normally. Google is working with law enforcement to identify the attacker. Alphabet (GOOG) closed down 1.4%.",
+          "sourceName": "SEC filing (8-K)",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+          "pubTime": "Dec 29, 2026, 9:24 AM ET",
+          "sourceDepth": "full"
+        },
+        {
+          "type": "news",
+          "headline": "Reuters: House panel sets AI hearing with Alphabet's Pichai and other AI executives",
+          "summary": "Reuters reported that Frank Pallone Jr., incoming chairman of the House Energy and Commerce Committee, announced a February 9 hearing with leading AI executives. Alphabet CEO Sundar Pichai is set to testify, along with Elon Musk, Sam Altman, Dario Amodei and Mark Zuckerberg. The companies had not immediately responded to requests for comment.",
+          "sourceName": "Reuters via WHBL",
+          "sourceUrl": "https://whbl.com/2026/12/29/us-house-panel-sets-february-hearing-with-leading-ai-executives/",
+          "pubTime": "Dec 29, 2026",
+          "sourceDepth": "full"
+        }
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    }
+  ]
+}

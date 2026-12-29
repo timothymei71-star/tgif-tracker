@@ -2,51 +2,26 @@
   "recap": {
     "label": "Daily Recap",
     "populated": true,
-    "reportDate": "December 28, 2026",
-    "periodStart": "Thu, Dec 24, 2026, 1:00 PM ET (early market close)",
-    "periodEnd": "Mon, Dec 28, 2026, 4:00 PM ET (market close)",
-    "lastUpdated": "Mon, Dec 28, 2026, 6:11 PM ET",
+    "reportDate": "December 29, 2026",
+    "periodStart": "Mon, Dec 28, 2026, 4:00 PM ET (market close)",
+    "periodEnd": "Tue, Dec 29, 2026, 4:00 PM ET (market close)",
+    "lastUpdated": "Tue, Dec 29, 2026, 6:11 PM ET",
     "revisions": [],
-    "droppedLinks": [
-      {
-        "source": "Associated Press via U.S. News",
-        "headline": "Asian Shares and US Futures Slip, While Oil Prices Rise as a Tumultuous Year Winds Down",
-        "url": "https://www.usnews.com/news/us/articles/2026-12-28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down",
-        "reason": "The site does not allow automated reading. A Reuters market report was used instead."
-      },
-      {
-        "source": "Reuters via New Straits Times",
-        "headline": "Stocks hit as US chip bill to become law, Trump announces Cuba strikes",
-        "url": "https://www.nst.com.my/business/corporate/2026/12/1607806/stocks-hit-us-chip-bill-become-law-trump-announces-cuba-strikes",
-        "reason": "The page could not be opened. A Reuters market report at another licensed outlet was used instead."
-      },
-      {
-        "source": "Nikkei Asia",
-        "headline": "China's DeepSeek, Moonshot AI adopt Huawei chips to cut Nvidia reliance",
-        "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/china-s-deepseek-moonshot-ai-adopt-huawei-chips-to-cut-nvidia-reliance",
-        "reason": "The feed gave only a headline, with no summary or publication date."
-      },
-      {
-        "source": "Federal Reserve Bank of Dallas",
-        "headline": "Texas manufacturing activity accelerates despite weakening perceptions of general business activity",
-        "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612",
-        "reason": "The page could not be opened, so the December survey figures are not reported."
-      }
-    ],
-    "timezoneNote": "All times shown in ET (America/New_York). Covers the Christmas holiday weekend, from Thursday's early close, through Monday's close. Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (6:09 PM ET). No analyst actions were found in this window. CRCL (-3.4%) and FUTU (-3.27%) moved 3% or more at the close; no company-specific reason from an allowed source is reported for either move.",
+    "droppedLinks": [],
+    "timezoneNote": "All times shown in ET (America/New_York). Based on the final news and filings snapshot (6:09 PM ET). No analyst actions were found in this window. None of the holdings moved 3% or more at the close.",
     "market": {
       "driver": {
-        "text": "AP reported that US stocks slipped after US strikes on Cuba, which President Trump said were meant to eliminate the country's drone and missile program. Cuba cut its remaining diplomatic ties with the US. A law tightening China's access to advanced US chips and chipmaking equipment is set to take effect on Friday; AP said it could limit revenue growth for US chipmakers and prompt Chinese retaliation. Trump said on Sunday he will let the bill become law without his signature (Reuters via WHTC). Stocks pared their morning losses and ended modestly lower (WSJ headlines and summaries).",
-        "sourceName": "AP via WPTF",
-        "sourceUrl": "https://www.wptf.com/2026/12/28/the-closing-bell-7/",
-        "pubTime": "Dec 28, 2026, 4:24 PM ET",
+        "text": "AP reported that US stocks closed lower as another pullback in big tech shares weighed on the market. Chip stocks also slipped ahead of Friday, when a US law further restricting China's access to advanced chips and chipmaking equipment takes effect. The 10-year Treasury yield rose, briefly touching its highest level in nearly four weeks. Bloomberg's headline and summary tied the drop to concern about a more aggressive US approach to reining in AI model developers amid cybersecurity risks, and WSJ's noted that trading was light in the final week of the year.",
+        "sourceName": "AP via BNN Bloomberg",
+        "sourceUrl": "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
+        "pubTime": "Dec 29, 2026, 4:33 PM ET",
         "sourceDepth": "full"
       },
       "calendar": [],
       "cryptoDriver": {
-        "text": "The Block reported that Mt. Gox moved $1.66 billion worth of bitcoin to fresh wallets after a six-month pause, and that the receiving wallets have since forwarded it to other new addresses. Separately, Coinbase's chief security officer said a bug allowed hackers to siphon corporate cash from the exchange on Christmas Day, with the loss estimated at $86 million (WSJ headline and summary).",
+        "text": "The Block reported that a federal judge in New York stayed the CFTC's approvals for exchanges such as Kalshi, Coinbase and Bitnomial to offer perpetual futures tied to individual stocks. The judge found that the agency had not adequately explained its decision. The suit was brought by the Capital Markets Alliance, a group that includes Citadel Securities.",
         "sourceName": "The Block",
-        "sourceUrl": "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896"
+        "sourceUrl": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004"
       }
     },
     "tickers": [
@@ -85,11 +60,11 @@
         "items": [
           {
             "type": "news",
-            "headline": "Reuters: Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
-            "summary": "Reuters reported that Singapore charged cloud-computing company Megaspeed on Monday with two counts under its laws on handling criminal proceeds, over the alleged illegal transfer of more than $160 million of servers containing Nvidia chips. Police said five individuals and seven companies, including Megaspeed, were charged. Megaspeed's lawyer declined to comment, and the case was adjourned until February 22. Nvidia shares closed up 0.01%.",
-            "sourceName": "Reuters via TimesLIVE",
-            "sourceUrl": "https://www.timeslive.co.za/news/world/2026-12-28-singapore-prosecutors-charge-megaspeed-in-case-linked-to-nvidia-chips/",
-            "pubTime": "Dec 28, 2026",
+            "headline": "Reuters: Nvidia's grip on AI market loosens as Huang's troubles persist",
+            "summary": "Reuters reported that Nvidia faces congressional probes that could last a year or more and a federal law enforcement probe over chip diversion to China, weeks after its board reinstated CEO Jensen Huang 11 days after he resigned. Customers are more willing to consider rival chips, and some distributors report more order cancellations. Two people familiar with Google's plans said it expects production volumes of its own AI chips to roughly match Nvidia's next year. Nvidia said demand exceeds supply and expects revenue to rise 75% in its coming fiscal year. Nvidia shares closed down 1.23%.",
+            "sourceName": "Reuters via BNN Bloomberg",
+            "sourceUrl": "https://bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist",
+            "pubTime": "Dec 29, 2026, 1:49 PM ET",
             "sourceDepth": "full"
           }
         ]
@@ -97,25 +72,25 @@
       {
         "ticker": "TIGR",
         "name": "UP Fintech Holding Ltd",
-        "status": "updated",
-        "items": [
-          {
-            "type": "news",
-            "headline": "UP Fintech receives final penalty decision from China's securities regulator, with reduced amounts",
-            "summary": "UP Fintech said in a 6-K that certain subsidiaries received the final administrative penalty decision from the China Securities Regulatory Commission's Beijing Bureau on December 26. The regulator confiscated illegal income of about RMB94.9 million (reduced from about RMB103.1 million) and imposed fines of about RMB283.8 million (reduced from about RMB308.1 million). The filing says the decision concluded the matter, which the company first announced on May 22, 2026, and that the company accepts the decision. UP Fintech shares closed down 4.32%.",
-            "sourceName": "SEC filing (6-K)",
-            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1756699/000119312526509101/tigr-6-k_csrc_penalty_de.htm",
-            "pubTime": "Dec 28, 2026, 6:00 AM ET",
-            "sourceDepth": "full"
-          }
-        ]
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
       },
       {
         "ticker": "TSLA",
         "name": "Tesla, Inc.",
-        "status": "clean",
-        "items": [],
-        "cleanNote": "No material company news in this window."
+        "status": "updated",
+        "items": [
+          {
+            "type": "news",
+            "headline": "Reuters: US regulator expands Tesla door handle probe to 3.7 million vehicles",
+            "summary": "Reuters reported that the US auto safety regulator, NHTSA, widened its investigation into Tesla's electronic exterior door handles to an estimated 3.7 million vehicles, covering the Model S, X, 3, Y and Cybertruck. NHTSA has received 34 complaints of inoperative handles, 29 of them alleging that occupants were trapped, and has logged one injury and no crashes, fires or deaths. The probe began in September 2025 with 2021 Model Y vehicles, and the new stage can lead to a recall request. Tesla shares closed down 0.41%.",
+            "sourceName": "Reuters via KELO",
+            "sourceUrl": "https://kelo.com/2026/12/29/us-regulator-expands-tesla-door-handle-probe-to-3-7-million-vehicles/",
+            "pubTime": "Dec 29, 2026",
+            "sourceDepth": "full"
+          }
+        ]
       },
       {
         "ticker": "GOOG",
@@ -124,21 +99,21 @@
         "items": [
           {
             "type": "news",
-            "headline": "Reuters: Google rolls out Gemini safeguards to curb cryptography risks",
-            "summary": "Reuters reported that Google DeepMind said on Sunday it has begun rolling out safeguards on its latest Gemini models, Carbon and Neon, to stop people from using them to break widely used cryptographic schemes. It will also update its prohibited use policy to make clear that using its models to weaken widely used encryption software is not allowed. Cybersecurity defenders can still use Gemini to move code to post-quantum cryptography. Alphabet (GOOG) closed down 1.19%.",
-            "sourceName": "Reuters via WHTC",
-            "sourceUrl": "https://whtc.com/2026/12/27/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks",
-            "pubTime": "Dec 27, 2026",
+            "headline": "Alphabet reports a material cybersecurity incident: code from two Gemini 4 models copied",
+            "summary": "Alphabet said in an 8-K, under the item for material cybersecurity incidents, that an attacker broke into a standalone Google cloud testing environment on December 24 and 25. The attacker exploited a vulnerability involving an employee credential and obtained copies of code from versions of two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google blocked the access and said there are no signs of model tampering, insider involvement or unauthorized access to customer, user or training data. It has seen no indication that other models, including unreleased ones, were accessed, and its products and operations continue to run normally. Google is working with law enforcement to identify the attacker. Alphabet (GOOG) closed down 1.4%.",
+            "sourceName": "SEC filing (8-K)",
+            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
+            "pubTime": "Dec 29, 2026, 9:24 AM ET",
             "sourceDepth": "full"
           },
           {
             "type": "news",
-            "headline": "MarketWatch: Google just pulled off a surprising AI comeback",
-            "summary": "MarketWatch reported that, after missed deadlines and a selloff in Alphabet shares, Google's Gemini models are back in the AI race for now. Written from the headline and the publisher's summary only.",
-            "sourceName": "MarketWatch",
-            "sourceUrl": "https://www.marketwatch.com/story/google-just-pulled-off-a-surprising-ai-comeback-heres-how-67907b40?mod=mw_rss_topstories",
-            "pubTime": "Dec 28, 2026, 7:00 AM ET",
-            "sourceDepth": "headline"
+            "headline": "Reuters: House panel sets AI hearing with Alphabet's Pichai and other AI executives",
+            "summary": "Reuters reported that Frank Pallone Jr., incoming chairman of the House Energy and Commerce Committee, announced a February 9 hearing with leading AI executives. Alphabet CEO Sundar Pichai is set to testify, along with Elon Musk, Sam Altman, Dario Amodei and Mark Zuckerberg. The companies had not immediately responded to requests for comment.",
+            "sourceName": "Reuters via WHBL",
+            "sourceUrl": "https://whbl.com/2026/12/29/us-house-panel-sets-february-hearing-with-leading-ai-executives/",
+            "pubTime": "Dec 29, 2026",
+            "sourceDepth": "full"
           }
         ]
       },
