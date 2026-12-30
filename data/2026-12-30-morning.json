@@ -1,0 +1,123 @@
+{
+  "label": "Morning Brief",
+  "populated": true,
+  "reportDate": "December 30, 2026",
+  "periodStart": "Tue, Dec 29, 2026, 4:00 PM ET (market close)",
+  "periodEnd": "Wed, Dec 30, 2026, 7:51 AM ET",
+  "lastUpdated": "Wed, Dec 30, 2026, 7:53 AM ET",
+  "revisions": [],
+  "droppedLinks": [],
+  "timezoneNote": "All times shown in ET (America/New_York). Based on the final news and filings snapshot (7:51 AM ET). No new SEC filings and no new analyst actions were found in this window; the Alphabet 8-K on the Gemini code theft was filed before it and is in the December 29 recap. None of the holdings moved 3% or more premarket.",
+  "market": {
+    "driver": {
+      "text": "Reuters reported that US stock index futures were muted as tech stocks steadied after two sessions of losses. Investors stayed cautious over doubts about the AI trade and geopolitical tensions, and were waiting for the minutes of the Federal Reserve's December meeting, due this afternoon. Markets priced in an 85% chance of a quarter-point rate hike in January, per CME's FedWatch. Separately, Bloomberg's headline and summary said China is likely to take small steps of retaliation when US chip curbs take effect this weekend, according to Chinese government researchers and advisers.",
+      "sourceName": "Reuters via KFGO",
+      "sourceUrl": "https://kfgo.com/2026/12/30/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap/",
+      "pubTime": "Dec 30, 2026",
+      "sourceDepth": "full"
+    },
+    "calendar": [
+      {
+        "time": "Wed, Dec 30, 2:00 PM ET",
+        "text": "The Federal Reserve releases the minutes of its December 8-9 meeting.",
+        "sourceName": "Federal Reserve",
+        "sourceUrl": "https://www.federalreserve.gov/newsevents/2026-december.htm"
+      },
+      {
+        "time": "Thu, Dec 31",
+        "text": "Tomorrow: the weekly unemployment claims report is released.",
+        "sourceName": "AP via The Boston Globe",
+        "sourceUrl": "https://www.bostonglobe.com/2026/12/26/business/inflation-fight-federal-reserve-holiday-shortened-week/"
+      }
+    ],
+    "cryptoDriver": {
+      "text": "The Block reported that losses from crypto hacks reached a record $9 billion in 2026, more than triple the 2025 level, according to DefiLlama. The largest losses came mainly from failures in key management, infrastructure and processes (headline and summary only).",
+      "sourceName": "The Block",
+      "sourceUrl": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+      "sourceDepth": "headline"
+    }
+  },
+  "tickers": [
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "CRCL",
+      "name": "Circle Internet Group, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "ETHA",
+      "name": "iShares Ethereum Trust ETF",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "FUTU",
+      "name": "Futu Holdings Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "TIGR",
+      "name": "UP Fintech Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Reuters: Tesla set to end delivery slump as Europe gains offset China, US declines",
+          "summary": "Reuters reported that Tesla is expected to post its first annual rise in deliveries in three years. Analysts polled by Visible Alpha expect about 479,000 deliveries in the fourth quarter, up 14.6% from a year earlier, and about 1.8 million for 2026, up 9.8%. Registrations in Europe are well ahead of 2025, while domestic sales in China have fallen for most of the year and Cox Automotive expects lower 2026 US sales. The fourth-quarter figures are expected on Saturday.",
+          "sourceName": "Reuters via WHTC",
+          "sourceUrl": "https://whtc.com/2026/12/30/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines/",
+          "pubTime": "Dec 30, 2026, 5:57 AM ET",
+          "sourceDepth": "full"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Reuters: Broadcom to lend Oracle up to $15.7 billion to buy OpenAI's custom chips, The Information reports",
+          "summary": "Reuters, citing a report by The Information, said Broadcom agreed to lend Oracle up to $15.7 billion to buy OpenAI's custom-designed Jalapeño chips, which OpenAI designed with Broadcom. Oracle could own the chips and lease them back to OpenAI. Reuters said it could not immediately verify the report, and the three companies did not respond to requests for comment outside regular business hours. Earlier filings had disclosed a loan of that size without naming the other party: Oracle's did not name the supplier, and Broadcom's did not name the customer.",
+          "sourceName": "Reuters via MarketScreener",
+          "sourceUrl": "https://www.marketscreener.com/news/oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information-reports-ce7959d8dc8dff24",
+          "pubTime": "Dec 29, 2026, 9:48 PM ET",
+          "sourceDepth": "full"
+        }
+      ]
+    }
+  ]
+}
