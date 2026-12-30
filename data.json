@@ -2,26 +2,34 @@
   "recap": {
     "label": "Daily Recap",
     "populated": true,
-    "reportDate": "December 29, 2026",
-    "periodStart": "Mon, Dec 28, 2026, 4:00 PM ET (market close)",
-    "periodEnd": "Tue, Dec 29, 2026, 4:00 PM ET (market close)",
-    "lastUpdated": "Tue, Dec 29, 2026, 6:11 PM ET",
+    "reportDate": "December 30, 2026",
+    "periodStart": "Tue, Dec 29, 2026, 4:00 PM ET (market close)",
+    "periodEnd": "Wed, Dec 30, 2026, 4:00 PM ET (market close)",
+    "lastUpdated": "Wed, Dec 30, 2026, 6:11 PM ET",
     "revisions": [],
-    "droppedLinks": [],
-    "timezoneNote": "All times shown in ET (America/New_York). Based on the final news and filings snapshot (6:09 PM ET). No analyst actions were found in this window. None of the holdings moved 3% or more at the close.",
+    "droppedLinks": [
+      {
+        "source": "The Edge Singapore",
+        "headline": "China issues new rules to curb food delivery subsidy competition",
+        "url": "https://www.theedgesingapore.com/news/china/china-issues-new-rules-curb-food-delivery-subsidy-competition",
+        "reason": "The page could not be opened. Bloomberg's headline and summary on the same rules are used in the market driver instead."
+      }
+    ],
+    "timezoneNote": "All times shown in ET (America/New_York). Based on the final news and filings snapshot (6:09 PM ET). No new SEC filings and no analyst actions were found in this window. Circle was the only holding that moved 3% or more at the close (down 3.66%).",
     "market": {
       "driver": {
-        "text": "AP reported that US stocks closed lower as another pullback in big tech shares weighed on the market. Chip stocks also slipped ahead of Friday, when a US law further restricting China's access to advanced chips and chipmaking equipment takes effect. The 10-year Treasury yield rose, briefly touching its highest level in nearly four weeks. Bloomberg's headline and summary tied the drop to concern about a more aggressive US approach to reining in AI model developers amid cybersecurity risks, and WSJ's noted that trading was light in the final week of the year.",
+        "text": "AP reported that US stocks fell for a third straight day, led by technology shares including Nvidia and Alphabet, in light year-end trading. Treasury yields mostly eased and oil prices fell. Minutes of the Federal Reserve's December 8-9 meeting, released at 2:00 PM ET, showed that all participants supported the quarter-point rate increase and almost all judged that further increases would likely be appropriate. Most said progress toward the 2% inflation goal had stalled. Bloomberg's headline tied the tech drop to mounting worry about AI. Separately, Bloomberg's headline and summary said China's market regulator issued new rules to rein in subsidy competition among food delivery companies.",
         "sourceName": "AP via BNN Bloomberg",
-        "sourceUrl": "https://www.bnnbloomberg.ca/investing/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/",
-        "pubTime": "Dec 29, 2026, 4:33 PM ET",
+        "sourceUrl": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/",
+        "pubTime": "Dec 30, 2026, 4:15 PM ET",
         "sourceDepth": "full"
       },
       "calendar": [],
       "cryptoDriver": {
-        "text": "The Block reported that a federal judge in New York stayed the CFTC's approvals for exchanges such as Kalshi, Coinbase and Bitnomial to offer perpetual futures tied to individual stocks. The judge found that the agency had not adequately explained its decision. The suit was brought by the Capital Markets Alliance, a group that includes Citadel Securities.",
+        "text": "The Block reported that losses from crypto hacks reached a record $9 billion in 2026, more than triple the 2025 level, according to DefiLlama. The largest losses came mainly from failures in key management, infrastructure and processes (headline and summary only).",
         "sourceName": "The Block",
-        "sourceUrl": "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004"
+        "sourceUrl": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+        "sourceDepth": "headline"
       }
     },
     "tickers": [
@@ -56,18 +64,9 @@
       {
         "ticker": "NVDA",
         "name": "NVIDIA Corp",
-        "status": "updated",
-        "items": [
-          {
-            "type": "news",
-            "headline": "Reuters: Nvidia's grip on AI market loosens as Huang's troubles persist",
-            "summary": "Reuters reported that Nvidia faces congressional probes that could last a year or more and a federal law enforcement probe over chip diversion to China, weeks after its board reinstated CEO Jensen Huang 11 days after he resigned. Customers are more willing to consider rival chips, and some distributors report more order cancellations. Two people familiar with Google's plans said it expects production volumes of its own AI chips to roughly match Nvidia's next year. Nvidia said demand exceeds supply and expects revenue to rise 75% in its coming fiscal year. Nvidia shares closed down 1.23%.",
-            "sourceName": "Reuters via BNN Bloomberg",
-            "sourceUrl": "https://bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist",
-            "pubTime": "Dec 29, 2026, 1:49 PM ET",
-            "sourceDepth": "full"
-          }
-        ]
+        "status": "clean",
+        "items": [],
+        "cleanNote": "No material company news in this window."
       },
       {
         "ticker": "TIGR",
@@ -83,11 +82,11 @@
         "items": [
           {
             "type": "news",
-            "headline": "Reuters: US regulator expands Tesla door handle probe to 3.7 million vehicles",
-            "summary": "Reuters reported that the US auto safety regulator, NHTSA, widened its investigation into Tesla's electronic exterior door handles to an estimated 3.7 million vehicles, covering the Model S, X, 3, Y and Cybertruck. NHTSA has received 34 complaints of inoperative handles, 29 of them alleging that occupants were trapped, and has logged one injury and no crashes, fires or deaths. The probe began in September 2025 with 2021 Model Y vehicles, and the new stage can lead to a recall request. Tesla shares closed down 0.41%.",
-            "sourceName": "Reuters via KELO",
-            "sourceUrl": "https://kelo.com/2026/12/29/us-regulator-expands-tesla-door-handle-probe-to-3-7-million-vehicles/",
-            "pubTime": "Dec 29, 2026",
+            "headline": "Reuters: Tesla set to end delivery slump as Europe gains offset China, US declines",
+            "summary": "Reuters reported that Tesla is expected to post its first annual rise in deliveries in three years. Analysts polled by Visible Alpha expect about 479,000 deliveries in the fourth quarter, up 14.6% from a year earlier, and about 1.8 million for 2026, up 9.8%. Registrations in Europe are well ahead of 2025, while domestic sales in China have fallen for most of the year and Cox Automotive expects lower 2026 US sales. The fourth-quarter figures are expected on Saturday. Tesla shares closed up 0.86%.",
+            "sourceName": "Reuters via WHTC",
+            "sourceUrl": "https://whtc.com/2026/12/30/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines/",
+            "pubTime": "Dec 30, 2026, 5:57 AM ET",
             "sourceDepth": "full"
           }
         ]
@@ -99,20 +98,11 @@
         "items": [
           {
             "type": "news",
-            "headline": "Alphabet reports a material cybersecurity incident: code from two Gemini 4 models copied",
-            "summary": "Alphabet said in an 8-K, under the item for material cybersecurity incidents, that an attacker broke into a standalone Google cloud testing environment on December 24 and 25. The attacker exploited a vulnerability involving an employee credential and obtained copies of code from versions of two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google blocked the access and said there are no signs of model tampering, insider involvement or unauthorized access to customer, user or training data. It has seen no indication that other models, including unreleased ones, were accessed, and its products and operations continue to run normally. Google is working with law enforcement to identify the attacker. Alphabet (GOOG) closed down 1.4%.",
-            "sourceName": "SEC filing (8-K)",
-            "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm",
-            "pubTime": "Dec 29, 2026, 9:24 AM ET",
-            "sourceDepth": "full"
-          },
-          {
-            "type": "news",
-            "headline": "Reuters: House panel sets AI hearing with Alphabet's Pichai and other AI executives",
-            "summary": "Reuters reported that Frank Pallone Jr., incoming chairman of the House Energy and Commerce Committee, announced a February 9 hearing with leading AI executives. Alphabet CEO Sundar Pichai is set to testify, along with Elon Musk, Sam Altman, Dario Amodei and Mark Zuckerberg. The companies had not immediately responded to requests for comment.",
-            "sourceName": "Reuters via WHBL",
-            "sourceUrl": "https://whbl.com/2026/12/29/us-house-panel-sets-february-hearing-with-leading-ai-executives/",
-            "pubTime": "Dec 29, 2026",
+            "headline": "Reuters: Anthropic saw failed hacking attempts around the time of Google's Gemini code theft, source says",
+            "summary": "Reuters, citing an unnamed source, reported that Anthropic detected and blocked break-in attempts similar to the one at Google, where an attacker copied code from the Gemini 4 Hydrogen and Gemini 4 Carbon models on December 24 and 25. Reuters could not confirm whether the same actor was behind both. Google has said it knows of attempts to steal model code from other AI companies, which it did not name, and it is working with law enforcement. Alphabet disclosed the theft in an 8-K on December 29. Alphabet (GOOG) closed down 1.19%.",
+            "sourceName": "Reuters via KFGO",
+            "sourceUrl": "https://kfgo.com/2026/12/30/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/",
+            "pubTime": "Dec 30, 2026",
             "sourceDepth": "full"
           }
         ]
@@ -120,9 +110,18 @@
       {
         "ticker": "AVGO",
         "name": "Broadcom Inc.",
-        "status": "clean",
-        "items": [],
-        "cleanNote": "No material company news in this window."
+        "status": "updated",
+        "items": [
+          {
+            "type": "news",
+            "headline": "Reuters: Broadcom to lend Oracle up to $15.7 billion to buy OpenAI's custom chips, The Information reports",
+            "summary": "Reuters, citing a report by The Information, said Broadcom agreed to lend Oracle up to $15.7 billion to buy OpenAI's custom-designed Jalapeño chips, which OpenAI designed with Broadcom. Oracle could own the chips and lease them back to OpenAI. Reuters said it could not immediately verify the report, and the three companies did not respond to requests for comment outside regular business hours. Earlier filings had disclosed a loan of that size without naming the other party: Oracle's did not name the supplier, and Broadcom's did not name the customer. Broadcom shares closed down 1.08%.",
+            "sourceName": "Reuters via MarketScreener",
+            "sourceUrl": "https://www.marketscreener.com/news/oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information-reports-ce7959d8dc8dff24",
+            "pubTime": "Dec 29, 2026, 9:48 PM ET",
+            "sourceDepth": "full"
+          }
+        ]
       }
     ]
   },

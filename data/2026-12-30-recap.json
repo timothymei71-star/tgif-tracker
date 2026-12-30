@@ -1,0 +1,126 @@
+{
+  "label": "Daily Recap",
+  "populated": true,
+  "reportDate": "December 30, 2026",
+  "periodStart": "Tue, Dec 29, 2026, 4:00 PM ET (market close)",
+  "periodEnd": "Wed, Dec 30, 2026, 4:00 PM ET (market close)",
+  "lastUpdated": "Wed, Dec 30, 2026, 6:11 PM ET",
+  "revisions": [],
+  "droppedLinks": [
+    {
+      "source": "The Edge Singapore",
+      "headline": "China issues new rules to curb food delivery subsidy competition",
+      "url": "https://www.theedgesingapore.com/news/china/china-issues-new-rules-curb-food-delivery-subsidy-competition",
+      "reason": "The page could not be opened. Bloomberg's headline and summary on the same rules are used in the market driver instead."
+    }
+  ],
+  "timezoneNote": "All times shown in ET (America/New_York). Based on the final news and filings snapshot (6:09 PM ET). No new SEC filings and no analyst actions were found in this window. Circle was the only holding that moved 3% or more at the close (down 3.66%).",
+  "market": {
+    "driver": {
+      "text": "AP reported that US stocks fell for a third straight day, led by technology shares including Nvidia and Alphabet, in light year-end trading. Treasury yields mostly eased and oil prices fell. Minutes of the Federal Reserve's December 8-9 meeting, released at 2:00 PM ET, showed that all participants supported the quarter-point rate increase and almost all judged that further increases would likely be appropriate. Most said progress toward the 2% inflation goal had stalled. Bloomberg's headline tied the tech drop to mounting worry about AI. Separately, Bloomberg's headline and summary said China's market regulator issued new rules to rein in subsidy competition among food delivery companies.",
+      "sourceName": "AP via BNN Bloomberg",
+      "sourceUrl": "https://www.bnnbloomberg.ca/investing/investor-outlook/2026/12/30/wall-streets-losses-mount-in-final-stretch-of-2026-as-us-stocks-fall-for-third-straight-day/",
+      "pubTime": "Dec 30, 2026, 4:15 PM ET",
+      "sourceDepth": "full"
+    },
+    "calendar": [],
+    "cryptoDriver": {
+      "text": "The Block reported that losses from crypto hacks reached a record $9 billion in 2026, more than triple the 2025 level, according to DefiLlama. The largest losses came mainly from failures in key management, infrastructure and processes (headline and summary only).",
+      "sourceName": "The Block",
+      "sourceUrl": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+      "sourceDepth": "headline"
+    }
+  },
+  "tickers": [
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "CRCL",
+      "name": "Circle Internet Group, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "ETHA",
+      "name": "iShares Ethereum Trust ETF",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "FUTU",
+      "name": "Futu Holdings Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "TIGR",
+      "name": "UP Fintech Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Reuters: Tesla set to end delivery slump as Europe gains offset China, US declines",
+          "summary": "Reuters reported that Tesla is expected to post its first annual rise in deliveries in three years. Analysts polled by Visible Alpha expect about 479,000 deliveries in the fourth quarter, up 14.6% from a year earlier, and about 1.8 million for 2026, up 9.8%. Registrations in Europe are well ahead of 2025, while domestic sales in China have fallen for most of the year and Cox Automotive expects lower 2026 US sales. The fourth-quarter figures are expected on Saturday. Tesla shares closed up 0.86%.",
+          "sourceName": "Reuters via WHTC",
+          "sourceUrl": "https://whtc.com/2026/12/30/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines/",
+          "pubTime": "Dec 30, 2026, 5:57 AM ET",
+          "sourceDepth": "full"
+        }
+      ]
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Reuters: Anthropic saw failed hacking attempts around the time of Google's Gemini code theft, source says",
+          "summary": "Reuters, citing an unnamed source, reported that Anthropic detected and blocked break-in attempts similar to the one at Google, where an attacker copied code from the Gemini 4 Hydrogen and Gemini 4 Carbon models on December 24 and 25. Reuters could not confirm whether the same actor was behind both. Google has said it knows of attempts to steal model code from other AI companies, which it did not name, and it is working with law enforcement. Alphabet disclosed the theft in an 8-K on December 29. Alphabet (GOOG) closed down 1.19%.",
+          "sourceName": "Reuters via KFGO",
+          "sourceUrl": "https://kfgo.com/2026/12/30/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says/",
+          "pubTime": "Dec 30, 2026",
+          "sourceDepth": "full"
+        }
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Reuters: Broadcom to lend Oracle up to $15.7 billion to buy OpenAI's custom chips, The Information reports",
+          "summary": "Reuters, citing a report by The Information, said Broadcom agreed to lend Oracle up to $15.7 billion to buy OpenAI's custom-designed Jalapeño chips, which OpenAI designed with Broadcom. Oracle could own the chips and lease them back to OpenAI. Reuters said it could not immediately verify the report, and the three companies did not respond to requests for comment outside regular business hours. Earlier filings had disclosed a loan of that size without naming the other party: Oracle's did not name the supplier, and Broadcom's did not name the customer. Broadcom shares closed down 1.08%.",
+          "sourceName": "Reuters via MarketScreener",
+          "sourceUrl": "https://www.marketscreener.com/news/oracle-borrowing-up-to-16-billion-to-buy-openai-s-jalape-o-chips-the-information-reports-ce7959d8dc8dff24",
+          "pubTime": "Dec 29, 2026, 9:48 PM ET",
+          "sourceDepth": "full"
+        }
+      ]
+    }
+  ]
+}
