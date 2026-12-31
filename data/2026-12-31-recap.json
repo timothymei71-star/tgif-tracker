@@ -1,0 +1,140 @@
+{
+  "label": "Daily Recap",
+  "populated": true,
+  "reportDate": "December 31, 2026",
+  "periodStart": "Wed, Dec 30, 2026, 4:00 PM ET (market close)",
+  "periodEnd": "Thu, Dec 31, 2026, 4:00 PM ET (market close)",
+  "lastUpdated": "Thu, Dec 31, 2026, 6:12 PM ET",
+  "revisions": [],
+  "droppedLinks": [
+    {
+      "source": "The Edge Singapore",
+      "headline": "China issues new rules to curb food delivery subsidy competition",
+      "url": "https://www.theedgesingapore.com/news/china/china-issues-new-rules-curb-food-delivery-subsidy-competition",
+      "reason": "The page could not be opened."
+    }
+  ],
+  "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (6:08 PM ET). The one new SEC filing, Circle's 8-K, was accepted at 4:05 PM ET, just after the close. No analyst actions were found in this window. No holding moved 3% or more at the close.",
+  "market": {
+    "driver": {
+      "text": "US stocks fell in the final session of 2026, which Bloomberg's headline and summary called the worst final trading day of a year in more than a decade. AP's afternoon report said oil surged on a report that President Trump is considering major military strikes on Iran, and Treasury yields rose. Technology stocks were the biggest drag, and chipmakers fell ahead of a US law taking effect Friday that further restricts China's access to advanced chips and chipmaking equipment. Copper jumped after Trump announced a 15% tariff on refined copper imports from January 1, rising to 30% in 2028. Trump also signed a bill banning Chinese vehicles from the US for at least 15 years. Separately, AP reported that weekly jobless claims rose by 6,000 to 188,000 and remain near historic lows.",
+      "sourceName": "AP via BNN Bloomberg",
+      "sourceUrl": "https://www.bnnbloomberg.ca/business/2026/12/31/markets-dip-oil-prices-soar-and-us-treasury-yields-rise-to-close-out-a-turbulent-2026/",
+      "pubTime": "Dec 31, 2026, 1:59 PM ET",
+      "sourceDepth": "full"
+    },
+    "calendar": [],
+    "dataRelease": {
+      "name": "Initial jobless claims (latest week)",
+      "actual": "188,000 (Labor Department, via AP)",
+      "expected": "no consensus figure in the sources"
+    },
+    "cryptoDriver": {
+      "text": "WSJ reported that bitcoin pared its gains in afternoon trading after a year-end rally tied to hopes of consensus on quantum-proofing the technology (headline and summary only).",
+      "sourceName": "WSJ",
+      "sourceUrl": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993?mod=rss_markets_main",
+      "sourceDepth": "headline"
+    }
+  },
+  "tickers": [
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "CRCL",
+      "name": "Circle Internet Group, Inc.",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Circle names interim CFO as Jeremy Fox-Geen departs",
+          "summary": "In an 8-K filed after the close, Circle said Chief Financial Officer Jeremy Fox-Geen resigned effective December 31. The company had disclosed his plan to step down in September, and said the departure is not the result of any disagreement and is not connected to its financial controls or audit procedures. Tamara L. Schulz, Senior Vice President and Chief Accounting Officer, becomes interim CFO on January 1, 2027 and keeps her current role. Her added pay includes a $10,000 monthly stipend, a $175,000 bonus payable on July 15, 2027, and 16,716 restricted stock units. Circle shares closed up 1.18% before the filing.",
+          "sourceName": "SEC filing (8-K)",
+          "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1876042/000187604226000336/crcl-20261231.htm",
+          "pubTime": "Dec 31, 2026, 4:05 PM ET",
+          "sourceDepth": "full"
+        }
+      ]
+    },
+    {
+      "ticker": "ETHA",
+      "name": "iShares Ethereum Trust ETF",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "The Block: Buterin details Ethereum's planned switch to quantum-safe wallets",
+          "summary": "The Block reported that Ethereum co-founder Vitalik Buterin said users will be able to switch to quantum-safe cryptography in a single transaction, without moving funds to a new address. The wallet changes are part of an upgrade called Bogotá, still slated for late in the first quarter or early in the second quarter of 2027. Developers agreed on Tuesday to move up a separate upgrade, Heze, which lets validators register new keys. The date when validators must start using those keys is still being debated. The iShares Ethereum Trust closed up 1.82%.",
+          "sourceName": "The Block",
+          "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+          "pubTime": "Dec 30, 2026, 5:00 PM ET",
+          "sourceDepth": "full"
+        }
+      ]
+    },
+    {
+      "ticker": "FUTU",
+      "name": "Futu Holdings Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "FT: Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
+          "summary": "The Financial Times reported that chip start-up Groq is seeking to dismiss a lawsuit over its $20 billion licensing deal with Nvidia. Groq says the \"acqui-hire\" deal was a windfall to which traditional M&A law does not apply. Nvidia shares closed down 1.33%.",
+          "sourceName": "Financial Times",
+          "sourceUrl": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+          "pubTime": "Dec 31, 2026, 12:32 PM ET",
+          "sourceDepth": "headline"
+        }
+      ]
+    },
+    {
+      "ticker": "TIGR",
+      "name": "UP Fintech Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "Reuters: Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+          "summary": "Reuters reported that US District Judge Edward Davila on Wednesday rejected requests by Google, Meta and TikTok to block a California law, Assembly Bill 1709, that takes effect Friday. It bars platforms from offering children under 16 features such as personal recommendations and autoplay videos, and requires them to delete children's accounts that have those features. The judge said the companies were unlikely to show that the law violates the First Amendment or Section 230 of the Communications Decency Act. A spokesperson said Google and YouTube will appeal. Alphabet (GOOG) closed down 0.26%.",
+          "sourceName": "Reuters via Insurance Journal",
+          "sourceUrl": "https://www.insurancejournal.com/news/west/2026/12/31/897594.htm",
+          "pubTime": "Dec 31, 2026",
+          "sourceDepth": "full"
+        }
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    }
+  ]
+}
