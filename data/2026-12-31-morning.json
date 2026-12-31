@@ -1,0 +1,127 @@
+{
+  "label": "Morning Brief",
+  "populated": true,
+  "reportDate": "December 31, 2026",
+  "periodStart": "Wed, Dec 30, 2026, 4:00 PM ET (market close)",
+  "periodEnd": "Thu, Dec 31, 2026, 7:51 AM ET",
+  "lastUpdated": "Thu, Dec 31, 2026, 7:53 AM ET",
+  "revisions": [],
+  "droppedLinks": [
+    {
+      "source": "The Edge Singapore",
+      "headline": "China issues new rules to curb food delivery subsidy competition",
+      "url": "https://www.theedgesingapore.com/news/china/china-issues-new-rules-curb-food-delivery-subsidy-competition",
+      "reason": "The page could not be opened."
+    }
+  ],
+  "timezoneNote": "All times shown in ET (America/New_York). Items marked headline were written only from the publisher's headline and summary. Based on the final news and filings snapshot (7:51 AM ET). No new SEC filings and no new analyst actions were found in this window. Circle and the iShares Ethereum Trust were the only holdings that moved 3% or more premarket, both higher.",
+  "market": {
+    "driver": {
+      "text": "Reuters reported that US stock index futures slipped ahead of the last session of 2026, with the main indexes on track for their smallest annual gains in four years after turbulence in the AI trade and Federal Reserve rate hikes. Oil jumped after a report that President Trump was weighing new attacks on Iran. Trump also imposed a 15% tariff on refined copper imports from January 1, and copper miners rose premarket while AI chip stocks slipped. Reuters also said Trump will let a bill restricting Chinese access to chips become law without his signature. Separately, Bloomberg's headline and summary said US Treasuries fell as the Iran report lifted oil prices and reignited inflation concerns.",
+      "sourceName": "Reuters via WHTC",
+      "sourceUrl": "https://whtc.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/",
+      "pubTime": "Dec 31, 2026, 6:45 AM ET",
+      "sourceDepth": "full"
+    },
+    "calendar": [
+      {
+        "time": "Thu, Dec 31",
+        "text": "The weekly unemployment claims report is released.",
+        "sourceName": "Reuters via WHTC",
+        "sourceUrl": "https://whtc.com/2026/12/31/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite/"
+      },
+      {
+        "time": "Fri, Jan 1",
+        "text": "Tomorrow: US markets are closed for New Year's Day.",
+        "sourceName": "AP via The Boston Globe",
+        "sourceUrl": "https://www.bostonglobe.com/2026/12/26/business/inflation-fight-federal-reserve-holiday-shortened-week/"
+      },
+      {
+        "time": "Sat, Jan 2",
+        "text": "Tesla's fourth-quarter delivery figures are expected.",
+        "sourceName": "Reuters via WHTC",
+        "sourceUrl": "https://whtc.com/2026/12/30/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines/"
+      }
+    ],
+    "cryptoDriver": {
+      "text": "WSJ reported that bitcoin rallied after signs of increased consensus among developers on quantum-proofing the technology (headline and summary only).",
+      "sourceName": "WSJ",
+      "sourceUrl": "https://www.wsj.com/finance/currencies/bitcoin-stages-year-end-rally-on-quantum-consensus-hopes-876a9993?mod=rss_markets_main",
+      "sourceDepth": "headline"
+    }
+  },
+  "tickers": [
+    {
+      "ticker": "BABA",
+      "name": "Alibaba Group Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "CRCL",
+      "name": "Circle Internet Group, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "ETHA",
+      "name": "iShares Ethereum Trust ETF",
+      "status": "updated",
+      "items": [
+        {
+          "type": "news",
+          "headline": "The Block: Buterin details Ethereum's planned switch to quantum-safe wallets",
+          "summary": "The Block reported that Ethereum co-founder Vitalik Buterin said users will be able to switch to quantum-safe cryptography in a single transaction, without moving funds to a new address. The wallet changes are part of an upgrade called Bogotá, still slated for late in the first quarter or early in the second quarter of 2027. Developers agreed on Tuesday to move up a separate upgrade, Heze, which lets validators register new keys. The date when validators must start using those keys is still being debated.",
+          "sourceName": "The Block",
+          "sourceUrl": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+          "pubTime": "Dec 30, 2026, 5:00 PM ET",
+          "sourceDepth": "full"
+        }
+      ]
+    },
+    {
+      "ticker": "FUTU",
+      "name": "Futu Holdings Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "TIGR",
+      "name": "UP Fintech Holding Ltd",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "GOOG",
+      "name": "Alphabet Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "status": "clean",
+      "items": [],
+      "cleanNote": "No material company news in this window."
+    }
+  ]
+}
