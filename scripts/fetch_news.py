@@ -15,6 +15,8 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 import requests
 
+from market_days import lookback_hours, previous_trading_day
+
 ET = ZoneInfo("America/New_York")
 BROWSER_UA = "Mozilla/5.0 (compatible; tgif-tracker/1.0; +https://github.com/timothymei71-star/tgif-tracker)"
 
@@ -149,10 +151,8 @@ def hkex_announcements(code, label, since):
 
 
 def window_start(now):
-    """Start of the report window: the previous weekday's 4:00 PM ET close."""
-    d = now.date() - dt.timedelta(days=1)
-    while d.weekday() >= 5:
-        d -= dt.timedelta(days=1)
+    """Start of the report window: the previous trading day's 4:00 PM ET close."""
+    d = previous_trading_day(now.date())
     return dt.datetime(d.year, d.month, d.day, 16, 0, tzinfo=ET)
 
 
@@ -259,7 +259,7 @@ def main():
             except Exception:
                 pass
 
-    hours = 78 if now.weekday() == 0 else 30
+    hours = lookback_hours(now.date())
     since = now.astimezone(dt.timezone.utc) - dt.timedelta(hours=hours)
     errors, ok_feeds = [], 0
 
