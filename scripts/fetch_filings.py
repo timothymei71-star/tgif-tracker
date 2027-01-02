@@ -12,6 +12,8 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 import requests
 
+from market_days import lookback_hours
+
 ET = ZoneInfo("America/New_York")
 TICKERS = ["BABA", "CRCL", "ETHA", "FUTU", "NVDA", "TIGR", "TSLA", "GOOG", "AVGO"]
 FORMS = {"8-K", "8-K/A", "6-K", "6-K/A", "10-Q", "10-K", "20-F", "40-F", "S-1", "S-1/A", "F-1",
@@ -167,8 +169,8 @@ def main():
             except Exception:
                 pass
 
-    # Look back 30 hours; on Monday go back to Friday afternoon so weekend filings are included.
-    hours = 78 if now.weekday() == 0 else 30
+    # Look back 30 hours, and further after a weekend or market holiday so nothing in between is missed.
+    hours = lookback_hours(now.date())
     since = now.astimezone(dt.timezone.utc) - dt.timedelta(hours=hours)
     errors, result, entities = [], {}, {}
     ciks = dict(KNOWN_CIKS)
